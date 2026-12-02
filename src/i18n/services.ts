@@ -126,8 +126,9 @@ export interface ServiceDetail {
         el plan de mantenimiento, que no capta clientes). */
     aside?: { title: string; body: string; cta: string };
     /** Quién graba el contenido según dónde está el negocio (paquetes de
-        redes sociales): en Durango se graba en persona, fuera de la ciudad
-        se cotiza y fuera de México lo graba el cliente con nuestra guía. */
+        redes sociales): desde diciembre de 2026 los planes no incluyen grabación;
+        el cliente graba con nuestra guía y la sesión presencial se cotiza
+        aparte. La landing de Durango conserva sus planes con grabación. */
     recording?: {
       title: string;
       items: readonly { icon: string; title: string; text: string }[];
@@ -256,8 +257,8 @@ const linesEs: Record<ServiceKey, ServiceLine> = {
       "SEO técnico y medición incluidos desde el primer día",
     ],
     priceLabel: "Desde",
-    price: "349",
-    priceNote: "USD · pago único · landing page",
+    price: "3,000",
+    priceNote: "MXN · pago único · landing page",
     timelineLabel: "entrega",
     timeline: "1 a 6 semanas",
     timelineNote:
@@ -321,11 +322,11 @@ const linesEs: Record<ServiceKey, ServiceLine> = {
       "SEO local por ciudad y por servicio",
       "Perfil de Empresa en Google y reseñas gestionadas",
       "Campañas en Google Ads, Facebook e Instagram",
-      "Contenido, reels y gestión de redes desde $185 USD al mes",
+      "Contenido, reels y gestión de redes desde $3,525 MXN al mes",
     ],
     priceLabel: "Desde",
-    price: "185",
-    priceNote: "USD al mes · paquetes de redes sociales",
+    price: "3,525",
+    priceNote: "MXN al mes · paquetes de redes sociales",
     timelineLabel: "primeras señales",
     timeline: "30 a 90 días",
     timelineNote:
@@ -384,7 +385,7 @@ const webDevEs: ServiceDetail = {
   meta: {
     title: "Diseño de Páginas Web para Negocios | ProCode Systems",
     description:
-      "Diseño de páginas web para negocios: sitios a la medida, rápidos y con SEO técnico. Landing desde $349 y sitio de 4 a 6 páginas desde $899 USD.",
+      "Diseño de páginas web para negocios: sitios a la medida, rápidos y con SEO técnico. Landing desde $3,000 y sitio de 4 a 6 páginas desde $8,525 MXN.",
     keywords:
       "diseño de páginas web, desarrollo web para negocios, creación de páginas web, diseño de sitios web, diseño web profesional, páginas web para negocios, diseño web a medida, desarrollo de páginas web, contratar diseño de página web, rediseño de página web, landing page para negocios, sitios web autoadministrables, desarrollo web para pequeñas empresas, desarrollo web bilingüe, páginas web rápidas y optimizadas, programación de páginas web",
     heroTitleA: "Diseño y desarrollo de páginas web",
@@ -416,8 +417,8 @@ const webDevEs: ServiceDetail = {
       {
         name: "Landing Page",
         pricePrefix: "Desde",
-        price: "349",
-        currency: "USD",
+        price: "3,000",
+        currency: "MXN",
         priceNote: "pago único",
         description:
           "Una landing page para negocios enfocada al cien por ciento en convertir. La opción correcta si vendes un servicio o lanzas una campaña y necesitas empezar ya.",
@@ -433,8 +434,8 @@ const webDevEs: ServiceDetail = {
       {
         name: "Sitio Web de 4 a 6 páginas",
         pricePrefix: "Desde",
-        price: "899",
-        currency: "USD",
+        price: "8,525",
+        currency: "MXN",
         priceNote: "pago único",
         description:
           "Tu negocio completo en línea, con una página web por cada servicio que vendes. Es el proyecto que elige la mayoría de los negocios establecidos.",
@@ -450,8 +451,8 @@ const webDevEs: ServiceDetail = {
       {
         name: "Sitio Web de 8 a 12 páginas",
         pricePrefix: "Desde",
-        price: "1,499",
-        currency: "USD",
+        price: "14,575",
+        currency: "MXN",
         priceNote: "pago único",
         description:
           "Para el negocio con varias líneas de servicio, varias ciudades o varias sucursales. Más páginas, más integraciones y una operación digital ordenada.",
@@ -467,8 +468,8 @@ const webDevEs: ServiceDetail = {
       {
         name: "Rediseño de un sitio existente",
         pricePrefix: "Desde",
-        price: "899",
-        currency: "USD",
+        price: "8,525",
+        currency: "MXN",
         priceNote: "pago único · según el tamaño actual",
         description:
           "El rediseño de página web para cuando ya tienes una y no genera nada: carga lenta, no aparece en Google o nadie llena el formulario. Se reconstruye conservando las URLs que ya posicionan.",
@@ -486,7 +487,7 @@ const webDevEs: ServiceDetail = {
     note: "Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar. Si algo queda fuera del alcance acordado, te lo digo con el número antes de hacerlo, nunca a mitad del trabajo.",
     cta: "Ver todos los precios",
     aside: {
-      title: "¿Y después del lanzamiento? El plan de Soporte Web, desde $79 USD al mes",
+      title: "¿Y después del lanzamiento? El plan de Soporte Web, desde $775 MXN al mes",
       body: "Es opcional y va aparte del pago único. Sin él, el sitio sigue funcionando: solo pagas la renovación del dominio y del hosting a tu proveedor y las herramientas con suscripción que uses. Si prefieres no ocuparte, ese plan mantiene la página rápida, respaldada y al día, incluye de tres a cuatro cambios menores al mes y te manda un reporte de contactos, llamadas y formularios. Es mantenimiento, no captación: no trae clientes nuevos, cuida los que ya llegan.",
       cta: "Ver el plan de Soporte Web",
     },
@@ -564,7 +565,7 @@ const webDevEs: ServiceDetail = {
       {
         question: "¿Cuánto cuesta el desarrollo de una página web para mi negocio?",
         answer:
-          "Una landing page desde $349 USD, un sitio de 4 a 6 páginas desde $899 USD y uno de 8 a 12 páginas desde $1,499 USD, en pago único. Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar.",
+          "Una landing page desde $3,000 MXN, un sitio de 4 a 6 páginas desde $8,525 MXN y uno de 8 a 12 páginas desde $14,575 MXN, en pago único. Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar.",
       },
       {
         question: "¿Cuánto tarda el desarrollo web?",
@@ -594,12 +595,12 @@ const webDevEs: ServiceDetail = {
       {
         question: "¿El dominio y el hosting están incluidos?",
         answer:
-          "El desarrollo incluye la configuración completa: dominio, hosting, correos con tu dominio, certificado de seguridad y publicación. El costo del dominio y del hosting lo pagas tú directo al proveedor, normalmente entre $60 y $120 USD al año, se renueva cada año y queda a tu nombre; el correo profesional puede tener su propia suscripción. Nunca me quedo con la propiedad de tu sitio.",
+          "El desarrollo incluye la configuración completa: dominio, hosting, correos con tu dominio, certificado de seguridad y publicación. El costo del dominio y del hosting lo pagas tú directo al proveedor, normalmente entre $1,200 y $2,400 MXN al año, se renueva cada año y queda a tu nombre; el correo profesional puede tener su propia suscripción. Nunca me quedo con la propiedad de tu sitio.",
       },
       {
         question: "¿Y si ya tengo página? ¿Vale la pena rehacerla?",
         answer:
-          "Depende de qué esté fallando. Si el problema es la velocidad, la estructura o que no aparece en Google, un rediseño desde $899 USD suele resolverlo conservando las URLs que ya posicionan. Agenda la Revisión Express y en 20 minutos te muestro qué encontré, aunque al final decidas no rehacerla.",
+          "Depende de qué esté fallando. Si el problema es la velocidad, la estructura o que no aparece en Google, un rediseño desde $8,525 MXN suele resolverlo conservando las URLs que ya posicionan. Agenda la Revisión Express y en 20 minutos te muestro qué encontré, aunque al final decidas no rehacerla.",
       },
     ],
   },
@@ -637,7 +638,7 @@ const marketingEs: ServiceDetail = {
   meta: {
     title: "Marketing Digital para Negocios | ProCode Systems",
     description:
-      "Marketing digital para negocios: SEO local, Perfil de Empresa en Google, reseñas, anuncios y gestión de Facebook e Instagram. Redes desde $185 USD al mes.",
+      "Marketing digital para negocios: SEO local, Perfil de Empresa en Google, reseñas, anuncios y gestión de Facebook e Instagram. Redes desde $3,525 MXN al mes.",
     keywords:
       "marketing digital para negocios, agencia de marketing digital, marketing digital para pequeñas empresas, SEO local, posicionamiento en Google, campañas de Google Ads, publicidad en Facebook e Instagram, perfil de empresa en Google, gestión de reseñas, generación de prospectos para negocios, reportes de marketing digital, marketing digital para pymes, manejo de redes sociales, gestión de Facebook e Instagram, creación de reels para negocios, community manager en Durango",
     heroTitleA: "Marketing digital para negocios:",
@@ -696,7 +697,7 @@ const marketingEs: ServiceDetail = {
         ],
         timelineLabel: "Cuándo se nota",
         timeline:
-          "Puede haber contactos en los primeros días, pero los primeros treinta son de calibración: ahí se descubre qué búsquedas valen la pena y cuánto cuesta cada contacto. Presupuesto aparte, desde $300 USD al mes.",
+          "Puede haber contactos en los primeros días, pero los primeros treinta son de calibración: ahí se descubre qué búsquedas valen la pena y cuánto cuesta cada contacto. Presupuesto aparte, desde $6,000 MXN al mes.",
         cta: { label: "Ver plan Marketing Digital", href: "#paquetes" },
       },
       {
@@ -707,8 +708,8 @@ const marketingEs: ServiceDetail = {
         deliverablesLabel: "Qué entrego",
         deliverables: [
           "Planeación mensual de contenido con su copy",
-          "Reels, carruseles y diseños estáticos, en la cantidad que fije el paquete",
-          "Sesión de grabación en tu negocio en Durango, o guiones y guía de grabación si estás fuera",
+          "Reels, carruseles y diseños estáticos, en la cantidad que fije el plan",
+          "Guiones y guía de grabación para tu material; la sesión de grabación en tu negocio se cotiza aparte",
           "Programación y administración de Facebook e Instagram",
           "Revisión de resultados cada mes",
         ],
@@ -729,13 +730,13 @@ const marketingEs: ServiceDetail = {
     eyebrow: "// planes mensuales",
     title: "Dos planes de marketing digital, con precio base publicado",
     subtitle:
-      "Los dos planes tienen precio base publicado: Crecimiento+ desde $499 USD al mes y Marketing Digital desde $899 USD al mes. El total depende de tu giro, tu zona, en qué estado está hoy tu presencia digital y qué hace falta trabajar, y se confirma después de una reunión inicial para conocer el negocio y de la auditoría. Crecimiento+ se cancela de un mes a otro; Marketing Digital pide un mínimo de tres meses porque los anuncios y el SEO necesitan ese tiempo para dar datos con los que decidir.",
+      "Los dos planes tienen precio base publicado: Crecimiento+ desde $5,275 MXN al mes y Marketing Digital desde $8,775 MXN al mes. El total depende de tu giro, tu zona, en qué estado está hoy tu presencia digital y qué hace falta trabajar, y se confirma después de una reunión inicial para conocer el negocio y de la auditoría. Crecimiento+ se cancela de un mes a otro; Marketing Digital pide un mínimo de tres meses porque los anuncios y el SEO necesitan ese tiempo para dar datos con los que decidir.",
     items: [
       {
         name: "Crecimiento+",
         pricePrefix: "Desde",
-        price: "499",
-        currency: "USD",
+        price: "5,275",
+        currency: "MXN",
         priceNote: "al mes · el total se confirma tras la reunión inicial y el diagnóstico",
         description:
           "Que te encuentren, no solo que existas. Perfil de Empresa en Google con publicaciones semanales, reseñas, SEO local y visibilidad en las búsquedas con IA. Sin anuncios: aquí todavía no se compra tráfico.",
@@ -753,8 +754,8 @@ const marketingEs: ServiceDetail = {
       {
         name: "Marketing Digital",
         pricePrefix: "Desde",
-        price: "899",
-        currency: "USD",
+        price: "8,775",
+        currency: "MXN",
         priceNote: "al mes · el total se confirma tras la reunión inicial y el diagnóstico · mínimo 3 meses",
         description:
           "El sistema completo, para el negocio que ya no quiere depender de las recomendaciones y de los meses buenos.",
@@ -775,42 +776,40 @@ const marketingEs: ServiceDetail = {
   },
   social: {
     eyebrow: "// redes sociales y publicidad",
-    title: "Paquetes de redes sociales desde $185 USD al mes",
+    title: "Planes de redes sociales desde $3,525 MXN al mes",
     subtitle:
-      "Estrategia, contenido, reels, gestión de Facebook e Instagram y publicidad en Meta. Cada paquete se cotiza según tu giro, tu ciudad y el material con el que ya cuentas; el paquete de entrada empieza en $185 USD al mes.",
+      "Estrategia, contenido, reels, gestión de Facebook e Instagram y publicidad en Meta, con precio publicado. Los planes no incluyen sesiones de grabación: editamos con el material que tú nos envías y, si quieres que grabemos en tu negocio, la sesión se cotiza por separado.",
     items: [
       {
         name: "Presencia",
         pricePrefix: "",
-        price: "",
-        quoteLabel: "Cotizar",
-        hidePrice: true,
-        currency: "USD",
-        priceNote: "al mes · desde $185 USD",
-        description: "Para comenzar a profesionalizar tus redes sociales.",
+        price: "3,525",
+        quoteLabel: "",
+        currency: "MXN / mes",
+        priceNote: "mínimo 3 meses",
+        description: "Contenido y publicaciones consistentes, para comenzar a profesionalizar tus redes.",
         features: [
-          "8 publicaciones al mes: 2 reels, 2 carruseles y 4 diseños estáticos",
-          "Reels sencillos, editados con el material que tú nos envías",
-          "Planeación del mes, copy y programación de cada publicación",
+          "8 publicaciones al mes: 2 reels, 2 carruseles y 4 diseños",
+          "Reels editados con el material que tú nos envías",
+          "Planeación, copy, programación y reporte básico",
           "Facebook e Instagram",
-          "Reporte básico mensual",
+          "No incluye campañas pagadas",
         ],
         highlighted: false,
       },
       {
         name: "Crecimiento Local",
         pricePrefix: "",
-        price: "",
-        quoteLabel: "Cotizar",
-        hidePrice: true,
-        currency: "USD",
-        priceNote: "al mes · se confirma tras la reunión inicial",
+        price: "6,575",
+        quoteLabel: "",
+        currency: "MXN / mes",
+        priceNote: "mínimo 3 meses",
         description:
-          "Contenido constante y con estrategia, grabado en tu negocio, para que tus redes trabajen todo el mes.",
+          "Contenido, reels y gestión integral de redes: tus redes administradas y con estrategia todo el mes.",
         features: [
-          "12 publicaciones al mes: 4 reels, 4 carruseles y 4 diseños estáticos",
+          "12 publicaciones al mes: 4 reels, 4 carruseles y 4 diseños",
+          "Guiones y guía de grabación; editamos el material que nos envías",
           "Estrategia de contenido mensual",
-          "Una sesión de grabación en tu negocio de hasta 2 horas",
           "Administración de Facebook e Instagram",
           "Revisión de resultados y reunión mensual",
         ],
@@ -819,16 +818,15 @@ const marketingEs: ServiceDetail = {
       {
         name: "Impulso Digital",
         pricePrefix: "",
-        price: "",
-        quoteLabel: "Cotizar",
-        hidePrice: true,
-        currency: "USD",
-        priceNote: "al mes · la inversión en anuncios va aparte",
-        description: "Para negocios listos para invertir en captación de clientes.",
+        price: "10,575",
+        quoteLabel: "",
+        currency: "MXN / mes",
+        priceNote: "mínimo 3 meses · la inversión en anuncios va aparte",
+        description: "Contenido, redes sociales y publicidad pagada, para negocios listos para invertir en captación de clientes.",
         features: [
-          "Todo lo del paquete Crecimiento Local",
-          "Planeación y gestión de una campaña de Meta Ads",
-          "Adaptación de creatividades para los anuncios",
+          "2 a 4 reels por semana y 5 carruseles o diseños por semana",
+          "Todo lo del plan Crecimiento Local",
+          "1 campaña de Meta Ads gestionada, con creatividades adaptadas",
           "Seguimiento de prospectos",
           "Optimización periódica de la campaña",
         ],
@@ -839,7 +837,7 @@ const marketingEs: ServiceDetail = {
         pricePrefix: "",
         price: "",
         quoteLabel: "Cotización especial",
-        currency: "USD",
+        currency: "MXN",
         priceNote: "según el alcance de tu negocio",
         description:
           "Para negocios más grandes o con necesidades específicas, que requieren una estrategia más completa.",
@@ -853,26 +851,26 @@ const marketingEs: ServiceDetail = {
         highlighted: false,
       },
     ],
-    itemCta: "Cotizar este paquete",
-    note: "Cada paquete se cotiza después de una reunión inicial para conocer tu negocio. La inversión en anuncios de Meta (Facebook e Instagram) se paga por separado, directo a la plataforma.",
+    itemCta: "Quiero este plan",
+    note: "Los planes no incluyen sesiones de grabación, respuesta de mensajes ni gestión de ventas. La sesión de grabación en tu negocio se cotiza por separado. La inversión en anuncios de Meta (Facebook e Instagram) se paga aparte, directo a la plataforma.",
     cta: "",
     recording: {
       title: "¿Quién graba el contenido?",
       items: [
         {
-          icon: "map-pin",
-          title: "En Durango",
-          text: "Vamos a tu negocio y grabamos nosotros. Los paquetes Crecimiento Local e Impulso Digital incluyen una sesión de hasta 2 horas al mes.",
+          icon: "smartphone",
+          title: "Tú grabas, nosotros editamos",
+          text: "Te mandamos la estructura de cada video: guion, qué tomas grabar y cómo grabarlas. Nosotros hacemos la edición, el diseño y la programación.",
         },
         {
-          icon: "route",
-          title: "Fuera de Durango, en México",
-          text: "La grabación presencial en tu ciudad se cotiza aparte.",
+          icon: "map-pin",
+          title: "Sesión de grabación aparte",
+          text: "Si prefieres que grabemos en tu negocio, la sesión de grabación se cotiza por separado, según tu ciudad y la duración.",
         },
         {
           icon: "globe",
-          title: "Fuera de México",
-          text: "Tú grabas el material y nos lo envías para edición y programación. Te mandamos toda la estructura: guiones, qué tomas grabar y cómo grabarlas.",
+          title: "En cualquier ciudad",
+          text: "Los planes funcionan igual en todo México y fuera del país: todo el trabajo de contenido se hace en remoto.",
         },
       ],
     },
@@ -955,7 +953,7 @@ const marketingEs: ServiceDetail = {
       {
         question: "¿Cuánto debo invertir en anuncios?",
         answer:
-          "Para un negocio local que atiende una ciudad, entre $300 y $600 USD al mes suele ser suficiente para tener datos con los que decidir. Ese presupuesto lo pagas tú directo a Google o a Meta y no cobro comisión sobre él: a diferencia de una agencia de marketing digital que cobra un porcentaje de tu inversión, mi cobro es el plan mensual, esté la campaña grande o chica.",
+          "Para un negocio local que atiende una ciudad, entre $6,000 y $12,000 MXN al mes suele ser suficiente para tener datos con los que decidir. Ese presupuesto lo pagas tú directo a Google o a Meta y no cobro comisión sobre él: a diferencia de una agencia de marketing digital que cobra un porcentaje de tu inversión, mi cobro es el plan mensual, esté la campaña grande o chica.",
       },
       {
         question: "¿Necesito tener página web para contratar marketing?",
@@ -965,12 +963,12 @@ const marketingEs: ServiceDetail = {
       {
         question: "¿Hacen contenido para redes sociales?",
         answer:
-          "Sí. Los paquetes de redes sociales incluyen estrategia, reels, carruseles, diseños, copy, programación y administración de Facebook e Instagram, desde $185 USD al mes; el paquete Impulso Digital suma una campaña de Meta Ads. En Durango grabamos el contenido en tu negocio; fuera de la ciudad la grabación presencial se cotiza aparte, y fuera de México tú grabas el material con los guiones y la guía que te enviamos, y nosotros lo editamos y programamos. La inversión en anuncios se paga por separado.",
+          "Sí. Los planes de redes sociales incluyen estrategia, reels, carruseles, diseños, copy, programación y administración de Facebook e Instagram: Presencia $3,525 MXN al mes, Crecimiento Local $6,575 MXN e Impulso Digital $10,575 MXN, que suma una campaña de Meta Ads. No incluyen sesiones de grabación: tú grabas el material con los guiones y la guía que te enviamos, y nosotros lo editamos y programamos. Si prefieres que grabemos en tu negocio, la sesión se cotiza por separado. La inversión en anuncios se paga aparte.",
       },
       {
         question: "¿Mi negocio tiene que estar en Durango para contratar redes sociales?",
         answer:
-          "No. En Durango vamos a tu negocio a grabar. Si estás en otra ciudad de México, la grabación presencial se cotiza aparte. Si estás fuera de México, grabas tú el material y nos lo envías: te mandamos la estructura de cada video, los guiones y cómo grabarlo, y nosotros hacemos la edición, el diseño y la programación.",
+          "No. Los planes funcionan igual en cualquier ciudad: grabas tú el material y nos lo envías, con la estructura de cada video, los guiones y cómo grabarlo que te mandamos, y nosotros hacemos la edición, el diseño y la programación. Si quieres que grabemos en tu negocio, la sesión de grabación se cotiza por separado.",
       },
       {
         question: "¿Qué pasa si quiero cancelar?",
@@ -1034,7 +1032,7 @@ const hubEs: ServicesHub = {
         title: "Empieza por la web",
         body: "No tienes página, la tienes hecha en un constructor y carga lento, o entra gente y no te escribe nadie. Aquí el trabajo es de desarrollo web para negocios: primero se arregla el lugar al que mandas a la gente, porque encender anuncios antes de eso es pagar para que más personas vean el problema.",
         forWho: "Para quien no tiene sitio o tiene uno que no convierte.",
-        price: "Desde $349 USD · pago único",
+        price: "Desde $3,000 MXN · pago único",
         cta: "Ver desarrollo web",
         href: "webDev",
         highlighted: true,
@@ -1044,7 +1042,7 @@ const hubEs: ServicesHub = {
         title: "Empieza por el marketing",
         body: "Tu página está bien hecha y convierte, pero llega poca gente: tu ficha de Google está incompleta, no tienes reseñas o no apareces cuando alguien busca tu servicio en tu ciudad. Ahí el trabajo es de diseño web y posicionamiento en marcha —visibilidad y reseñas—, no de rediseño.",
         forWho: "Para quien ya tiene sitio y necesita llenarlo.",
-        price: "Redes desde $185 USD al mes · SEO desde $499",
+        price: "Redes desde $3,525 MXN al mes · SEO desde $5,275",
         cta: "Ver marketing digital",
         href: "digitalMarketing",
         highlighted: false,
@@ -1060,7 +1058,7 @@ const hubEs: ServicesHub = {
         highlighted: false,
       },
     ],
-    note: "Los dos juntos existen como plan de Marketing Digital, desde $899 USD al mes con un mínimo de tres meses, pero casi nadie empieza por ahí. Si prefieres hablarlo en vivo, la Revisión Express es gratis: en una videollamada de 20 minutos te muestro qué encuentra un cliente al buscar tu servicio en tu ciudad y 3 prioridades.",
+    note: "Los dos juntos existen como plan de Marketing Digital, desde $8,775 MXN al mes con un mínimo de tres meses, pero casi nadie empieza por ahí. Si prefieres hablarlo en vivo, la Revisión Express es gratis: en una videollamada de 20 minutos te muestro qué encuentra un cliente al buscar tu servicio en tu ciudad y 3 prioridades.",
   },
   faq: {
     eyebrow: "// dudas frecuentes",
@@ -1092,7 +1090,7 @@ const hubEs: ServicesHub = {
       {
         question: "¿Cuánto cuesta contratar servicios de desarrollo web y marketing digital?",
         answer:
-          "El punto de entrada es la Revisión Express, que es gratis: en una videollamada de 20 minutos te muestro qué encuentra un cliente cuando busca tu servicio en tu ciudad y 3 prioridades. Los proyectos de desarrollo web tienen precio base publicado: una landing page desde $349 USD. Los planes de marketing también tienen precio base: Crecimiento+ desde $499 USD al mes y Marketing Digital desde $899 USD al mes; el total se confirma después de una reunión inicial y de la auditoría, porque lo que hace falta trabajar cambia mucho de un negocio a otro.",
+          "El punto de entrada es la Revisión Express, que es gratis: en una videollamada de 20 minutos te muestro qué encuentra un cliente cuando busca tu servicio en tu ciudad y 3 prioridades. Los proyectos de desarrollo web tienen precio base publicado: una landing page desde $3,000 MXN. Los planes de marketing también tienen precio base: Crecimiento+ desde $5,275 MXN al mes y Marketing Digital desde $8,775 MXN al mes; el total se confirma después de una reunión inicial y de la auditoría, porque lo que hace falta trabajar cambia mucho de un negocio a otro.",
       },
     ],
   },
@@ -1140,7 +1138,7 @@ const linesEn: Record<ServiceKey, ServiceLine> = {
       "Technical SEO and measurement from day one",
     ],
     priceLabel: "From",
-    price: "349",
+    price: "154",
     priceNote: "USD · one-time · landing page",
     timelineLabel: "delivery",
     timeline: "1 to 6 weeks",
@@ -1205,10 +1203,10 @@ const linesEn: Record<ServiceKey, ServiceLine> = {
       "Local SEO by city and by service",
       "Google Business Profile and reviews managed",
       "Google Ads, Facebook and Instagram campaigns",
-      "Content, reels and social management from $185 USD a month",
+      "Content, reels and social management from $181 USD a month",
     ],
     priceLabel: "From",
-    price: "185",
+    price: "181",
     priceNote: "USD a month · social media packages",
     timelineLabel: "first signals",
     timeline: "30 to 90 days",
@@ -1263,7 +1261,7 @@ const webDevEn: ServiceDetail = {
   meta: {
     title: "Small Business Website Design & Development | ProCode Systems",
     description:
-      "Small business website design and development: custom-coded, fast sites with technical SEO. Landing from $349 USD and a 4-6 page site from $899 USD.",
+      "Small business website design and development: custom-coded, fast sites with technical SEO. Landing from $154 USD and a 4-6 page site from $437 USD.",
     keywords:
       "small business website design, website design for small businesses, small business web development, custom website development, web design and development, website redesign services, landing page development, bilingual website development, fast responsive websites, custom coded website, small business website developer, professional web development services",
     heroTitleA: "Small business website design",
@@ -1295,7 +1293,7 @@ const webDevEn: ServiceDetail = {
       {
         name: "Landing Page",
         pricePrefix: "From",
-        price: "349",
+        price: "154",
         currency: "USD",
         priceNote: "one-time",
         description:
@@ -1312,7 +1310,7 @@ const webDevEn: ServiceDetail = {
       {
         name: "4-6 page website",
         pricePrefix: "From",
-        price: "899",
+        price: "437",
         currency: "USD",
         priceNote: "one-time",
         description:
@@ -1329,7 +1327,7 @@ const webDevEn: ServiceDetail = {
       {
         name: "8-12 page website",
         pricePrefix: "From",
-        price: "1,499",
+        price: "747",
         currency: "USD",
         priceNote: "one-time",
         description:
@@ -1346,7 +1344,7 @@ const webDevEn: ServiceDetail = {
       {
         name: "Website redesign",
         pricePrefix: "From",
-        price: "899",
+        price: "437",
         currency: "USD",
         priceNote: "one-time · depends on current size",
         description:
@@ -1365,7 +1363,7 @@ const webDevEn: ServiceDetail = {
     note: "Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting. If something falls outside the agreed scope, I tell you the number before doing it, never halfway through.",
     cta: "See full pricing",
     aside: {
-      title: "And after launch? The Web Support plan, from $79 USD a month",
+      title: "And after launch? The Web Support plan, from $40 USD a month",
       body: "It is optional and separate from the one-time payment. Without it the site keeps working: you only pay your provider to renew the domain and hosting, plus any subscription tools you use. If you would rather not deal with it, that plan keeps the page fast, backed up and current, includes three to four minor changes a month and sends you a report of contacts, calls and forms. It is upkeep, not lead generation: it does not bring new clients, it looks after the ones already arriving.",
       cta: "See the Web Support plan",
     },
@@ -1443,7 +1441,7 @@ const webDevEn: ServiceDetail = {
       {
         question: "How much does web development for a small business cost?",
         answer:
-          "A landing page from $349 USD, a 4 to 6 page site from $899 USD and an 8 to 12 page site from $1,499 USD, as one-time payments. Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting.",
+          "A landing page from $154 USD, a 4 to 6 page site from $437 USD and an 8 to 12 page site from $747 USD, as one-time payments. Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting.",
       },
       {
         question: "How long does development take?",
@@ -1478,7 +1476,7 @@ const webDevEn: ServiceDetail = {
       {
         question: "I already have a site. Is a rebuild worth it?",
         answer:
-          "It depends on what is failing. If the problem is speed, structure or not showing up in Google, a redesign from $899 USD usually solves it while keeping the URLs that already rank. Book the Express Review and in 20 minutes I will show you what I found, even if you decide not to rebuild.",
+          "It depends on what is failing. If the problem is speed, structure or not showing up in Google, a redesign from $437 USD usually solves it while keeping the URLs that already rank. Book the Express Review and in 20 minutes I will show you what I found, even if you decide not to rebuild.",
       },
     ],
   },
@@ -1511,7 +1509,7 @@ const marketingEn: ServiceDetail = {
   meta: {
     title: "Small Business Digital Marketing | ProCode Systems",
     description:
-      "Digital marketing for small businesses: local SEO, Google Business Profile, reviews, ads and Facebook and Instagram management. Social from $185 USD/mo.",
+      "Digital marketing for small businesses: local SEO, Google Business Profile, reviews, ads and Facebook and Instagram management. Social from $181 USD/mo.",
     keywords:
       "small business digital marketing, digital marketing services, digital marketing agency, local SEO services, Google Business Profile management, Google Ads management, Facebook and Instagram ads, review management, lead generation for small businesses, marketing reporting, local SEO for small businesses, social media management, Facebook and Instagram management, reels for small businesses",
     heroTitleA: "Local SEO, social media and ads so people",
@@ -1582,7 +1580,7 @@ const marketingEn: ServiceDetail = {
         deliverables: [
           "A monthly content plan with its copy",
           "Reels, carousels and static designs, in the amount the package sets",
-          "Scripts and a shooting guide for your own footage, or an on-site shoot in Durango, Mexico",
+          "Scripts and a shooting guide for your own footage; an on-site shoot is quoted separately",
           "Scheduling and management of Facebook and Instagram",
           "A results review every month",
         ],
@@ -1603,12 +1601,12 @@ const marketingEn: ServiceDetail = {
     eyebrow: "// monthly plans",
     title: "Two digital marketing plans, with published base pricing",
     subtitle:
-      "Both plans have a published base price: Growth+ from $499 USD a month and Digital Marketing from $899 USD a month. The total depends on your trade, your area, where your digital presence stands today and what actually has to be worked on, and it is confirmed after a first meeting to get to know the business and an audit. Growth+ cancels month to month; Digital Marketing asks for a three-month minimum because ads and SEO need that long to produce numbers worth deciding on.",
+      "Both plans have a published base price: Growth+ from $271 USD a month and Digital Marketing from $450 USD a month. The total depends on your trade, your area, where your digital presence stands today and what actually has to be worked on, and it is confirmed after a first meeting to get to know the business and an audit. Growth+ cancels month to month; Digital Marketing asks for a three-month minimum because ads and SEO need that long to produce numbers worth deciding on.",
     items: [
       {
         name: "Growth+",
         pricePrefix: "From",
-        price: "499",
+        price: "271",
         currency: "USD",
         priceNote: "a month · total confirmed after the first meeting and the diagnosis",
         description:
@@ -1627,7 +1625,7 @@ const marketingEn: ServiceDetail = {
       {
         name: "Digital Marketing",
         pricePrefix: "From",
-        price: "899",
+        price: "450",
         currency: "USD",
         priceNote: "a month · total confirmed after the first meeting and the diagnosis · 3-month minimum",
         description:
@@ -1649,42 +1647,40 @@ const marketingEn: ServiceDetail = {
   },
   social: {
     eyebrow: "// social media and advertising",
-    title: "Social media packages from $185 USD a month",
+    title: "Social media plans from $181 USD a month",
     subtitle:
-      "Strategy, content, reels, Facebook and Instagram management and Meta advertising. Each package is quoted for your trade, your city and the material you already have; the entry package starts at $185 USD a month.",
+      "Strategy, content, reels, Facebook and Instagram management and Meta advertising, with published pricing. The plans do not include video shoots: we edit the footage you send us and, if you want us to film at your business, the shoot is quoted separately.",
     items: [
       {
         name: "Presence",
         pricePrefix: "",
-        price: "",
-        quoteLabel: "Get a quote",
-        hidePrice: true,
-        currency: "USD",
-        priceNote: "a month · from $185 USD",
-        description: "To start making your social media look professional.",
+        price: "181",
+        quoteLabel: "",
+        currency: "USD / mo",
+        priceNote: "3-month minimum",
+        description: "Consistent content and posting, to start making your social media look professional.",
         features: [
-          "8 posts a month: 2 reels, 2 carousels and 4 static designs",
-          "Simple reels, edited from the footage you send us",
-          "Monthly planning, copy and scheduling for every post",
+          "8 posts a month: 2 reels, 2 carousels and 4 designs",
+          "Reels edited from the footage you send us",
+          "Planning, copy, scheduling and a basic report",
           "Facebook and Instagram",
-          "Basic monthly report",
+          "Paid campaigns not included",
         ],
         highlighted: false,
       },
       {
         name: "Local Growth",
         pricePrefix: "",
-        price: "",
-        quoteLabel: "Get a quote",
-        hidePrice: true,
-        currency: "USD",
-        priceNote: "a month · confirmed after the first meeting",
+        price: "337",
+        quoteLabel: "",
+        currency: "USD / mo",
+        priceNote: "3-month minimum",
         description:
-          "Consistent, strategic content shot at your business, so your social media works all month long.",
+          "Content, reels and full social media management, with strategy, all month long.",
         features: [
-          "12 posts a month: 4 reels, 4 carousels and 4 static designs",
+          "12 posts a month: 4 reels, 4 carousels and 4 designs",
+          "Scripts and a shooting guide; we edit the footage you send",
           "Monthly content strategy",
-          "One on-site shoot of up to 2 hours (Durango, Mexico)",
           "Facebook and Instagram management",
           "Results review and a monthly meeting",
         ],
@@ -1693,16 +1689,15 @@ const marketingEn: ServiceDetail = {
       {
         name: "Digital Boost",
         pricePrefix: "",
-        price: "",
-        quoteLabel: "Get a quote",
-        hidePrice: true,
-        currency: "USD",
-        priceNote: "a month · ad spend is separate",
-        description: "For businesses ready to invest in winning new clients.",
+        price: "542",
+        quoteLabel: "",
+        currency: "USD / mo",
+        priceNote: "3-month minimum · ad spend is separate",
+        description: "Content, social media and paid advertising, for businesses ready to invest in winning new clients.",
         features: [
+          "2 to 4 reels a week and 5 carousels or designs a week",
           "Everything in Local Growth",
-          "Planning and management of one Meta Ads campaign",
-          "Creatives adapted for the ads",
+          "1 managed Meta Ads campaign, with adapted creatives",
           "Lead follow-up",
           "Ongoing campaign optimization",
         ],
@@ -1727,26 +1722,26 @@ const marketingEn: ServiceDetail = {
         highlighted: false,
       },
     ],
-    itemCta: "Quote this package",
-    note: "Every package is quoted after a first meeting to get to know your business. Meta ad spend (Facebook and Instagram) is paid separately, directly to the platform.",
+    itemCta: "I want this plan",
+    note: "The plans do not include video shoots, replying to messages or sales management. An on-site shoot at your business is quoted separately. Meta ad spend (Facebook and Instagram) is paid separately, directly to the platform.",
     cta: "",
     recording: {
       title: "Who shoots the content?",
       items: [
         {
-          icon: "globe",
-          title: "Outside Mexico",
-          text: "You shoot the footage and send it to us for editing and scheduling. We send you the full structure: scripts, which shots to film and how to film them.",
+          icon: "smartphone",
+          title: "You film, we edit",
+          text: "We send you the structure of every video: script, which shots to film and how to film them. We handle the editing, design and scheduling.",
         },
         {
           icon: "map-pin",
-          title: "In Durango, Mexico",
-          text: "We come to your business and shoot it ourselves. Local Growth and Digital Boost include one session of up to 2 hours a month.",
+          title: "Shoots quoted separately",
+          text: "If you would rather we film at your business, the shoot is quoted separately, based on your city and how long it takes.",
         },
         {
-          icon: "route",
-          title: "Elsewhere in Mexico",
-          text: "An on-site shoot in your city is quoted separately.",
+          icon: "globe",
+          title: "Wherever you are",
+          text: "The plans work the same anywhere in Mexico or abroad: all the content work is done remotely.",
         },
       ],
     },
@@ -1839,12 +1834,12 @@ const marketingEn: ServiceDetail = {
       {
         question: "Do you handle social media content?",
         answer:
-          "Yes. The social media packages include strategy, reels, carousels, designs, copy, scheduling and Facebook and Instagram management, from $185 USD a month; the Digital Boost package adds a Meta Ads campaign. Outside Mexico you shoot the footage with the scripts and guide we send you, and we edit and schedule it. In Durango, Mexico, we shoot at your business; elsewhere in Mexico an on-site shoot is quoted separately. Ad spend is paid separately.",
+          "Yes. The social media plans include strategy, reels, carousels, designs, copy, scheduling and Facebook and Instagram management: Presence $181 USD a month, Local Growth $337 and Digital Boost $542, which adds a Meta Ads campaign. They do not include video shoots: you film the footage with the scripts and guide we send you, and we edit and schedule it. If you want us to film at your business, the shoot is quoted separately. Ad spend is paid separately.",
       },
       {
         question: "Can you do social media if my business is in the U.S.?",
         answer:
-          "Yes. You shoot the footage and send it to us: we send you the structure of every video, the scripts and how to film it, and we handle the editing, design and scheduling. On-site shoots are done in Durango, Mexico; elsewhere in Mexico they are quoted separately.",
+          "Yes. You shoot the footage and send it to us: we send you the structure of every video, the scripts and how to film it, and we handle the editing, design and scheduling. If you want an on-site shoot, it is quoted separately.",
       },
       {
         question: "What if I want to cancel?",
@@ -1903,7 +1898,7 @@ const hubEn: ServicesHub = {
         title: "Start with the website",
         body: "You have no site, or you have one built in a page builder that loads slowly, or people arrive and nobody messages you. This is small business web development work: you fix the place you are sending people to first, because turning on ads before that is paying for more people to see the problem.",
         forWho: "For anyone with no site, or a site that does not convert.",
-        price: "From $349 USD · one-time",
+        price: "From $154 USD · one-time",
         cta: "See web development",
         href: "webDev",
         highlighted: true,
@@ -1913,7 +1908,7 @@ const hubEn: ServicesHub = {
         title: "Start with the marketing",
         body: "Your site is well built and it converts, but few people arrive: your Google profile is incomplete, you have no reviews, or you do not show up when someone searches for your service in your city. That is where local SEO services for small businesses come in — visibility and reviews, not redesign.",
         forWho: "For anyone with a site that needs filling.",
-        price: "Social from $185 USD a month · SEO from $499",
+        price: "Social from $181 USD a month · SEO from $271",
         cta: "See digital marketing",
         href: "digitalMarketing",
         highlighted: false,
@@ -1929,7 +1924,7 @@ const hubEn: ServicesHub = {
         highlighted: false,
       },
     ],
-    note: "The two together do exist as the Digital Marketing plan, from $899 USD a month with a three-month minimum — but almost nobody starts there. If you would rather talk it through live, the Express Review is free: on a 20-minute video call I show you what a client finds when they search your service in your city, plus 3 priorities.",
+    note: "The two together do exist as the Digital Marketing plan, from $450 USD a month with a three-month minimum — but almost nobody starts there. If you would rather talk it through live, the Express Review is free: on a 20-minute video call I show you what a client finds when they search your service in your city, plus 3 priorities.",
   },
   faq: {
     eyebrow: "// common questions",
@@ -1961,7 +1956,7 @@ const hubEn: ServicesHub = {
       {
         question: "How much do web development and digital marketing services cost?",
         answer:
-          "The entry point is the Express Review, and it is free: on a 20-minute video call I show you what a client finds when they search for your service in your city, plus 3 priorities. Web development projects have published base pricing: a landing page from $349 USD. The marketing plans have a base price too: Growth+ from $499 USD a month and Digital Marketing from $899 USD a month; the total is confirmed after a first meeting and an audit, because what actually has to be worked on varies a lot from one business to the next.",
+          "The entry point is the Express Review, and it is free: on a 20-minute video call I show you what a client finds when they search for your service in your city, plus 3 priorities. Web development projects have published base pricing: a landing page from $154 USD. The marketing plans have a base price too: Growth+ from $271 USD a month and Digital Marketing from $450 USD a month; the total is confirmed after a first meeting and an audit, because what actually has to be worked on varies a lot from one business to the next.",
       },
     ],
   },
@@ -2078,8 +2073,8 @@ export const loyaltyLine: Record<"es" | "en", LoyaltyLine> = {
       "Unlimited customers, automatic reminders and an admin dashboard",
     ],
     priceLabel: "One plan",
-    price: "$399",
-    priceNote: "MXN per month · VAT included",
+    price: "$20",
+    priceNote: "USD per month · taxes included",
     trialLabel: "trial",
     trial: "15 days free",
     cta: "Explore ProCode Loyalty",

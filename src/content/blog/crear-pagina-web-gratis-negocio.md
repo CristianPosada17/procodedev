@@ -117,7 +117,7 @@ El punto de la tabla no es que lo gratis sea malo. Es que **el constructor de pa
 - **Negocio establecido, el sitio cierra ventas:** de $350 a $1,000 USD una vez. Se paga con uno o dos trabajos.
 - **El sitio es tu canal principal de captación:** de $900 a $2,500 USD, más un presupuesto mensual para que llegue gente.
 
-Compáralo siempre contra el valor de un cliente tuyo. Si un cliente promedio te deja $800 USD, un sitio de $899 que te trae dos al año ya se pagó. Qué mueve el precio hacia arriba o hacia abajo está desglosado en [qué determina el precio de una página web](/blog/cuanto-cuesta-una-pagina-web-negocio-pequeno/).
+Compáralo siempre contra el valor de un cliente tuyo. Si un cliente promedio te deja $800 USD, un sitio de $8,525 MXN (unos $437 USD) que te trae dos al año ya se pagó. Qué mueve el precio hacia arriba o hacia abajo está desglosado en [qué determina el precio de una página web](/blog/cuanto-cuesta-una-pagina-web-negocio-pequeno/).
 
 ## Cómo saber si está funcionando
 
@@ -137,4 +137,4 @@ Si el sitio recibe 400 visitas al mes y ningún mensaje, el problema es el sitio
 
 ---
 
-Cuando llegue ese tercer paso, [así trabajo el diseño y desarrollo de páginas web para negocios](/servicios/desarrollo-web/), con [los precios publicados](/precios/): landing desde $349 USD y sitio de 4 a 6 páginas desde $899 USD, pago único y sin contratos de 12 meses.
+Cuando llegue ese tercer paso, [así trabajo el diseño y desarrollo de páginas web para negocios](/servicios/desarrollo-web/), con [los precios publicados](/precios/): landing desde $3,000 MXN y sitio de 4 a 6 páginas desde $8,525 MXN, pago único y sin contratos de 12 meses.

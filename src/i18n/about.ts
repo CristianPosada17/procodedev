@@ -99,7 +99,7 @@ export const about: Record<Lang, AboutCopy> = {
       { value: "5 años", label: "desarrollando sitios web" },
       { value: "4", label: "proyectos nuevos al mes, como máximo" },
       { value: "< 24 h", label: "para responder cualquier mensaje" },
-      { value: "$349", label: "USD, precio base de una landing page" },
+      { value: "$3,000", label: "MXN, precio base de una landing page" },
     ],
     story: {
       eyebrow: "Nuestra historia",
@@ -221,7 +221,7 @@ export const about: Record<Lang, AboutCopy> = {
       { value: "5 years", label: "building websites" },
       { value: "4", label: "new projects per month, at most" },
       { value: "< 24 h", label: "to reply to any message" },
-      { value: "$349", label: "USD, base price of a landing page" },
+      { value: "$154", label: "USD, base price of a landing page" },
     ],
     story: {
       eyebrow: "Our story",

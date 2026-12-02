@@ -82,4 +82,4 @@ Quien conteste las cinco con números y sin rodeos es la apuesta segura, sea age
 
 ---
 
-**Dónde encaja ProCode:** es una agencia dirigida por su fundador, con un [servicio de desarrollo web para negocios](/servicios/) y otro de marketing digital. Hablas con quien programa el sitio, los precios están publicados, y el dominio y el hosting quedan siempre a tu nombre. [Así trabajo el desarrollo web](/servicios/desarrollo-web/), [estos son los precios](/precios/) y [así es el plan de mantenimiento](/servicios/mantenimiento-web/) desde $79 USD al mes.
+**Dónde encaja ProCode:** es una agencia dirigida por su fundador, con un [servicio de desarrollo web para negocios](/servicios/) y otro de marketing digital. Hablas con quien programa el sitio, los precios están publicados, y el dominio y el hosting quedan siempre a tu nombre. [Así trabajo el desarrollo web](/servicios/desarrollo-web/), [estos son los precios](/precios/) y [así es el plan de mantenimiento](/servicios/mantenimiento-web/) desde $775 MXN al mes.

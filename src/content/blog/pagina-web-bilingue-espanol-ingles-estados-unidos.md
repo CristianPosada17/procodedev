@@ -84,7 +84,7 @@ Lo primero que pregunta todo el mundo, así que va sin rodeos: **no cuesta el do
 
 Nazca es la palabra clave. Añadir el segundo idioma a un sitio que no se planeó para eso —sobre todo si está en un constructor visual— cuesta bastante más que haberlo hecho desde el principio, porque hay que rehacer las URLs, los menús y las plantillas.
 
-En mi caso los precios base están publicados: [una landing page desde $349 USD y un sitio de 4 a 6 páginas desde $899 USD](/precios/). Si el sitio va en dos idiomas, cómo se cuentan las páginas y quién traduce se confirma en la propuesta, antes de iniciar. Puedes ver la lista completa sin llamada de ventas de por medio.
+En mi caso los precios base están publicados: [una landing page desde $3,000 MXN y un sitio de 4 a 6 páginas desde $8,525 MXN](/precios/). Si el sitio va en dos idiomas, cómo se cuentan las páginas y quién traduce se confirma en la propuesta, antes de iniciar. Puedes ver la lista completa sin llamada de ventas de por medio.
 
 ## Los errores que más veo
 

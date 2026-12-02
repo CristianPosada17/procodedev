@@ -135,4 +135,4 @@ If the site gets 400 visits a month and no messages, the site is the problem, an
 
 ---
 
-When you reach step three, here's [how I build small business websites](/en/services/web-development/), with [published prices](/en/pricing/): a landing page from $349 and a 4–6 page site from $899, one-time and with no 12-month contracts.
+When you reach step three, here's [how I build small business websites](/en/services/web-development/), with [published prices](/en/pricing/): a landing page from $154 and a 4–6 page site from $437, one-time and with no 12-month contracts.

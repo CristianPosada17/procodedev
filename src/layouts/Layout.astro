@@ -51,7 +51,7 @@ interface Props {
     minPrice?: string;
     unit?: "one-time" | "month";
   }[];
-  /** Precio del nodo Offer. Por defecto $349 (la landing, el punto de entrada
+  /** Precio del nodo Offer. Por defecto la landing ($3,000 MXN / $154 USD), el punto de entrada
    *  de los proyectos) y la URL de /precios. Una página que no vende a ese
    *  precio lo sobrescribe, o lo deja vacío si no publica cifra (la Auditoría
    *  Estratégica): declarar $349 ahí sería declarar un precio que no existe. */
@@ -73,8 +73,8 @@ interface Props {
   alternates?: { es: string; en: string };
   /** Tipo schema.org del nodo de la página. «AboutPage» en /sobre-nosotros/. */
   pageType?: "WebPage" | "AboutPage" | "ContactPage";
-  /** Moneda de los precios del Offer y del catálogo. USD en todo el sitio
-   *  salvo la landing de Durango, que publica precios locales en MXN. */
+  /** Moneda de los precios del Offer y del catálogo. Por defecto MXN en
+   *  español y USD en inglés (conversión a $19.50 MXN por dólar). */
   currency?: "USD" | "MXN";
 }
 
@@ -99,7 +99,7 @@ const {
   itemList,
   audience,
   areaServed,
-  currency = "USD",
+  currency = lang === "es" ? "MXN" : "USD",
   alternates,
   pageType = "WebPage",
 } = Astro.props as Props;
@@ -197,7 +197,7 @@ const orgNode = {
   email: "info@procodedev.com",
   telephone: "+52-618-806-2226",
   // Los precios publicados son mínimos («Desde»), no un rango cerrado.
-  priceRange: lang === "es" ? "Desde $349 USD" : "From $349 USD",
+  priceRange: lang === "es" ? "Desde $3,000 MXN" : "From $154 USD",
   founder: { "@id": `${siteUrl}#founder` },
   // Noviembre 2026 (auditoría SEO, «datos de empresa verificables»): sede
   // declarada solo a nivel de ciudad. El servicio sigue siendo remoto, así
@@ -385,10 +385,10 @@ const serviceNode = serviceName
         ...(offerPrice === ""
           ? {}
           : offerPrice === "0"
-            ? { priceCurrency: "USD", price: "0" }
+            ? { priceCurrency: currency, price: "0" }
             : {
                 priceCurrency: currency,
-                priceSpecification: priceSpec(offerPrice ?? "349", offerUnit),
+                priceSpecification: priceSpec(offerPrice ?? (lang === "es" ? "3,000" : "154"), offerUnit),
               }),
         availability: "https://schema.org/InStock",
         url: new URL(offerUrl ?? PAGES.pricing[lang], siteUrl).toString(),

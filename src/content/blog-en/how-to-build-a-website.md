@@ -46,7 +46,7 @@ This decides most of the result. Three paths, with real numbers:
 |---|---|---|---|
 | Visual builder (Wix, Squarespace) | $16–$40/month | 15–40 hours | More time than budget |
 | WordPress with a theme | $100–$400 to start | 30–60 hours | People who know it or have someone to maintain it |
-| Custom, with someone | From $349 one-time | 3–5 hours of yours | People who'd rather pay than do it |
+| Custom, with someone | From $154 one-time | 3–5 hours of yours | People who'd rather pay than do it |
 
 To compare builders one by one, see [the best website builders compared](/en/blog/best-website-builders/). If you're unsure whether one page is enough, start with [landing page vs. website](/en/blog/landing-page-vs-website/).
 
@@ -164,4 +164,4 @@ If two or more of these apply, building it yourself will cost more in time than 
 
 ---
 
-**If you'd rather not do it yourself:** prices are published, no sales call required: a [landing page from $349](/en/services/landing-pages/) and a 4–6 page website from $899. See [how I build websites](/en/services/web-development/) or go straight to [pricing](/en/pricing/).
+**If you'd rather not do it yourself:** prices are published, no sales call required: a [landing page from $154](/en/services/landing-pages/) and a 4–6 page website from $437. See [how I build websites](/en/services/web-development/) or go straight to [pricing](/en/pricing/).

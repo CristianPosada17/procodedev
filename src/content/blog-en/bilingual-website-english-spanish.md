@@ -77,4 +77,4 @@ It doesn't cost double. Structure, design, development and setup happen once. Wh
 
 ## How I build them
 
-I code bilingual websites from scratch, not templates with a plugin: two full versions on separate URLs, with `hreflang`, written in both languages by the same person who builds the site. I work remotely with businesses across the [United States](/en/web-design-united-states/), and base prices are [published](/en/pricing/): a landing page from $349 and a 4–6 page website from $899. If you serve several cities, the next step is [how to show up on Google Maps across multiple counties](/en/blog/google-business-profile-service-area/).
+I code bilingual websites from scratch, not templates with a plugin: two full versions on separate URLs, with `hreflang`, written in both languages by the same person who builds the site. I work remotely with businesses across the [United States](/en/web-design-united-states/), and base prices are [published](/en/pricing/): a landing page from $154 and a 4–6 page website from $437. If you serve several cities, the next step is [how to show up on Google Maps across multiple counties](/en/blog/google-business-profile-service-area/).

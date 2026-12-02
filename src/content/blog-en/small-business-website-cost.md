@@ -10,7 +10,7 @@ translationOf: "cuanto-cuesta-una-pagina-web-negocio-pequeno"
 related: ["pricing", "webDev", "landingPages", "maintenance"]
 ---
 
-> **If you just want the number:** [ProCode's base prices are published](/en/pricing/). A landing page starts at $349, a 4–6 page website at $899, and an 8–12 page website at $1,499, all one-time, in USD. The final total depends on pages, languages, content and integrations. This article is the other half: what drives the price of any website, so you can compare two quotes and tell which one is overcharging you.
+> **If you just want the number:** [ProCode's base prices are published](/en/pricing/). A landing page starts at $154, a 4–6 page website at $437, and an 8–12 page website at $747, all one-time, in USD. The final total depends on pages, languages, content and integrations. This article is the other half: what drives the price of any website, so you can compare two quotes and tell which one is overcharging you.
 
 Ask five web designers to quote the same small business website and you'll get five numbers between $200 and $10,000. None of them is necessarily a scam. They're quoting different amounts of work, and almost nobody breaks that work down for you.
 
@@ -78,7 +78,7 @@ If one provider can't answer these in writing, that's your answer.
 
 - **Overpaying:** you're being charged for features you won't use for a year, or for a monthly fee that's really just hosting.
 - **Underpaying:** the site looks fine in a screenshot, but there's no page per service, no working form, nothing measured and nobody to call when it breaks. The savings come back as lost leads.
-- **About right:** you're paying for a structure that pays for itself with the clients it brings in. If an average client is worth $800 to you, a $899 site that brings two clients a year has already paid off.
+- **About right:** you're paying for a structure that pays for itself with the clients it brings in. If an average client is worth $800 to you, a $437 site that brings two clients a year has already paid off.
 
 ## What a fair process looks like
 

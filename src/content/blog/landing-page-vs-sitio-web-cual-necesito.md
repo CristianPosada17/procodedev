@@ -49,7 +49,7 @@ La landing page es **un vendedor enfocado en una sola oferta**. El sitio web es 
 | Tráfico que mejor aprovecha | Anuncios, redes, enlaces directos | Google, recomendaciones, redes |
 | SEO | Limitado a una búsqueda | Una página por cada búsqueda importante |
 | Tiempo de entrega típico | 1 a 2 semanas | 2 a 5 semanas |
-| Precio base en ProCode | Desde $349 USD | Desde $899 USD (4 a 6 páginas) |
+| Precio base en ProCode | Desde $3,000 MXN | Desde $8,525 MXN (4 a 6 páginas) |
 
 ## Ejemplos según el tipo de negocio
 

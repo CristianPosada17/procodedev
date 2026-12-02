@@ -118,7 +118,7 @@ Entre **tres y seis meses** para ver movimiento serio en SEO local, y no es nego
 
 ## Cómo trabajo esto
 
-Construyo el sitio con sus páginas de ciudad y servicio, dejo la ficha configurada como negocio de zona de servicio y monto el seguimiento para que ningún mensaje se quede sin contestar. Trabajo en remoto desde México con negocios hispanos en [Estados Unidos](/diseno-web-estados-unidos/), y los precios base están publicados: [una landing page desde $349 USD y un sitio de 4 a 6 páginas desde $899 USD](/precios/).
+Construyo el sitio con sus páginas de ciudad y servicio, dejo la ficha configurada como negocio de zona de servicio y monto el seguimiento para que ningún mensaje se quede sin contestar. Trabajo en remoto desde México con negocios hispanos en [Estados Unidos](/diseno-web-estados-unidos/), y los precios base están publicados: [una landing page desde $3,000 MXN y un sitio de 4 a 6 páginas desde $8,525 MXN](/precios/).
 
 Si quieres el orden completo de inversión para un oficio, está en la guía de [marketing digital para contratistas hispanos en Estados Unidos](/blog/marketing-digital-para-contratistas-hispanos-estados-unidos/), y el detalle por giro en [diseño web para contratistas](/contratistas/) y en [marketing digital](/servicios/marketing-digital/).
 

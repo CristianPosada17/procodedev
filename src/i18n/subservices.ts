@@ -18,9 +18,9 @@
 
   Reglas heredadas: nada de «negocios pequeños» en español; «small business»
   se queda en inglés; ProCode ES una agencia dirigida por su fundador; cero
-  precios inventados — solo los ya publicados ($349, $899, $1,499, $79/mes y,
-  desde octubre de 2026, Crecimiento+ desde $499/mes y Marketing Digital desde
-  $899/mes). La landing con sistema de captación y el SEO NO llevan cifra:
+  precios inventados — solo los ya publicados (en español, MXN: $3,000, $8,525, $14,575, $775/mes,
+  Crecimiento+ desde $5,275/mes y Marketing Digital desde $8,775/mes; en inglés,
+  su conversión a USD a $19.50 MXN por dólar). La landing con sistema de captación y el SEO NO llevan cifra:
   «Cotización a medida» (ver procode-planes-sin-precio).
 */
 
@@ -117,7 +117,7 @@ const landingPagesEs: SubserviceDetail = {
   meta: {
     title: "Diseño de Landing Pages para Negocios | ProCode Systems",
     description:
-      "Diseño de landing page para negocios: una sola página enfocada en convertir, lista en 1 a 2 semanas. Desde $349 USD, en pago único.",
+      "Diseño de landing page para negocios: una sola página enfocada en convertir, lista en 1 a 2 semanas. Desde $3,000 MXN, en pago único.",
     keywords:
       "diseño de landing page, diseñar landing page, diseño de página de ventas, precio landing page, landing page para negocios, crear página de ventas, landing page para campañas, página de aterrizaje",
     heroTitleA: "Diseño de landing pages",
@@ -182,13 +182,13 @@ const landingPagesEs: SubserviceDetail = {
     eyebrow: "// precio publicado",
     title: "Cuánto cuesta una landing page",
     subtitle:
-      "La landing sola tiene precio base publicado, desde $349 USD; el total se confirma antes de iniciar según contenido e integraciones. La versión con sistema de captación se cotiza tras la reunión inicial, porque lo que hay que conectar cambia en cada negocio.",
+      "La landing sola tiene precio base publicado, desde $3,000 MXN; el total se confirma antes de iniciar según contenido e integraciones. La versión con sistema de captación se cotiza tras la reunión inicial, porque lo que hay que conectar cambia en cada negocio.",
     items: [
       {
         name: "Landing Page",
         pricePrefix: "Desde",
-        price: "349",
-        currency: "USD",
+        price: "3,000",
+        currency: "MXN",
         priceNote: "pago único",
         description:
           "Una landing page para negocios enfocada al cien por ciento en convertir. La opción correcta si vendes un servicio o lanzas una campaña y necesitas empezar ya.",
@@ -222,7 +222,7 @@ const landingPagesEs: SubserviceDetail = {
     ],
     itemCta: "Solicitar este paquete",
     note:
-      "Si después quieres el sitio completo, la landing no se tira: se convierte en una de sus páginas y descuento lo que ya pagaste. La landing sola es de pago único, con precio base publicado; la versión con sistema de captación se cotiza tras la reunión inicial, porque lo que hay que conectar cambia en cada negocio. Las campañas de anuncios, si las quieres gestionadas, van aparte dentro del plan de Marketing Digital (desde $899 USD al mes), y la inversión publicitaria se paga directo a la plataforma.",
+      "Si después quieres el sitio completo, la landing no se tira: se convierte en una de sus páginas y descuento lo que ya pagaste. La landing sola es de pago único, con precio base publicado; la versión con sistema de captación se cotiza tras la reunión inicial, porque lo que hay que conectar cambia en cada negocio. Las campañas de anuncios, si las quieres gestionadas, van aparte dentro del plan de Marketing Digital (desde $8,775 MXN al mes), y la inversión publicitaria se paga directo a la plataforma.",
     cta: "Ver todos los precios",
   },
   fit: {
@@ -432,7 +432,7 @@ const seoEs: SubserviceDetail = {
     ],
     itemCta: "Solicitar reunión inicial",
     note:
-      "El SEO local tarda de tres a seis meses en madurar y hay que sostenerlo: en cuanto se deja de trabajar, las posiciones se devuelven. Cualquiera que te prometa la primera posición en un mes te está vendiendo humo. Si además necesitas anuncios y campañas, eso vive en el plan de Marketing Digital, desde $899 USD al mes.",
+      "El SEO local tarda de tres a seis meses en madurar y hay que sostenerlo: en cuanto se deja de trabajar, las posiciones se devuelven. Cualquiera que te prometa la primera posición en un mes te está vendiendo humo. Si además necesitas anuncios y campañas, eso vive en el plan de Marketing Digital, desde $8,775 MXN al mes.",
     cta: "Ver todos los precios",
   },
   fit: {
@@ -537,7 +537,7 @@ const seoEs: SubserviceDetail = {
 
 const maintenanceEs: SubserviceDetail = {
   navLabel: "Mantenimiento Web",
-  navHint: "Actualizaciones, respaldos y soporte desde $79 al mes",
+  navHint: "Actualizaciones, respaldos y soporte desde $775 al mes",
   icon: "shield",
   badge: "Servicio recurrente",
   serviceName: "Mantenimiento y soporte de páginas web",
@@ -545,7 +545,7 @@ const maintenanceEs: SubserviceDetail = {
   meta: {
     title: "Mantenimiento Web para Negocios | ProCode Systems",
     description:
-      "Mantenimiento de páginas web desde $79 USD al mes: actualizaciones, respaldos, monitoreo, cambios menores de contenido y soporte por WhatsApp.",
+      "Mantenimiento de páginas web desde $775 MXN al mes: actualizaciones, respaldos, monitoreo, cambios menores de contenido y soporte por WhatsApp.",
     keywords:
       "mantenimiento web, mantenimiento de páginas web, precio mantenimiento web, hosting y mantenimiento web, soporte de página web, actualización de página web, respaldo de sitio web, mantenimiento de sitios web para negocios",
     heroTitleA: "Mantenimiento y soporte",
@@ -615,8 +615,8 @@ const maintenanceEs: SubserviceDetail = {
       {
         name: "Mantenimiento",
         pricePrefix: "Desde",
-        price: "79",
-        currency: "USD",
+        price: "775",
+        currency: "MXN",
         priceNote: "al mes · según el tamaño del sitio",
         description:
           "Para el sitio que ya está publicado y funcionando: que siga rápido, seguro y actualizado sin que tengas que ocuparte tú.",
@@ -633,8 +633,8 @@ const maintenanceEs: SubserviceDetail = {
       {
         name: "Crecimiento+",
         pricePrefix: "Desde",
-        price: "499",
-        currency: "USD",
+        price: "5,275",
+        currency: "MXN",
         priceNote: "al mes · el total se confirma tras la reunión inicial y el diagnóstico",
         description:
           "Cuando además del mantenimiento quieres que te encuentren: Perfil de Empresa en Google con publicaciones semanales, reseñas, SEO local y visibilidad en las búsquedas con IA.",
@@ -652,7 +652,7 @@ const maintenanceEs: SubserviceDetail = {
     ],
     itemCta: "Solicitar este plan",
     note:
-      "El plan no incluye el costo del hosting ni del dominio: los pagas tú directo al proveedor —entre $60 y $120 USD al año—, se renuevan cada año y quedan a tu nombre. Nunca me quedo con la propiedad de tu sitio.",
+      "El plan no incluye el costo del hosting ni del dominio: los pagas tú directo al proveedor —entre $1,200 y $2,400 MXN al año—, se renuevan cada año y quedan a tu nombre. Nunca me quedo con la propiedad de tu sitio.",
     cta: "Ver todos los precios",
   },
   fit: {
@@ -682,7 +682,7 @@ const maintenanceEs: SubserviceDetail = {
       {
         question: "¿El hosting está incluido?",
         answer:
-          "No, y es a propósito. El hosting y el dominio los contratas tú a tu nombre —entre $60 y $120 USD al año— para que el sitio sea tuyo de verdad. Yo lo configuro y lo administro dentro del plan, pero la propiedad y la factura son tuyas.",
+          "No, y es a propósito. El hosting y el dominio los contratas tú a tu nombre —entre $1,200 y $2,400 MXN al año— para que el sitio sea tuyo de verdad. Yo lo configuro y lo administro dentro del plan, pero la propiedad y la factura son tuyas.",
       },
       {
         question: "¿Cuántos cambios puedo pedir al mes?",
@@ -755,7 +755,7 @@ const landingPagesEn: SubserviceDetail = {
   meta: {
     title: "Landing Page Design for Small Business | ProCode Systems",
     description:
-      "Landing page design for small businesses: one page built to convert, ready in 1 to 2 weeks. From $349 USD, one-time.",
+      "Landing page design for small businesses: one page built to convert, ready in 1 to 2 weeks. From $154 USD, one-time.",
     keywords:
       "landing page design, landing page designer, sales page design, landing page pricing, landing page for small business, landing page for ads, high converting landing page, custom landing page",
     heroTitleA: "Landing page design",
@@ -820,12 +820,12 @@ const landingPagesEn: SubserviceDetail = {
     eyebrow: "// published pricing",
     title: "What a landing page costs",
     subtitle:
-      "The landing page on its own has a published base price, from $349 USD; the total is confirmed before starting based on content and integrations. The version with the lead capture system is quoted after the first meeting, because what has to be wired up changes with every business.",
+      "The landing page on its own has a published base price, from $154 USD; the total is confirmed before starting based on content and integrations. The version with the lead capture system is quoted after the first meeting, because what has to be wired up changes with every business.",
     items: [
       {
         name: "Landing Page",
         pricePrefix: "From",
-        price: "349",
+        price: "154",
         currency: "USD",
         priceNote: "one-time",
         description:
@@ -860,7 +860,7 @@ const landingPagesEn: SubserviceDetail = {
     ],
     itemCta: "Request this package",
     note:
-      "If you want the full site later, the landing page is not thrown away: it becomes one of its pages and I credit what you already paid. The landing page on its own is one-time, with a published base price; the version with the lead capture system is quoted after the first meeting, because what has to be wired up changes with every business. Managed ad campaigns, if you want them, sit in the Digital Marketing plan (from $899 USD a month), and ad spend is paid directly to the platform.",
+      "If you want the full site later, the landing page is not thrown away: it becomes one of its pages and I credit what you already paid. The landing page on its own is one-time, with a published base price; the version with the lead capture system is quoted after the first meeting, because what has to be wired up changes with every business. Managed ad campaigns, if you want them, sit in the Digital Marketing plan (from $450 USD a month), and ad spend is paid directly to the platform.",
     cta: "See all pricing",
   },
   fit: {
@@ -1070,7 +1070,7 @@ const seoEn: SubserviceDetail = {
     ],
     itemCta: "Request a first meeting",
     note:
-      "Local SEO takes three to six months to mature and has to be sustained: the moment the work stops, the rankings slide back. Anyone promising you the top spot in a month is selling smoke. If you also need ads and campaigns, that lives in the Digital Marketing plan, from $899 USD a month.",
+      "Local SEO takes three to six months to mature and has to be sustained: the moment the work stops, the rankings slide back. Anyone promising you the top spot in a month is selling smoke. If you also need ads and campaigns, that lives in the Digital Marketing plan, from $450 USD a month.",
     cta: "See full pricing",
   },
   fit: {
@@ -1168,7 +1168,7 @@ const seoEn: SubserviceDetail = {
 
 const maintenanceEn: SubserviceDetail = {
   navLabel: "Website Maintenance",
-  navHint: "Updates, backups and support from $79 a month",
+  navHint: "Updates, backups and support from $40 a month",
   icon: "shield",
   badge: "Recurring service",
   serviceName: "Website maintenance and support",
@@ -1176,7 +1176,7 @@ const maintenanceEn: SubserviceDetail = {
   meta: {
     title: "Website Maintenance for Small Business | ProCode Systems",
     description:
-      "Website maintenance from $79 USD a month: updates, backups, monitoring, minor content changes and support over WhatsApp.",
+      "Website maintenance from $40 USD a month: updates, backups, monitoring, minor content changes and support over WhatsApp.",
     keywords:
       "website maintenance, website maintenance services, website maintenance pricing, website support, website updates, website backups, small business website maintenance, website care plan",
     heroTitleA: "Website maintenance",
@@ -1246,7 +1246,7 @@ const maintenanceEn: SubserviceDetail = {
       {
         name: "Maintenance",
         pricePrefix: "From",
-        price: "79",
+        price: "40",
         currency: "USD",
         priceNote: "a month · depending on site size",
         description:
@@ -1264,7 +1264,7 @@ const maintenanceEn: SubserviceDetail = {
       {
         name: "Growth+",
         pricePrefix: "From",
-        price: "499",
+        price: "271",
         currency: "USD",
         priceNote: "a month · total confirmed after the first meeting and the diagnosis",
         description:

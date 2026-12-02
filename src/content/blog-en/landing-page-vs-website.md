@@ -49,7 +49,7 @@ A landing page is **a salesperson focused on one offer.** A website is **your wh
 | Best traffic | Ads, social, direct links | Google, referrals, social |
 | SEO | Limited to one search | One page per important search |
 | Typical delivery | 1–2 weeks | 2–5 weeks |
-| ProCode base price | From $349 | From $899 (4–6 pages) |
+| ProCode base price | From $154 | From $437 (4–6 pages) |
 
 ## Examples by type of business
 

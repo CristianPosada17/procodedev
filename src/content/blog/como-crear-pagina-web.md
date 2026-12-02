@@ -10,7 +10,7 @@ tags: ["cómo crear una página web", "crear página web", "diseñar página web
 related: ["webDev", "landingPages", "pricing", "maintenance"]
 ---
 
-**Crear una página web lleva siete pasos:** registrar el dominio, contratar el hosting, elegir con qué construirla, definir la estructura, escribir el contenido, asegurar que cargue rápido en el celular, y publicar y medir. Hacerla tú en un constructor como Wix o Squarespace cuesta entre $16 y $40 USD al mes y de 15 a 40 horas de tu tiempo; encargarla a la medida cuesta desde $349 USD y te ocupa de 3 a 5 horas. Esta guía explica cada paso con costos reales, incluidas las partes en las que **crear página web** por tu cuenta es la decisión correcta.
+**Crear una página web lleva siete pasos:** registrar el dominio, contratar el hosting, elegir con qué construirla, definir la estructura, escribir el contenido, asegurar que cargue rápido en el celular, y publicar y medir. Hacerla tú en un constructor como Wix o Squarespace cuesta entre $16 y $40 USD al mes y de 15 a 40 horas de tu tiempo; encargarla a la medida cuesta desde $3,000 MXN y te ocupa de 3 a 5 horas. Esta guía explica cada paso con costos reales, incluidas las partes en las que **crear página web** por tu cuenta es la decisión correcta.
 
 ## ¿Para qué necesitas la página web antes de empezar?
 
@@ -46,7 +46,7 @@ Esta decisión pesa más que cualquier otra en el costo, el tiempo y el resultad
 |---|---|---|---|
 | Constructor visual (Wix, Squarespace) | $16–$40 USD al mes | 15 a 40 horas | Quien tiene tiempo y no tiene presupuesto |
 | WordPress con plantilla | $100–$400 USD de arranque | 30 a 60 horas | Quien ya sabe o tiene quien lo mantenga |
-| A la medida, con alguien | Desde $349 USD una vez | 3 a 5 horas tuyas | Quien prefiere pagar por no hacerlo |
+| A la medida, con alguien | Desde $3,000 MXN una vez | 3 a 5 horas tuyas | Quien prefiere pagar por no hacerlo |
 
 Si quieres comparar los constructores uno por uno —Wix, Squarespace, WordPress, Shopify, Webflow—, están analizados en [las mejores plataformas para crear una página web](/blog/mejores-plataformas-crear-pagina-web/). Y si tu duda es si te basta una sola página o necesitas un sitio completo, empieza por [landing page vs. sitio web](/blog/landing-page-vs-sitio-web-cual-necesito/).
 
@@ -166,4 +166,4 @@ Si te reconoces en dos o más de estas, **hacer una página web** tú mismo te v
 
 ---
 
-**Si prefieres no hacerlo tú:** los precios están publicados, sin llamada de ventas de por medio — [landing page desde $349 USD](/servicios/landing-pages/) y sitio de 4 a 6 páginas desde $899 USD. Puedes ver [cómo trabajo el diseño y desarrollo de páginas web](/servicios/desarrollo-web/) o ir directo a [los precios](/precios/).
+**Si prefieres no hacerlo tú:** los precios están publicados, sin llamada de ventas de por medio — [landing page desde $3,000 MXN](/servicios/landing-pages/) y sitio de 4 a 6 páginas desde $8,525 MXN. Puedes ver [cómo trabajo el diseño y desarrollo de páginas web](/servicios/desarrollo-web/) o ir directo a [los precios](/precios/).

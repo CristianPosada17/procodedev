@@ -195,8 +195,8 @@ const es: LegalDict = {
       {
         title: "4. Precios, pagos y moneda",
         list: [
-          "Los precios publicados están en dólares estadounidenses (USD), se presentan como precios «Desde» y corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad, y se confirma por escrito antes de iniciar.",
-          "La facturación se realiza en USD.",
+          "Los precios publicados en la versión en español del sitio están en pesos mexicanos (MXN) y en la versión en inglés en dólares estadounidenses (USD). Se presentan como precios «Desde» y corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad, y se confirma por escrito antes de iniciar.",
+          "La moneda de facturación se confirma en la propuesta, antes de iniciar.",
           "Los proyectos se pagan con un anticipo al iniciar y el resto según el calendario que acordemos por escrito.",
           "Los planes mensuales se cobran por adelantado, mes a mes.",
           "La Auditoría Estratégica Integral contratada por sí sola se cotiza según el alcance del negocio y se paga por adelantado, en un solo pago: es un servicio independiente, con su propio entregable, y se contrata y se paga por separado. Cuando la auditoría se realiza como primera fase de un proyecto de desarrollo web, SEO o marketing digital, su alcance y su costo forman parte de la cotización de ese proyecto y no se facturan aparte.",
@@ -412,8 +412,8 @@ const en: LegalDict = {
       {
         title: "4. Pricing, payments and currency",
         list: [
-          "Published prices are in U.S. dollars (USD), shown as \"From\" prices, and cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity, and is confirmed in writing before starting.",
-          "Invoicing is done in USD.",
+          "Published prices on the English version of the site are in U.S. dollars (USD) and on the Spanish version in Mexican pesos (MXN). They are shown as \"From\" prices, and cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity, and is confirmed in writing before starting.",
+          "The invoicing currency is confirmed in the proposal, before starting.",
           "Projects are paid with a deposit at kickoff and the balance according to the schedule we agree in writing.",
           "Monthly plans are billed in advance, month to month.",
           "The Strategic Business Audit, when contracted on its own, is quoted according to the scope of the business and paid up front in a single payment: it is a standalone service with its own deliverable, contracted and paid separately. When the audit is carried out as the first phase of a web development, SEO or digital marketing project, its scope and cost form part of that project's quote and are not billed separately.",

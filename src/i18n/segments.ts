@@ -141,7 +141,7 @@ const es: SegmentDict = {
         icon: "zap",
         title: "Marketing para contratistas (opcional)",
         description:
-          "Campañas locales y anuncios de temporada para llenar las semanas flojas. Se contrata aparte, en el plan de Marketing Digital, desde $899 USD al mes; la inversión publicitaria se paga aparte.",
+          "Campañas locales y anuncios de temporada para llenar las semanas flojas. Se contrata aparte, en el plan de Marketing Digital, desde $8,775 MXN al mes; la inversión publicitaria se paga aparte.",
       },
     ],
     cycleTitle:
@@ -809,7 +809,7 @@ const en: SegmentDict = {
         icon: "zap",
         title: "Contractor marketing (optional)",
         description:
-          "Local campaigns and seasonal ads to fill the slow weeks. Hired separately, as the Digital Marketing plan, from $899 USD a month; ad spend is paid separately.",
+          "Local campaigns and seasonal ads to fill the slow weeks. Hired separately, as the Digital Marketing plan, from $450 USD a month; ad spend is paid separately.",
       },
     ],
     cycleTitle:

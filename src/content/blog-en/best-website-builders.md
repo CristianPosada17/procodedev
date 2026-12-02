@@ -60,7 +60,7 @@ If you sell services, it's not for you: you'd be paying for an inventory engine 
 
 ## Custom development
 
-**Cost:** from $349 one-time, plus hosting. **Learning curve:** none, because you're not building it.
+**Cost:** from $154 one-time, plus hosting. **Learning curve:** none, because you're not building it.
 
 The good: the site weighs only what it needs (no pile of plugins), the structure is designed around the words people use to find you, and the code is yours. It can move to another server without being rebuilt.
 
@@ -72,8 +72,8 @@ The bad: it costs more upfront than a month on a builder, and you depend on some
 
 | | Wix | Squarespace | WordPress | Custom |
 |---|---|---|---|---|
-| First-year cost | ~$250 | ~$250 | ~$300 | from $349 |
-| Five-year cost | ~$1,250 | ~$1,250 | ~$1,500 | ~$700 |
+| First-year cost | ~$250 | ~$250 | ~$300 | from $154 |
+| Five-year cost | ~$1,250 | ~$1,250 | ~$1,500 | ~$500 |
 | Your hours | 20–40 | 15–30 | 40–80 | 3–5 |
 | Speed | Medium | Medium | Depends | High |
 | You can take it with you | No | No | Yes | Yes |

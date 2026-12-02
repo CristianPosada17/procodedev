@@ -164,7 +164,7 @@ const texasEs: Market = {
   meta: {
     title: "Páginas Web en Texas para Negocios Hispanos | ProCode Systems",
     description:
-      "Páginas web en Texas para negocios hispanos de Houston, Dallas, San Antonio, Austin, El Paso y el Valle. Bilingües, con SEO local y desde $349 USD.",
+      "Páginas web en Texas para negocios hispanos de Houston, Dallas, San Antonio, Austin, El Paso y el Valle. Bilingües, con SEO local y desde $3,000 MXN.",
     keywords:
       "páginas web en Texas, diseño de páginas web en Texas, diseño web Houston, páginas web para negocios en Texas, agencia de diseño web en Texas, diseño web en español Texas, páginas web para contratistas en Texas, marketing digital en Texas, diseño de páginas web Dallas, páginas web San Antonio, desarrollador web en español en Texas",
     heroTitleA: "Páginas web en Texas",
@@ -289,7 +289,7 @@ const texasEs: Market = {
       {
         question: "¿Cómo se paga desde Estados Unidos?",
         answer:
-          "En dólares, por transferencia o por enlace de pago, con factura por cada pago. Los precios base publicados son en USD: landing desde $349, sitio de 4 a 6 páginas desde $899 y de 8 a 12 páginas desde $1,499. El total se confirma antes de iniciar.",
+          "Por transferencia o por enlace de pago, con factura por cada pago. Los precios base publicados están en pesos mexicanos (MXN): landing desde $3,000, sitio de 4 a 6 páginas desde $8,525 y de 8 a 12 páginas desde $14,575. Si pagas desde Estados Unidos, el equivalente en dólares se confirma en la propuesta, antes de iniciar.",
       },
       {
         question: "¿Sabes cómo busca un cliente en Houston o Dallas?",
@@ -328,7 +328,7 @@ const floridaEs: Market = {
   meta: {
     title: "Páginas Web en Florida para Negocios | ProCode Systems",
     description:
-      "Páginas web en Florida para negocios de Miami, Fort Lauderdale, Orlando, Tampa y Jacksonville: español primero, SEO local y captación, desde $349 USD.",
+      "Páginas web en Florida para negocios de Miami, Fort Lauderdale, Orlando, Tampa y Jacksonville: español primero, SEO local y captación, desde $3,000 MXN.",
     keywords:
       "páginas web en Florida, diseño de páginas web en Florida, diseño web Miami, páginas web para negocios en Florida, agencia de diseño web en Florida, diseño web en español Miami, páginas web para contratistas en Florida, marketing digital en Florida, diseño de páginas web Orlando, páginas web Tampa, desarrollador web en español en Florida",
     heroTitleA: "Páginas web en Florida",
@@ -453,7 +453,7 @@ const floridaEs: Market = {
       {
         question: "¿Cómo se paga desde Florida?",
         answer:
-          "En dólares, por transferencia o enlace de pago, con factura por cada pago. Los precios base publicados son los mismos para cualquier cliente, sin cargo por distancia ni por cambio de moneda.",
+          "Por transferencia o enlace de pago, con factura por cada pago. Los precios base publicados están en pesos mexicanos y son los mismos para cualquier cliente, sin cargo por distancia; el equivalente en dólares se confirma en la propuesta.",
       },
       {
         question: "¿Trabajas con negocios de Miami estando en México?",
@@ -490,7 +490,7 @@ const californiaEs: Market = {
     { name: "Área de la Bahía", note: "Servicios profesionales y consultoría de ticket alto, donde el sitio compite por credibilidad y no por precio." },
   ],
   meta: {
-    title: "Páginas Web en California desde $349 USD | ProCode Systems",
+    title: "Páginas Web en California desde $3,000 MXN | ProCode Systems",
     description:
       "Sitios bilingües para negocios de Los Ángeles, San Diego, el Inland Empire, Fresno y Salinas, con precio publicado y sin el costo de una agencia en California.",
     keywords:
@@ -587,7 +587,7 @@ const californiaEs: Market = {
         icon: "receipt",
         title: "Sin costo de estructura en el precio",
         description:
-          "No hay oficina en el estado, ni cuentas de gestor, ni comisión sobre tu inversión publicitaria. Los precios base están publicados y son los mismos que para cualquier otro cliente: landing desde $349, sitio de 4 a 6 páginas desde $899.",
+          "No hay oficina en el estado, ni cuentas de gestor, ni comisión sobre tu inversión publicitaria. Los precios base están publicados y son los mismos que para cualquier otro cliente: landing desde $3,000, sitio de 4 a 6 páginas desde $8,525.",
       },
       {
         icon: "lock",
@@ -627,7 +627,7 @@ const californiaEs: Market = {
       {
         question: "¿Cómo se paga desde California?",
         answer:
-          "En dólares, por transferencia o enlace de pago, con factura por cada pago. Sin cargo por distancia, sin cambio de moneda y sin contratos de doce meses: los planes mensuales de soporte y crecimiento se cancelan de un mes a otro.",
+          "Por transferencia o enlace de pago, con factura por cada pago. Los precios están en pesos mexicanos y el equivalente en dólares se confirma en la propuesta. Sin cargo por distancia y sin contratos de doce meses: los planes mensuales de soporte y crecimiento se cancelan de un mes a otro.",
       },
     ],
   },
@@ -642,7 +642,7 @@ const hubEs: MarketsHub = {
   meta: {
     title: "Páginas Web en Estados Unidos para Negocios | ProCode Systems",
     description:
-      "Páginas web en Estados Unidos para negocios hispanos: sitios bilingües con SEO local y captación de clientes, en español y con precios desde $349 USD.",
+      "Páginas web en Estados Unidos para negocios hispanos: sitios bilingües con SEO local y captación de clientes, en español y con precios desde $3,000 MXN.",
     keywords:
       "páginas web en Estados Unidos, diseño de páginas web en Estados Unidos, diseño web en español para negocios en Estados Unidos, agencia de diseño web en Estados Unidos, páginas web para negocios hispanos en Estados Unidos, desarrollador web en español en Estados Unidos, agencia de marketing digital en Estados Unidos, páginas web bilingües, diseño web para negocios latinos",
     heroTitleA: "Páginas web en Estados Unidos",
@@ -689,9 +689,9 @@ const hubEs: MarketsHub = {
       },
       {
         icon: "receipt",
-        title: "Pagos en dólares, con factura",
+        title: "Precios publicados, con factura",
         description:
-          "Transferencia o enlace de pago, con factura por cada pago. Los precios base publicados son los mismos para todos: sin cargo por distancia, sin comisión sobre tu inversión publicitaria.",
+          "Transferencia o enlace de pago, con factura por cada pago. Los precios base están publicados en pesos mexicanos y son los mismos para todos: sin cargo por distancia, sin comisión sobre tu inversión publicitaria; si pagas en dólares, el equivalente se confirma en la propuesta.",
       },
       {
         icon: "lock",
@@ -774,7 +774,7 @@ const texasEn: Market = {
   meta: {
     title: "Web Design in Texas for Small Businesses | ProCode Systems",
     description:
-      "Web design in Texas for businesses in Houston, Dallas, San Antonio, Austin, El Paso and the Valley: bilingual, with local SEO and lead capture, from $349 USD.",
+      "Web design in Texas for businesses in Houston, Dallas, San Antonio, Austin, El Paso and the Valley: bilingual, with local SEO and lead capture, from $154 USD.",
     keywords:
       "web design texas, texas web design, websites in texas, bilingual web design texas, web design for small businesses in texas, spanish speaking web designer texas, houston web design small business, dallas web design agency, web design for hispanic owned businesses, contractor website design texas, bilingual website developer",
     heroTitleA: "Web design in Texas",
@@ -831,7 +831,7 @@ const texasEn: Market = {
     items: [
       { question: "Do you work with Texas businesses from Mexico?", answer: "Yes, and it is how I work with most of my clients. The whole process is remote: kickoff call, content over WhatsApp or email, reviews by private link, then launch. Texas shares Central time with central Mexico most of the year, so we overlap for the full working day." },
       { question: "Can you build the site in both English and Spanish?", answer: "Yes, and I recommend it for almost any Houston or San Antonio business. It is not a translate plugin: two real versions on separate URLs with hreflang, each written in its own language. Your Spanish-speaking customers find the Spanish version in Google and your English-speaking customers find the English one." },
-      { question: "How does payment work from the U.S.?", answer: "In dollars, by transfer or payment link, with an invoice for every payment. Published base prices: from $349 for a landing page, from $899 for a 4-6 page site and from $1,499 for 8-12 pages. The total is confirmed before starting." },
+      { question: "How does payment work from the U.S.?", answer: "In dollars, by transfer or payment link, with an invoice for every payment. Published base prices: from $154 for a landing page, from $437 for a 4-6 page site and from $747 for 8-12 pages. The total is confirmed before starting." },
       { question: "Do you know how a Houston customer actually searches?", answer: "By service plus city, almost always on a phone, comparing the first three map results before calling anyone. That is why the work does not stop at the site: it includes the Google Business Profile, reviews and pages by service and area, which is what decides where you show up." },
       { question: "Do you have Texas clients right now?", answer: "My portfolio is published and you can open every project: construction, health, services and accounting, some in Mexico and some for businesses serving Hispanic customers in the U.S. I am not going to invent a list of Texas clients I do not have — judge the work by the sites you can actually visit." },
     ],
@@ -853,7 +853,7 @@ const floridaEn: Market = {
   meta: {
     title: "Web Design in Florida for Small Businesses | ProCode Systems",
     description:
-      "Web design in Florida for businesses in Miami, Fort Lauderdale, Orlando, Tampa and Jacksonville: English and Spanish, local SEO, from $349 USD.",
+      "Web design in Florida for businesses in Miami, Fort Lauderdale, Orlando, Tampa and Jacksonville: English and Spanish, local SEO, from $154 USD.",
     keywords:
       "web design florida, florida web design, websites in florida, bilingual web design florida, spanish speaking web designer miami, web design for small businesses in florida, miami web design small business, roofing contractor website design florida, web design for hispanic owned businesses, orlando web design agency, tampa website design",
     heroTitleA: "Web design in Florida",
@@ -931,7 +931,7 @@ const californiaEn: Market = {
   meta: {
     title: "Web Design in California for Small Businesses | ProCode Systems",
     description:
-      "Web design in California for businesses in Los Angeles, the Inland Empire, San Diego, Fresno and Salinas: bilingual, with local SEO, from $349 USD.",
+      "Web design in California for businesses in Los Angeles, the Inland Empire, San Diego, Fresno and Salinas: bilingual, with local SEO, from $154 USD.",
     keywords:
       "web design california, california web design, websites in california, bilingual web design california, spanish speaking web designer los angeles, web design for small businesses in california, los angeles web design small business, san diego website design, web design for hispanic owned businesses, contractor website design california, affordable web design agency california",
     heroTitleA: "Web design in California",
@@ -975,7 +975,7 @@ const californiaEn: Market = {
     subtitle: "An affordable web design agency california businesses can hire does not need an office in the state. Here is how a project runs in Los Angeles or San Diego.",
     items: [
       { icon: "calendar", title: "Two hours, and in your favor", description: "California runs two hours behind central Mexico. In practice, what you asked for yesterday afternoon is already under way when you open your day, and calls land comfortably in your mid-morning." },
-      { icon: "receipt", title: "No overhead priced into the work", description: "No office in the state, no account managers, no commission on your ad spend. Base prices are published and identical for every client: from $349 for a landing page, from $899 for a 4-6 page site." },
+      { icon: "receipt", title: "No overhead priced into the work", description: "No office in the state, no account managers, no commission on your ad spend. Base prices are published and identical for every client: from $154 for a landing page, from $437 for a 4-6 page site." },
       { icon: "lock", title: "In your name from day one", description: "Domain, hosting, email and ad accounts are registered with your details. Changing providers should never cost you your own website, and here it never does." },
     ],
   },
@@ -998,7 +998,7 @@ const hubEn: MarketsHub = {
   meta: {
     title: "Web Design for U.S. Small Businesses | ProCode Systems",
     description:
-      "Bilingual web design for U.S. small businesses in Texas, Florida and California: English and Spanish sites, SEO and lead capture. From $349 USD, built remotely.",
+      "Bilingual web design for U.S. small businesses in Texas, Florida and California: English and Spanish sites, SEO and lead capture. From $154 USD, built remotely.",
     keywords:
       "bilingual web design, spanish speaking web designer, web design for hispanic owned businesses, bilingual website developer united states, english and spanish website design, web design for small businesses in the united states, spanish website design services, bilingual digital marketing agency",
     heroTitleA: "Web design for",
@@ -1082,7 +1082,7 @@ const mexicoEs: Market = {
   meta: {
     title: "Páginas Web en México para Negocios | ProCode Systems",
     description:
-      "Páginas web en México para negocios de servicios: sitios a la medida con SEO local, WhatsApp y captación de clientes. Precios base publicados desde $349 USD.",
+      "Páginas web en México para negocios de servicios: sitios a la medida con SEO local, WhatsApp y captación de clientes. Precios base publicados desde $3,000 MXN.",
     keywords:
       "páginas web en México, diseño de páginas web en México, diseño web México, páginas web para negocios en México, agencia de diseño web en México, desarrollo web México, diseño de páginas web Ciudad de México, diseño web Monterrey, páginas web Guadalajara, marketing digital para negocios en México, SEO local México",
     heroTitleA: "Páginas web en México",
@@ -1201,7 +1201,7 @@ const mexicoEs: Market = {
       {
         question: "¿Los precios están en pesos?",
         answer:
-          "Los precios base publicados están en dólares (USD): landing desde $349, sitio de 4 a 6 páginas desde $899 y de 8 a 12 páginas desde $1,499. El total y la forma de pago se confirman en la propuesta, antes de iniciar.",
+          "Los precios base publicados están en pesos mexicanos (MXN): landing desde $3,000, sitio de 4 a 6 páginas desde $8,525 y de 8 a 12 páginas desde $14,575. El total y la forma de pago se confirman en la propuesta, antes de iniciar.",
       },
       {
         question: "¿Puedes hacer el sitio en inglés además de en español?",
@@ -1232,7 +1232,7 @@ const mexicoEn: Market = {
   meta: {
     title: "Web Design in Mexico for Businesses | ProCode Systems",
     description:
-      "Web design in Mexico for service businesses: custom websites, local SEO and lead generation. Published base prices from $349 USD.",
+      "Web design in Mexico for service businesses: custom websites, local SEO and lead generation. Published base prices from $154 USD.",
     keywords:
       "web design Mexico, website design Mexico, web development Mexico, web design agency Mexico, website for businesses in Mexico, web design Mexico City, web design Monterrey, web design Guadalajara, digital marketing Mexico, local SEO Mexico",
     heroTitleA: "Web design in Mexico",
@@ -1351,7 +1351,7 @@ const mexicoEn: Market = {
       {
         question: "Are prices in pesos?",
         answer:
-          "Published base prices are in U.S. dollars: a landing page from $349, a 4-6 page site from $899 and an 8-12 page site from $1,499. The total and payment method are confirmed in the proposal, before starting.",
+          "Published base prices are in U.S. dollars: a landing page from $154, a 4-6 page site from $437 and an 8-12 page site from $747. The total and payment method are confirmed in the proposal, before starting.",
       },
       {
         question: "Can you build the site in English as well as Spanish?",

@@ -84,7 +84,7 @@ export const GET: APIRoute = ({ params }) => {
   for (const key of SERVICE_KEYS) {
     const line = serviceLines[lang][key];
     const d = serviceDetails[lang][key];
-    const price = line.priceQuote ? line.priceQuote : `${es ? "Desde" : "From"} $${line.price} USD (${line.priceNote})`;
+    const price = line.priceQuote ? line.priceQuote : `${es ? "Desde" : "From"} $${line.price} ${line.priceNote}`;
     out.push({
       q: `${line.title}: ${line.tagline}`,
       a: `${line.summary} ${es ? "Inversión" : "Investment"}: ${price}. ${es ? "Plazo" : "Timeline"}: ${line.timeline}.`,
@@ -120,7 +120,7 @@ export const GET: APIRoute = ({ params }) => {
     const s = getSegment(lang, key);
     out.push({
       q: `${es ? "Página web para" : "Website for"} ${s.navLabel}: ${s.navHint}`,
-      a: `${s.intro} ${es ? "Precios base publicados: landing page desde $349 USD." : "Published base pricing: landing page from $349 USD."}`,
+      a: `${s.intro} ${es ? "Precios base publicados: landing page desde $3,000 MXN." : "Published base pricing: landing page from $154 USD."}`,
       url: PAGES[key][lang],
       src: s.navLabel,
       g: 0,

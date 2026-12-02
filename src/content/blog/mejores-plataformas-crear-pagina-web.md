@@ -59,7 +59,7 @@ Si vendes servicios, no es para ti: estarías pagando por un motor de inventario
 
 ## Desarrollo a la medida
 
-**Costo:** desde $349 USD una vez, más hosting. **Curva:** ninguna, porque no lo haces tú.
+**Costo:** desde $3,000 MXN una vez, más hosting. **Curva:** ninguna, porque no lo haces tú.
 
 Lo bueno: el sitio pesa lo que tiene que pesar (sin plugins acumulados), la estructura se diseña para las palabras con las que te buscan, y el código es tuyo. Se puede mover de servidor sin rehacer nada.
 
@@ -71,8 +71,8 @@ Lo malo: cuesta más al principio que un mes de constructor, y dependes de la ag
 
 | | Wix | Squarespace | WordPress | A la medida |
 |---|---|---|---|---|
-| Costo primer año | ~$250 USD | ~$250 USD | ~$300 USD | desde $349 USD |
-| Costo año 5 | ~$1,250 USD | ~$1,250 USD | ~$1,500 USD | ~$700 USD |
+| Costo primer año | ~$250 USD | ~$250 USD | ~$300 USD | desde $3,000 MXN (≈ $154 USD) |
+| Costo año 5 | ~$1,250 USD | ~$1,250 USD | ~$1,500 USD | ~$500 USD |
 | Horas tuyas | 20–40 | 15–30 | 40–80 | 3–5 |
 | Velocidad | Media | Media | Depende | Alta |
 | Te lo puedes llevar | No | No | Sí | Sí |

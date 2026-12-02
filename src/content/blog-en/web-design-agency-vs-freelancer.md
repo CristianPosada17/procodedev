@@ -83,4 +83,4 @@ Whoever answers all five with numbers and no hedging is the safe bet, agency or 
 
 ---
 
-**Where ProCode fits:** a founder-led agency. You talk to the person who codes the site, prices are published, and the domain and hosting are always in your name. Here's [how I build websites](/en/services/web-development/), [the prices](/en/pricing/), and [the maintenance plan](/en/services/website-maintenance/) from $79 a month.
+**Where ProCode fits:** a founder-led agency. You talk to the person who codes the site, prices are published, and the domain and hosting are always in your name. Here's [how I build websites](/en/services/web-development/), [the prices](/en/pricing/), and [the maintenance plan](/en/services/website-maintenance/) from $40 a month.

@@ -316,7 +316,7 @@ export const translations = {
       // un buscador con IA toma como resumen de la empresa.
       eyebrow: "// qué hace ProCode Systems",
       before:
-        "ProCode Systems es una agencia de diseño web y marketing digital con sede en Durango, México. Diseña páginas web a la medida, desde $349 USD, para que negocios de servicios en Estados Unidos y México conviertan visitas en",
+        "ProCode Systems es una agencia de diseño web y marketing digital con sede en Durango, México. Diseña páginas web a la medida, desde $3,000 MXN, para que negocios de servicios en Estados Unidos y México conviertan visitas en",
       highlight: "llamadas, mensajes y citas",
       after: ", con web, formularios, agenda y medición conectados.",
       pillars: ["Web", "Formularios", "Agenda", "Medición"],
@@ -325,7 +325,7 @@ export const translations = {
       // animado (visitas → cuatro piezas → resultados).
       facts: [
         { label: "Sede", value: "Durango, México" },
-        { label: "Desde", value: "$349 USD" },
+        { label: "Desde", value: "$3,000 MXN" },
         { label: "Mercados", value: "EE. UU. y México" },
         { label: "Para", value: "Negocios de servicios" },
       ],
@@ -811,10 +811,10 @@ export const translations = {
       titleHighlight: "venda por ti.",
       titleB: "",
       subtitle:
-        "Precios base publicados en dólares, sin llamada de ventas para conocerlos y sin contratos de 12 meses. Elige por dónde empezar; confirmamos el alcance y la inversión antes de iniciar.",
+        "Precios base publicados en pesos mexicanos, sin llamada de ventas para conocerlos y sin contratos de 12 meses. Elige por dónde empezar; confirmamos el alcance y la inversión antes de iniciar.",
       popular: "Más elegido",
       finePrintTitle: "Letra pequeña",
-      currencyNoteUsd: "Todos los importes están en dólares estadounidenses (USD). Los proyectos web son de pago único; Soporte Web se cobra mes a mes. Dominio, hosting, correo y herramientas con suscripción se pagan aparte, directo a cada proveedor y a tu nombre.",
+      currencyNoteUsd: "Todos los importes están en pesos mexicanos (MXN). Los proyectos web son de pago único; Soporte Web, los planes de marketing y los de redes sociales se cobran mes a mes. Dominio, hosting, correo y herramientas con suscripción se pagan aparte, directo a cada proveedor y a tu nombre.",
       // ── Auditoría Estratégica Integral · el producto de entrada ──
       // Septiembre de 2026: el Diagnóstico de $149 se acreditaba entero al
       // proyecto, así que era un paso de venta disfrazado de producto. La
@@ -866,7 +866,7 @@ export const translations = {
       extrasTitle: "Servicios adicionales",
       extrasSubtitle:
         "Complementos para mantener tu sitio creciendo y actualizado.",
-      note: "Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar. Crecimiento+ (desde $499 USD/mes) y Marketing Digital (desde $899 USD/mes) confirman su total tras la reunión inicial; la Auditoría Estratégica se cotiza tras esa reunión, porque depende del estado de tu negocio.",
+      note: "Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar. Crecimiento+ (desde $5,275 MXN/mes) y Marketing Digital (desde $8,775 MXN/mes) confirman su total tras la reunión inicial; la Auditoría Estratégica se cotiza tras esa reunión, porque depende del estado de tu negocio.",
       baseNote: "Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar.",
       quotedScopeNote:
         "En Crecimiento+ y Marketing Digital, la cantidad, la frecuencia, las plataformas y los entregables se definen en la propuesta aprobada. Los honorarios de gestión no incluyen la inversión publicitaria, que pagas directo a Google o a Meta, ni herramientas externas con suscripción.",
@@ -886,11 +886,86 @@ export const translations = {
         "Cada proyecto incluye rondas de revisión sobre el alcance acordado y soporte inicial tras el lanzamiento. Lo que añade páginas o funciones nuevas se cotiza antes de hacerlo.",
         "Dominio, hosting, correo y herramientas con suscripción se pagan aparte, directo al proveedor, y se renuevan según cada proveedor.",
         "Soporte Web y Crecimiento+ no tienen permanencia. Marketing Digital pide un mínimo de 3 meses.",
+        "Los planes de redes sociales piden un mínimo de 3 meses y no incluyen sesiones de grabación: si quieres que grabemos en tu negocio, la sesión se cotiza por separado.",
+      ],
+      // ── Planes de redes sociales (diciembre de 2026) ──
+      // Los mismos planes y precios de la landing de Durango, pero sin las
+      // sesiones de grabación: aquí el cliente graba con nuestra guía y la
+      // sesión presencial se cotiza aparte.
+      socialSummaryTitle: "Redes sociales",
+      socialSubtitle:
+        "Contenido, reels y gestión de Facebook e Instagram, con precio fijo al mes. Los planes no incluyen sesiones de grabación: editamos con el material que tú nos envías, con los guiones y la guía que te mandamos.",
+      socialNote:
+        "¿Quieres que grabemos en tu negocio? La sesión de grabación se cotiza por separado. Para negocios más grandes o con varias sucursales armamos un plan a la medida. Los planes no incluyen respuesta de mensajes ni gestión de ventas, y la inversión en anuncios de Meta se paga aparte, directo a la plataforma.",
+      social: [
+        {
+          badge: "Para empezar",
+          name: "Presencia",
+          pricePrefix: "",
+          price: "3,525",
+          quoteLabel: "",
+          currency: "MXN / mes",
+          priceNote: "mensual · mínimo 3 meses",
+          forWho: "Contenido y publicaciones consistentes en tus redes",
+          href: "digitalMarketing",
+          commitmentNote: "",
+          features: [
+            "8 publicaciones al mes: 2 reels, 2 carruseles y 4 diseños",
+            "Reels editados con el material que tú nos envías",
+            "Planeación, copy, programación y reporte básico",
+            "Facebook e Instagram",
+            "No incluye campañas pagadas",
+          ],
+          cta: "Quiero el plan Presencia",
+          highlighted: false,
+        },
+        {
+          badge: "Recomendado",
+          name: "Crecimiento Local",
+          pricePrefix: "",
+          price: "6,575",
+          quoteLabel: "",
+          currency: "MXN / mes",
+          priceNote: "mensual · mínimo 3 meses",
+          forWho: "Contenido, reels y gestión integral de tus redes",
+          href: "digitalMarketing",
+          commitmentNote: "",
+          features: [
+            "12 publicaciones al mes: 4 reels, 4 carruseles y 4 diseños",
+            "Guiones y guía de grabación; editamos el material que nos envías",
+            "Estrategia de contenido mensual",
+            "Administración de Facebook e Instagram",
+            "Revisión de resultados y reunión mensual",
+          ],
+          cta: "Quiero el plan Crecimiento Local",
+          highlighted: true,
+        },
+        {
+          badge: "Con publicidad",
+          name: "Impulso Digital",
+          pricePrefix: "",
+          price: "10,575",
+          quoteLabel: "",
+          currency: "MXN / mes",
+          priceNote: "mensual · mínimo 3 meses · anuncios aparte",
+          forWho: "Contenido, redes sociales y publicidad pagada",
+          href: "digitalMarketing",
+          commitmentNote: "",
+          features: [
+            "2 a 4 reels por semana y 5 carruseles o diseños por semana",
+            "Todo lo del plan Crecimiento Local",
+            "1 campaña de Meta Ads gestionada · la inversión en anuncios va aparte",
+            "Seguimiento de prospectos y optimización periódica",
+          ],
+          cta: "Quiero el plan Impulso Digital",
+          highlighted: false,
+        },
       ],
       // ── Escalera mensual: soporte → crecimiento → todo incluido ──
       // Sustituye al bloque único de mantenimiento. El objetivo del análisis de
-      // mercado era crear techo de expansión: un cliente de $79 puede subir a
-      // $349 y de ahí a $1,100 sin cambiar de proveedor.
+      // mercado era crear techo de expansión: un cliente de Soporte Web puede
+      // subir a Crecimiento+ y de ahí a Marketing Digital sin cambiar de
+      // proveedor.
       monthlyTitle: "Planes mensuales: mantenimiento web y SEO local",
       monthlySubtitle:
         "Los tres planes tienen precio base publicado. En Crecimiento+ y Marketing Digital el total se confirma con tu negocio: primero una reunión inicial para conocerlo y un diagnóstico, y de ahí sale el alcance final.",
@@ -901,9 +976,9 @@ export const translations = {
           badge: "Base · Continuidad",
           name: "Soporte Web",
           pricePrefix: "Desde",
-          price: "79",
+          price: "775",
           quoteLabel: "",
-          currency: "USD / mes",
+          currency: "MXN / mes",
           currencyMonth: true,
           priceNote: "mensual · según el tamaño de tu sitio",
           forWho: "Para un sitio publicado que no quieres mantener tú",
@@ -923,16 +998,16 @@ export const translations = {
           ],
           cta: "Activar mi soporte",
           waText:
-            "Hola Cristian, Me interesa el plan de Soporte Web (desde $79 USD al mes). Quiero mantener mi sitio rápido y seguro y recibir el reporte mensual. ¿Cómo lo activo?",
+            "Hola Cristian, Me interesa el plan de Soporte Web (desde $775 MXN al mes). Quiero mantener mi sitio rápido y seguro y recibir el reporte mensual. ¿Cómo lo activo?",
           highlighted: false,
         },
         {
           badge: "Nuevo · Más recomendado",
           name: "Crecimiento+",
           pricePrefix: "Desde",
-          price: "499",
+          price: "5,275",
           quoteLabel: "",
-          currency: "USD / mes",
+          currency: "MXN / mes",
           currencyMonth: true,
           priceNote:
             "mensual · el total se confirma tras la reunión inicial y el diagnóstico",
@@ -954,16 +1029,16 @@ export const translations = {
           ],
           cta: "Solicitar reunión inicial",
           waText:
-            "Hola Cristian, Me interesa el plan Crecimiento+ (desde $499 USD al mes) con Perfil de Empresa en Google, publicaciones semanales, gestión de reseñas y SEO local. ¿Podemos agendar la reunión inicial?",
+            "Hola Cristian, Me interesa el plan Crecimiento+ (desde $5,275 MXN al mes) con Perfil de Empresa en Google, publicaciones semanales, gestión de reseñas y SEO local. ¿Podemos agendar la reunión inicial?",
           highlighted: true,
         },
         {
           badge: "Plan completo · Captación",
           name: "Marketing Digital",
           pricePrefix: "Desde",
-          price: "899",
+          price: "8,775",
           quoteLabel: "",
-          currency: "USD / mes",
+          currency: "MXN / mes",
           currencyMonth: true,
           priceNote:
             "mensual · el total se confirma tras la reunión inicial y el diagnóstico",
@@ -984,15 +1059,15 @@ export const translations = {
           ],
           cta: "Solicitar reunión inicial",
           waText:
-            "Hola Cristian, Me interesa el plan de Marketing Digital (desde $899 USD al mes): campañas, SEO completo y reporte mensual. ¿Podemos agendar la reunión inicial?",
+            "Hola Cristian, Me interesa el plan de Marketing Digital (desde $8,775 MXN al mes): campañas, SEO completo y reporte mensual. ¿Podemos agendar la reunión inicial?",
           highlighted: false,
         },
       ],
       packages: [
         {
           name: "Landing Page",
-          price: "349",
-          currency: "USD",
+          price: "3,000",
+          currency: "MXN",
           pricePrefix: "Desde",
           priceNote: "pago único",
           forWho: "Para lanzar un servicio, una promoción o una campaña",
@@ -1009,13 +1084,13 @@ export const translations = {
           ],
           cta: "Quiero mi landing",
           waText:
-            "Hola Cristian, Me interesa la Landing Page (desde $349 USD). Quiero una página enfocada en captar clientes. ¿Me pueden dar más información?",
+            "Hola Cristian, Me interesa la Landing Page (desde $3,000 MXN). Quiero una página enfocada en captar clientes. ¿Me pueden dar más información?",
           highlighted: false,
         },
         {
           name: "Sitio Web 4–6 páginas",
-          price: "899",
-          currency: "USD",
+          price: "8,525",
+          currency: "MXN",
           pricePrefix: "Desde",
           priceNote: "pago único",
           forWho: "Para un negocio establecido con varios servicios",
@@ -1032,13 +1107,13 @@ export const translations = {
           ],
           cta: "Empezar mi sitio",
           waText:
-            "Hola Cristian, Me interesa el Sitio Web de 4 a 6 páginas (desde $899 USD). Quiero llevar mi negocio completo a internet con una estructura que venda. ¿Cómo iniciamos?",
+            "Hola Cristian, Me interesa el Sitio Web de 4 a 6 páginas (desde $8,525 MXN). Quiero llevar mi negocio completo a internet con una estructura que venda. ¿Cómo iniciamos?",
           highlighted: true,
         },
         {
           name: "Sitio Web 8–12 páginas",
-          price: "1,499",
-          currency: "USD",
+          price: "14,575",
+          currency: "MXN",
           pricePrefix: "Desde",
           priceNote: "pago único",
           forWho: "Para varias líneas de servicio, ciudades o sucursales",
@@ -1055,15 +1130,15 @@ export const translations = {
           ],
           cta: "Cotizar mi web",
           waText:
-            "Hola Cristian, Me interesa el Sitio Web de 8 a 12 páginas (desde $1,499 USD) con integraciones. Me gustaría cotizarlo. ¿Podemos platicar?",
+            "Hola Cristian, Me interesa el Sitio Web de 8 a 12 páginas (desde $14,575 MXN) con integraciones. Me gustaría cotizarlo. ¿Podemos platicar?",
           highlighted: false,
         },
       ],
       extras: [
         {
           name: "Rediseño web",
-          price: "Desde $899",
-          unit: "USD · pago único · según el tamaño actual",
+          price: "Desde $8,525",
+          unit: "MXN · pago único · según el tamaño actual",
           forWho: "Para un sitio que ya tienes y no está funcionando",
           href: "webDev",
           description:
@@ -1071,8 +1146,8 @@ export const translations = {
         },
         {
           name: "Optimización web",
-          price: "Desde $349",
-          unit: "USD · pago único",
+          price: "Desde $3,000",
+          unit: "MXN · pago único",
           forWho: "Para mejorar velocidad y claridad sin rehacer el sitio",
           href: "",
           description:
@@ -1080,8 +1155,8 @@ export const translations = {
         },
         {
           name: "Página adicional",
-          price: "Desde $199",
-          unit: "USD · pago único",
+          price: "Desde $1,775",
+          unit: "MXN · pago único",
           forWho: "Para un sitio que ya hicimos juntos",
           href: "",
           description:
@@ -1089,8 +1164,8 @@ export const translations = {
         },
         {
           name: "Ajustes urgentes",
-          price: "Desde $99",
-          unit: "USD · pago único",
+          price: "Desde $875",
+          unit: "MXN · pago único",
           forWho: "Para cambios puntuales fuera de alcance",
           href: "",
           description:
@@ -1126,7 +1201,7 @@ export const translations = {
         {
           question: "¿Cuánto cuesta una página web para un negocio?",
           answer:
-            "Una landing page desde $349 USD, un sitio de 4 a 6 páginas desde $899 USD y uno de 8 a 12 páginas desde $1,499 USD, en pago único. Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar. No necesitas una llamada de ventas para conocerlos.",
+            "Una landing page desde $3,000 MXN, un sitio de 4 a 6 páginas desde $8,525 MXN y uno de 8 a 12 páginas desde $14,575 MXN, en pago único. Los precios publicados corresponden al alcance base de cada servicio. El total puede variar según páginas, idiomas, contenido, integraciones o complejidad. Confirmamos el alcance y la inversión antes de iniciar. No necesitas una llamada de ventas para conocerlos.",
         },
         {
           question:
@@ -1142,7 +1217,7 @@ export const translations = {
         {
           question: "¿Qué diferencia hay entre Soporte Web y Crecimiento+?",
           answer:
-            "Soporte Web (desde $79 USD/mes) mantiene tu página viva: seguridad, velocidad, respaldos, cambios menores y tu reporte mensual. Crecimiento+ incluye todo eso y además trabaja para que te encuentren: Perfil de Empresa en Google con publicaciones semanales, gestión de reseñas, SEO local y contenido e información del negocio pensados para buscadores y respuestas con IA. Uno cuida lo que ya tienes; el otro trabaja para que más clientes te encuentren. Crecimiento+ empieza desde $499 USD al mes; el total final depende de en qué estado esté tu presencia digital y se confirma tras la reunión inicial y la auditoría.",
+            "Soporte Web (desde $775 MXN/mes) mantiene tu página viva: seguridad, velocidad, respaldos, cambios menores y tu reporte mensual. Crecimiento+ incluye todo eso y además trabaja para que te encuentren: Perfil de Empresa en Google con publicaciones semanales, gestión de reseñas, SEO local y contenido e información del negocio pensados para buscadores y respuestas con IA. Uno cuida lo que ya tienes; el otro trabaja para que más clientes te encuentren. Crecimiento+ empieza desde $5,275 MXN al mes; el total final depende de en qué estado esté tu presencia digital y se confirma tras la reunión inicial y la auditoría.",
         },
         {
           question: "¿Los planes mensuales tienen contrato de permanencia?",
@@ -1162,7 +1237,7 @@ export const translations = {
         {
           question: "¿El precio de la página web incluye dominio y hosting?",
           answer:
-            "Incluye configurarlos, no pagarlos. Te oriento y configuro dominio, hosting y correo profesional, y quedan a tu nombre. Su costo lo pagas tú directo al proveedor —el dominio y el hosting suelen sumar entre $60 y $120 USD al año— y se renuevan cada año; el correo profesional puede tener su propia suscripción. Si ya cuentas con ellos, trabajo sobre tu infraestructura actual.",
+            "Incluye configurarlos, no pagarlos. Te oriento y configuro dominio, hosting y correo profesional, y quedan a tu nombre. Su costo lo pagas tú directo al proveedor —el dominio y el hosting suelen sumar entre $1,200 y $2,400 MXN al año— y se renuevan cada año; el correo profesional puede tener su propia suscripción. Si ya cuentas con ellos, trabajo sobre tu infraestructura actual.",
         },
         {
           question: "¿Puedo editar mi página web yo mismo después?",
@@ -1182,7 +1257,7 @@ export const translations = {
         {
           question: "¿Qué pasa después de la entrega?",
           answer:
-            "Publicamos, revisamos juntos que formularios, WhatsApp y medición funcionen y te entrego los accesos. El proyecto incluye rondas de revisión sobre el alcance acordado y soporte inicial tras el lanzamiento, con la duración que fije la propuesta. Después puedes quedarte solo con el sitio —pagando únicamente dominio, hosting y las herramientas que uses— o contratar Soporte Web, desde $79 USD al mes, si prefieres que alguien lo mantenga.",
+            "Publicamos, revisamos juntos que formularios, WhatsApp y medición funcionen y te entrego los accesos. El proyecto incluye rondas de revisión sobre el alcance acordado y soporte inicial tras el lanzamiento, con la duración que fije la propuesta. Después puedes quedarte solo con el sitio —pagando únicamente dominio, hosting y las herramientas que uses— o contratar Soporte Web, desde $775 MXN al mes, si prefieres que alguien lo mantenga.",
         },
       ],
     },
@@ -1317,8 +1392,8 @@ export const translations = {
       subtitle:
         "Cada paquete muestra su precio base y lo que incluye. Confirmamos el alcance y la inversión antes de iniciar.",
       fromLabel: "Desde",
-      amount: "349",
-      currency: "USD",
+      amount: "3,000",
+      currency: "MXN",
       amountNote: "landing page completa · pago único",
       cta: "Ver todos los precios",
     },
@@ -1350,12 +1425,12 @@ export const translations = {
         {
           question: "Necesito una página web para mi negocio. ¿Por dónde empiezo?",
           answer:
-            "Por el servicio que más te deja, no por el sitio completo. Casi siempre arrancamos con una landing page, desde $349 USD, para ese servicio y, si trae clientes, crecemos a un sitio de 4 a 6 páginas. Así pruebas con poco riesgo y con el precio a la vista.",
+            "Por el servicio que más te deja, no por el sitio completo. Casi siempre arrancamos con una landing page, desde $3,000 MXN, para ese servicio y, si trae clientes, crecemos a un sitio de 4 a 6 páginas. Así pruebas con poco riesgo y con el precio a la vista.",
         },
         {
           question: "¿Cuánto cuesta y por qué no lo veo hasta el final?",
           answer:
-            "Sí lo ves: los precios base están publicados. Una landing page desde $349 USD, un sitio de 4 a 6 páginas desde $899 USD y uno de 8 a 12 páginas desde $1,499 USD. El total depende de páginas, idiomas, contenido e integraciones, y lo confirmamos antes de iniciar. No hay llamada de ventas para conocerlos ni contratos de 12 meses.",
+            "Sí lo ves: los precios base están publicados. Una landing page desde $3,000 MXN, un sitio de 4 a 6 páginas desde $8,525 MXN y uno de 8 a 12 páginas desde $14,575 MXN. El total depende de páginas, idiomas, contenido e integraciones, y lo confirmamos antes de iniciar. No hay llamada de ventas para conocerlos ni contratos de 12 meses.",
         },
         {
           question: "¿La llamada de 20 minutos tiene costo o compromiso?",
@@ -1384,7 +1459,7 @@ export const translations = {
         title:
           "Agencia de Diseño Web y Marketing Digital | ProCode Systems",
         description:
-          "Agencia de diseño web y marketing digital para negocios y pymes en Estados Unidos y México. Páginas a la medida desde $349 USD, en español e inglés.",
+          "Agencia de diseño web y marketing digital para negocios y pymes en Estados Unidos y México. Páginas a la medida desde $3,000 MXN, en español e inglés.",
         keywords:
           "agencia de diseño web, agencia de desarrollo web, agencia de diseño web y marketing digital, agencia de páginas web para negocios, empresa de diseño web, agencia de marketing digital, páginas web para pequeñas empresas, sitios web para captar clientes, desarrollador web en español, ProCode Systems",
         heroKicker: "Inicio",
@@ -1393,7 +1468,7 @@ export const translations = {
         title:
           "Diseño Web por Giro de Negocio | ProCode Systems",
         description:
-          "Diseño web para contratistas, consultorios, abogados, inmobiliarias y contadores. Elige tu giro y ve qué cambia en tu caso, con precios base en USD.",
+          "Diseño web para contratistas, consultorios, abogados, inmobiliarias y contadores. Elige tu giro y ve qué cambia en tu caso, con precios base en MXN.",
         keywords:
           "diseño web por sector, páginas web para negocios por industria, diseño web para contratistas, diseño web para consultorios, diseño web para inmobiliarias, diseño web para contadores, diseño web para abogados, diseño web para negocios locales, marketing digital para pymes, páginas web para pymes",
         heroTitleA: "Diseño web para negocios",
@@ -1407,7 +1482,7 @@ export const translations = {
       services: {
         title: "Servicios de Desarrollo Web y Marketing Digital | ProCode Systems",
         description:
-          "Servicios de desarrollo web y marketing digital para negocios: páginas a la medida desde $349 USD y planes de captación mensual desde $499 USD.",
+          "Servicios de desarrollo web y marketing digital para negocios: páginas a la medida desde $3,000 MXN y planes de captación mensual desde $5,275 MXN.",
         keywords:
           "servicios de desarrollo web y marketing digital, servicios de desarrollo web, servicios de diseño web, diseño web y marketing digital, empresa de diseño de páginas web, servicio de creación de páginas web, desarrollo web para negocios, marketing digital para negocios, diseño web y posicionamiento",
         heroTitleA: "Servicios de desarrollo web y",
@@ -1429,7 +1504,7 @@ export const translations = {
         title:
           "Precios de Páginas Web para Negocios | ProCode Systems",
         description:
-          "Cuánto cuesta una página web: landing desde $349, sitio de 4 a 6 páginas desde $899 y de 8 a 12 desde $1,499 USD. Soporte web desde $79 USD al mes.",
+          "Cuánto cuesta una página web: landing desde $3,000, sitio de 4 a 6 páginas desde $8,525 y de 8 a 12 desde $14,575 MXN. Soporte web desde $775 MXN al mes.",
         keywords:
           "precio de página web, cuánto cuesta una página web, costo de página web, precios de diseño de páginas web, paquetes de diseño de páginas web, presupuesto para una página web, cotización de diseño web, cuánto cuesta una página web para un negocio, mantenimiento web mensual",
         heroTitleA: "Precios de páginas web",
@@ -1473,7 +1548,7 @@ export const translations = {
           icon: "receipt",
           title: "Precios base publicados",
           description:
-            "Están en la página, en dólares. Sin llamada de ventas para conocerlos y sin contratos de 12 meses.",
+            "Están en la página, en pesos mexicanos. Sin llamada de ventas para conocerlos y sin contratos de 12 meses.",
         },
         {
           icon: "message-circle",
@@ -1593,13 +1668,13 @@ export const translations = {
     valueProp: {
       eyebrow: "// what ProCode Systems does",
       before:
-        "ProCode Systems is a web design and digital marketing agency based in Durango, Mexico. It builds custom websites, from $349 USD, that help service businesses in the US and Mexico turn visits into",
+        "ProCode Systems is a web design and digital marketing agency based in Durango, Mexico. It builds custom websites, from $154 USD, that help service businesses in the US and Mexico turn visits into",
       highlight: "calls, messages and appointments",
       after: ", with website, forms, booking and tracking connected.",
       pillars: ["Website", "Forms", "Booking", "Tracking"],
       facts: [
         { label: "Based in", value: "Durango, Mexico" },
-        { label: "From", value: "$349 USD" },
+        { label: "From", value: "$154 USD" },
         { label: "Markets", value: "US and Mexico" },
         { label: "For", value: "Service businesses" },
       ],
@@ -2064,7 +2139,7 @@ export const translations = {
         "Published base prices in US dollars, no sales call to see them and no 12-month contracts. Choose where to start; we confirm scope and investment before starting.",
       popular: "Most chosen",
       finePrintTitle: "Fine print",
-      currencyNoteUsd: "All amounts are in US dollars (USD). Website projects are one-time payments; Web Support is billed monthly. Domain, hosting, email and subscription tools are paid separately, directly to each provider and in your name.",
+      currencyNoteUsd: "All amounts are in US dollars (USD). Website projects are one-time payments; Web Support, the marketing plans and the social media plans are billed monthly. Domain, hosting, email and subscription tools are paid separately, directly to each provider and in your name.",
       // ── Strategic Business Audit · the paid entry point ──
       // See the Spanish block above and src/i18n/audit.ts for the why.
       advisory: {
@@ -2106,7 +2181,7 @@ export const translations = {
       },
       extrasTitle: "Add-on services",
       extrasSubtitle: "Extras to keep your site growing and up to date.",
-      note: "Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting. Growth+ (from $499 USD/mo) and Digital Marketing (from $899 USD/mo) confirm their total after the first meeting; the Strategic Audit is quoted after that meeting, because it depends on where your business stands.",
+      note: "Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting. Growth+ (from $271 USD/mo) and Digital Marketing (from $450 USD/mo) confirm their total after the first meeting; the Strategic Audit is quoted after that meeting, because it depends on where your business stands.",
       baseNote: "Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting.",
       quotedScopeNote:
         "For Growth+ and Digital Marketing, the quantity, frequency, platforms and deliverables are set in the approved proposal. Management fees do not include ad spend, which you pay directly to Google or Meta, or external subscription tools.",
@@ -2126,11 +2201,81 @@ export const translations = {
         "Every project includes review rounds on the agreed scope and initial support after launch. Anything that adds pages or new features is quoted before it is done.",
         "Domain, hosting, email and subscription tools are paid separately, directly to the provider, and renew on each provider's terms.",
         "Web Support and Growth+ have no lock-in. Digital Marketing asks for a 3-month minimum.",
+        "The social media plans ask for a 3-month minimum and do not include video shoots: if you want us to film at your business, the shoot is quoted separately.",
+      ],
+      socialSummaryTitle: "Social media",
+      socialSubtitle:
+        "Content, reels and Facebook and Instagram management, at a fixed monthly price. The plans do not include video shoots: we edit the footage you send us, using the scripts and shooting guide we give you.",
+      socialNote:
+        "Want us to film at your business? The shoot is quoted separately. For larger businesses or several locations we put together a custom plan. The plans do not include replying to messages or sales management, and Meta ad spend is paid separately, directly to the platform.",
+      social: [
+        {
+          badge: "To get started",
+          name: "Presence",
+          pricePrefix: "",
+          price: "181",
+          quoteLabel: "",
+          currency: "USD / mo",
+          priceNote: "monthly · 3-month minimum",
+          forWho: "Consistent content and posting on your social media",
+          href: "digitalMarketing",
+          commitmentNote: "",
+          features: [
+            "8 posts a month: 2 reels, 2 carousels and 4 designs",
+            "Reels edited from the footage you send us",
+            "Planning, copy, scheduling and a basic report",
+            "Facebook and Instagram",
+            "Paid campaigns not included",
+          ],
+          cta: "I want the Presence plan",
+          highlighted: false,
+        },
+        {
+          badge: "Recommended",
+          name: "Local Growth",
+          pricePrefix: "",
+          price: "337",
+          quoteLabel: "",
+          currency: "USD / mo",
+          priceNote: "monthly · 3-month minimum",
+          forWho: "Content, reels and full social media management",
+          href: "digitalMarketing",
+          commitmentNote: "",
+          features: [
+            "12 posts a month: 4 reels, 4 carousels and 4 designs",
+            "Scripts and a shooting guide; we edit the footage you send",
+            "Monthly content strategy",
+            "Facebook and Instagram management",
+            "Results review and a monthly meeting",
+          ],
+          cta: "I want the Local Growth plan",
+          highlighted: true,
+        },
+        {
+          badge: "With advertising",
+          name: "Digital Boost",
+          pricePrefix: "",
+          price: "542",
+          quoteLabel: "",
+          currency: "USD / mo",
+          priceNote: "monthly · 3-month minimum · ads separate",
+          forWho: "Content, social media and paid advertising",
+          href: "digitalMarketing",
+          commitmentNote: "",
+          features: [
+            "2 to 4 reels a week and 5 carousels or designs a week",
+            "Everything in Local Growth",
+            "1 managed Meta Ads campaign · ad spend is separate",
+            "Lead follow-up and ongoing optimization",
+          ],
+          cta: "I want the Digital Boost plan",
+          highlighted: false,
+        },
       ],
       // ── Monthly ladder: support → growth → all-in ──
       // Replaces the single maintenance block. The market analysis called for a
-      // ceiling to expand into: a $79 client can move to $349 and then $1,100
-      // without ever changing vendors.
+      // ceiling to expand into: a Web Support client can move to Growth+ and
+      // then Digital Marketing without ever changing vendors.
       monthlyTitle: "Monthly plans: website maintenance and local SEO",
       monthlySubtitle:
         "All three plans have a published base price. For Growth+ and Digital Marketing the total is confirmed with your business: a first meeting to understand it, a diagnosis, and the final scope comes out of that.",
@@ -2141,7 +2286,7 @@ export const translations = {
           badge: "Base · Continuity",
           name: "Web Support",
           pricePrefix: "From",
-          price: "79",
+          price: "40",
           quoteLabel: "",
           currency: "USD / mo",
           currencyMonth: true,
@@ -2163,14 +2308,14 @@ export const translations = {
           ],
           cta: "Activate my support",
           waText:
-            "Hi Cristian, I'm interested in the Web Support plan (from $79 USD/mo). I want to keep my site fast and secure and get the monthly report. How do I activate it?",
+            "Hi Cristian, I'm interested in the Web Support plan (from $40 USD/mo). I want to keep my site fast and secure and get the monthly report. How do I activate it?",
           highlighted: false,
         },
         {
           badge: "New · Most recommended",
           name: "Growth+",
           pricePrefix: "From",
-          price: "499",
+          price: "271",
           quoteLabel: "",
           currency: "USD / mo",
           currencyMonth: true,
@@ -2194,14 +2339,14 @@ export const translations = {
           ],
           cta: "Request a first meeting",
           waText:
-            "Hi Cristian, I'm interested in the Growth+ plan (from $499 USD/mo) with Google Business Profile, weekly posts, review management and local SEO. Can we book the first meeting?",
+            "Hi Cristian, I'm interested in the Growth+ plan (from $271 USD/mo) with Google Business Profile, weekly posts, review management and local SEO. Can we book the first meeting?",
           highlighted: true,
         },
         {
           badge: "Full plan · Acquisition",
           name: "Digital Marketing",
           pricePrefix: "From",
-          price: "899",
+          price: "450",
           quoteLabel: "",
           currency: "USD / mo",
           currencyMonth: true,
@@ -2224,14 +2369,14 @@ export const translations = {
           ],
           cta: "Request a first meeting",
           waText:
-            "Hi Cristian, I'm interested in the Digital Marketing plan (from $899 USD/mo): campaigns, full SEO and the monthly report. Can we book the first meeting?",
+            "Hi Cristian, I'm interested in the Digital Marketing plan (from $450 USD/mo): campaigns, full SEO and the monthly report. Can we book the first meeting?",
           highlighted: false,
         },
       ],
       packages: [
         {
           name: "Landing Page",
-          price: "349",
+          price: "154",
           currency: "USD",
           pricePrefix: "From",
           priceNote: "one-time",
@@ -2249,12 +2394,12 @@ export const translations = {
           ],
           cta: "I want my landing",
           waText:
-            "Hi Cristian, I'm interested in the Landing Page (from $349 USD). I want a page focused on capturing clients. Can you tell me more?",
+            "Hi Cristian, I'm interested in the Landing Page (from $154 USD). I want a page focused on capturing clients. Can you tell me more?",
           highlighted: false,
         },
         {
           name: "Website 4–6 pages",
-          price: "899",
+          price: "437",
           currency: "USD",
           pricePrefix: "From",
           priceNote: "one-time",
@@ -2272,12 +2417,12 @@ export const translations = {
           ],
           cta: "Start my site",
           waText:
-            "Hi Cristian, I'm interested in the 4–6 page Website (from $899 USD). I want to take my whole business online with a structure that sells. How do we start?",
+            "Hi Cristian, I'm interested in the 4–6 page Website (from $437 USD). I want to take my whole business online with a structure that sells. How do we start?",
           highlighted: true,
         },
         {
           name: "Website 8–12 pages",
-          price: "1,499",
+          price: "747",
           currency: "USD",
           pricePrefix: "From",
           priceNote: "one-time",
@@ -2295,14 +2440,14 @@ export const translations = {
           ],
           cta: "Quote my site",
           waText:
-            "Hi Cristian, I'm interested in the 8–12 page Website (from $1,499 USD) with integrations. I'd like a quote. Can we talk?",
+            "Hi Cristian, I'm interested in the 8–12 page Website (from $747 USD) with integrations. I'd like a quote. Can we talk?",
           highlighted: false,
         },
       ],
       extras: [
         {
           name: "Website redesign",
-          price: "From $899",
+          price: "From $437",
           unit: "USD · one-time · depends on current size",
           forWho: "For a site you already have that isn't working",
           href: "webDev",
@@ -2311,7 +2456,7 @@ export const translations = {
         },
         {
           name: "Website optimization",
-          price: "From $349",
+          price: "From $154",
           unit: "USD · one-time",
           forWho: "To improve speed and clarity without a rebuild",
           href: "",
@@ -2320,7 +2465,7 @@ export const translations = {
         },
         {
           name: "Extra page",
-          price: "From $199",
+          price: "From $91",
           unit: "USD · one-time",
           forWho: "For a site we already built together",
           href: "",
@@ -2328,7 +2473,7 @@ export const translations = {
         },
         {
           name: "Urgent tweaks",
-          price: "From $99",
+          price: "From $45",
           unit: "USD · one-time",
           forWho: "For one-off changes outside the scope",
           href: "",
@@ -2365,7 +2510,7 @@ export const translations = {
         {
           question: "How much does a website cost with you?",
           answer:
-            "A landing page starts at $349 USD, a 4–6 page site at $899 USD and an 8–12 page site at $1,499 USD, as one-time payments. Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting. You don't need a sales call to see them.",
+            "A landing page starts at $154 USD, a 4–6 page site at $437 USD and an 8–12 page site at $747 USD, as one-time payments. Published prices cover each service's base scope. The total can vary with pages, languages, content, integrations or complexity. We confirm scope and investment before starting. You don't need a sales call to see them.",
         },
         {
           question:
@@ -2381,7 +2526,7 @@ export const translations = {
         {
           question: "What's the difference between Web Support and Growth+?",
           answer:
-            "Web Support (from $79 USD/mo) keeps your site alive: security, speed, backups, minor changes and your monthly report. Growth+ includes all of that and also works to get you found: Google Business Profile with weekly posts, review management, local SEO, and content and business information prepared for search engines and AI answers. One protects what you have; the other works to get more clients to find you. Growth+ starts from $499 USD/mo; the final total depends on where your digital presence stands and is confirmed after the first meeting and the audit.",
+            "Web Support (from $40 USD/mo) keeps your site alive: security, speed, backups, minor changes and your monthly report. Growth+ includes all of that and also works to get you found: Google Business Profile with weekly posts, review management, local SEO, and content and business information prepared for search engines and AI answers. One protects what you have; the other works to get more clients to find you. Growth+ starts from $271 USD/mo; the final total depends on where your digital presence stands and is confirmed after the first meeting and the audit.",
         },
         {
           question: "Do the monthly plans have a lock-in contract?",
@@ -2421,7 +2566,7 @@ export const translations = {
         {
           question: "What happens after delivery?",
           answer:
-            "We go live, check together that forms, WhatsApp and tracking work, and I hand over the access. The project includes review rounds on the agreed scope and initial support after launch, for the period set in the proposal. After that you can keep the site on your own — paying only for domain, hosting and whatever tools you use — or hire Web Support, from $79 USD a month, if you'd rather someone maintain it.",
+            "We go live, check together that forms, WhatsApp and tracking work, and I hand over the access. The project includes review rounds on the agreed scope and initial support after launch, for the period set in the proposal. After that you can keep the site on your own — paying only for domain, hosting and whatever tools you use — or hire Web Support, from $40 USD a month, if you'd rather someone maintain it.",
         },
       ],
     },
@@ -2549,7 +2694,7 @@ export const translations = {
       subtitle:
         "Every package shows its base price and what it includes. We confirm scope and investment before starting.",
       fromLabel: "From",
-      amount: "349",
+      amount: "154",
       currency: "USD",
       amountNote: "complete landing page · one-time",
       cta: "See all pricing",
@@ -2580,12 +2725,12 @@ export const translations = {
         {
           question: "I need a website for my business. Where do I start?",
           answer:
-            "With the service that pays you best, not the whole site. We usually start with a landing page, from $349 USD, for that one service and, if it brings clients in, grow into a 4–6 page site. Low risk, price in plain sight.",
+            "With the service that pays you best, not the whole site. We usually start with a landing page, from $154 USD, for that one service and, if it brings clients in, grow into a 4–6 page site. Low risk, price in plain sight.",
         },
         {
           question: "What does it cost, and why don't I see it until the end?",
           answer:
-            "You do see it: base pricing is published. A landing page from $349 USD, a 4–6 page site from $899 USD and an 8–12 page site from $1,499 USD. The total depends on pages, languages, content and integrations, and we confirm it before starting. There's no sales call to find out and no 12-month contracts.",
+            "You do see it: base pricing is published. A landing page from $154 USD, a 4–6 page site from $437 USD and an 8–12 page site from $747 USD. The total depends on pages, languages, content and integrations, and we confirm it before starting. There's no sales call to find out and no 12-month contracts.",
         },
         {
           question: "Does the 20-minute call cost anything or commit me?",
@@ -2614,7 +2759,7 @@ export const translations = {
         title:
           "Web Design & Digital Marketing Agency | ProCode Systems",
         description:
-          "Web design and digital marketing for small businesses in the U.S. and Mexico. Custom websites from $349 USD, with forms, WhatsApp and tracking.",
+          "Web design and digital marketing for small businesses in the U.S. and Mexico. Custom websites from $154 USD, with forms, WhatsApp and tracking.",
         keywords:
           "web design agency, small business web design agency, website design company for small business, digital marketing agency, web development agency, bilingual website design services, spanish website design services, bilingual web developer, ProCode Systems",
         heroKicker: "Home",
@@ -2633,7 +2778,7 @@ export const translations = {
       services: {
         title: "Web Development & Digital Marketing | ProCode Systems",
         description:
-          "Web development and digital marketing services for small businesses: custom websites from $349 USD and lead generation plans from $499 USD/mo.",
+          "Web development and digital marketing services for small businesses: custom websites from $154 USD and lead generation plans from $271 USD/mo.",
         keywords:
           "web development and digital marketing services, web development services for small business, website design and marketing services, small business web development, small business digital marketing services, local SEO services for small businesses, conversion-focused design",
         heroTitleA: "Web development and",
@@ -2655,7 +2800,7 @@ export const translations = {
         title:
           "How Much a Small Business Website Costs | ProCode Systems",
         description:
-          "Small business website pricing: landing page from $349, 4–6 page site from $899, 8–12 pages from $1,499 USD and Web Support from $79 USD a month.",
+          "Small business website pricing: landing page from $154, 4–6 page site from $437, 8–12 pages from $747 USD and Web Support from $40 USD a month.",
         keywords:
           "how much a small business website costs, small business website pricing, website design packages, how much does a website cost, monthly website maintenance, local SEO plan pricing",
         heroTitleA: "How much a small business",
@@ -2869,7 +3014,7 @@ export const relatedLinks: Record<
         {
           label: "Precios de páginas web",
           href: "/precios/",
-          hint: "Todos los paquetes con su precio base en USD",
+          hint: "Todos los paquetes con su precio base en MXN",
         },
         {
           label: "Diseño web por sector",
@@ -2892,7 +3037,7 @@ export const relatedLinks: Record<
         {
           label: "Diseño de landing pages",
           href: "/servicios/landing-pages/",
-          hint: "Una página, un objetivo, desde $349 USD",
+          hint: "Una página, un objetivo, desde $3,000 MXN",
         },
         {
           label: "Servicio de SEO",
@@ -2902,7 +3047,7 @@ export const relatedLinks: Record<
         {
           label: "Mantenimiento web",
           href: "/servicios/mantenimiento-web/",
-          hint: "Actualizaciones, respaldos y soporte desde $79 al mes",
+          hint: "Actualizaciones, respaldos y soporte desde $775 al mes",
         },
       ],
     },
@@ -2915,17 +3060,17 @@ export const relatedLinks: Record<
         {
           label: "Diseño y desarrollo de páginas web",
           href: "/servicios/desarrollo-web/",
-          hint: "Qué incluye el sitio de 4 a 6 páginas, desde $899 USD",
+          hint: "Qué incluye el sitio de 4 a 6 páginas, desde $8,525 MXN",
         },
         {
           label: "Diseño de landing pages",
           href: "/servicios/landing-pages/",
-          hint: "Qué incluye la landing, desde $349 USD",
+          hint: "Qué incluye la landing, desde $3,000 MXN",
         },
         {
           label: "Mantenimiento web",
           href: "/servicios/mantenimiento-web/",
-          hint: "Qué cubre el plan mensual desde $79 USD",
+          hint: "Qué cubre el plan mensual desde $775 MXN",
         },
       ],
     },
@@ -2998,7 +3143,7 @@ export const relatedLinks: Record<
         {
           label: "Landing page design",
           href: "/en/services/landing-pages/",
-          hint: "One page, one goal, from $349 USD",
+          hint: "One page, one goal, from $154 USD",
         },
         {
           label: "SEO services",
@@ -3008,7 +3153,7 @@ export const relatedLinks: Record<
         {
           label: "Website maintenance",
           href: "/en/services/website-maintenance/",
-          hint: "Updates, backups and support from $79 a month",
+          hint: "Updates, backups and support from $40 a month",
         },
       ],
     },
@@ -3021,17 +3166,17 @@ export const relatedLinks: Record<
         {
           label: "Small business website design",
           href: "/en/services/web-development/",
-          hint: "What the four-to-six page site, from $899 USD, includes",
+          hint: "What the four-to-six page site, from $437 USD, includes",
         },
         {
           label: "Landing page design",
           href: "/en/services/landing-pages/",
-          hint: "What the landing page, from $349 USD, includes",
+          hint: "What the landing page, from $154 USD, includes",
         },
         {
           label: "Website maintenance",
           href: "/en/services/website-maintenance/",
-          hint: "What the plan from $79 USD a month covers",
+          hint: "What the plan from $40 USD a month covers",
         },
       ],
     },

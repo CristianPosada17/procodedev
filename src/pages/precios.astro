@@ -33,6 +33,16 @@ const offerCatalog = [
           unit: "month" as const,
         },
   ),
+  ...pr.social.map((x) =>
+    x.quoteLabel
+      ? { title: `${x.name} — ${x.quoteLabel}`, description: x.description }
+      : {
+          title: `${x.name} — $${x.price} ${x.currency}`,
+          description: x.description,
+          minPrice: x.price,
+          unit: "month" as const,
+        },
+  ),
   ...pr.extras.map((x) => ({
     title: `${x.name} — ${x.price} ${x.unit}`,
     description: x.description,
@@ -68,8 +78,9 @@ const offerCatalog = [
       subtitle={meta.heroSubtitle}
       lead={meta.heroLead}
       stats={[
-        { label: lang === "es" ? "Proyectos web" : "Web projects", value: `${t.priceAnchor.fromLabel} $349`, note: lang === "es" ? "USD · pago único" : "USD · one-time" },
-        { label: lang === "es" ? "Planes mensuales" : "Monthly plans", value: `${t.priceAnchor.fromLabel} $79`, note: lang === "es" ? "USD · al mes" : "USD · per month" },
+        { label: lang === "es" ? "Proyectos web" : "Web projects", value: `${t.priceAnchor.fromLabel} $${pr.packages[0].price}`, note: lang === "es" ? "MXN · pago único" : "USD · one-time" },
+        { label: lang === "es" ? "Redes sociales" : "Social media", value: `${t.priceAnchor.fromLabel} $${pr.social[0].price}`, note: lang === "es" ? "MXN · al mes" : "USD · per month" },
+        { label: lang === "es" ? "Planes mensuales" : "Monthly plans", value: `${t.priceAnchor.fromLabel} $${pr.monthly[0].price}`, note: lang === "es" ? "MXN · al mes" : "USD · per month" },
       ]}
     >
       <VisualPricing slot="visual" lang={lang} />

@@ -27,7 +27,7 @@ const has = (list: readonly string[], key: string) => list.includes(key);
 /** Textos de las páginas que no tienen etiqueta propia en su módulo. */
 const FIXED: Record<Lang, Partial<Record<PageKey, { label: string; hint: string }>>> = {
   es: {
-    pricing: { label: "Precios", hint: "Todos los paquetes con su precio base en USD." },
+    pricing: { label: "Precios", hint: "Todos los paquetes con su precio base en MXN." },
     portfolio: { label: "Portafolio", hint: "Proyectos reales que puedes abrir y revisar." },
     contact: { label: "Llamada gratis de 20 minutos", hint: "Te digo qué le falta a tu negocio hoy." },
     services: { label: "Servicios", hint: "Desarrollo web y marketing digital." },

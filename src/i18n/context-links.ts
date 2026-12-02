@@ -35,7 +35,7 @@ export const contextBlocks: Record<Lang, Partial<Record<PageKey, RelatedBlock>>>
         {
           label: "Diseño de landing pages",
           href: "/servicios/landing-pages/",
-          hint: "Una página, un objetivo, desde $349 USD",
+          hint: "Una página, un objetivo, desde $3,000 MXN",
         },
         {
           label: "Servicio de SEO",
@@ -45,7 +45,7 @@ export const contextBlocks: Record<Lang, Partial<Record<PageKey, RelatedBlock>>>
         {
           label: "Mantenimiento web",
           href: "/servicios/mantenimiento-web/",
-          hint: "Actualizaciones, respaldos y soporte desde $79 al mes",
+          hint: "Actualizaciones, respaldos y soporte desde $775 al mes",
         },
       ],
     },
