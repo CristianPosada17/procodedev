@@ -253,10 +253,10 @@ export const durango = {
         id: "fersilva",
         name: "Fernanda Silva — Nutrióloga",
         short: "Fernanda Silva",
-        location: "Consulta en línea y presencial",
-        service: "Sitio web + agenda de citas",
+        location: "Durango · presencial y en línea",
+        service: "Rediseño web + SEO + calculadora de IMC",
         summary:
-          "Sitio profesional para una nutrióloga: sus servicios explicados y la agenda en línea para que los pacientes reserven sin tener que preguntar.",
+          "Rediseño completo para una nutrióloga en Durango: una página por servicio, calculadora de IMC en vivo, agendador que abre WhatsApp con el mensaje listo y SEO local.",
         urlLabel: "fersilvanutricion.com",
         logo: "/images/logos/logo-fersilva.webp",
         bg: "#1d5a73",
@@ -283,10 +283,10 @@ export const durango = {
           points: {
             title: "Lo que cambió",
             items: [
-              "Servicios con lo que incluyen y cuánto duran",
-              "Agenda en línea: el paciente elige su horario",
-              "Formación y enfoque visibles desde el inicio",
-              "Menos mensajes repitiendo lo mismo",
+              "Una página por servicio, con sus preguntas frecuentes",
+              "Calculadora de IMC en vivo que invita a agendar",
+              "Agendador de 4 preguntas directo a WhatsApp",
+              "SEO local para aparecer en Durango",
             ],
           },
         },

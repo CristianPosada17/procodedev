@@ -230,9 +230,9 @@ const es: SegmentDict = {
     projectWhy:
       "Fernanda Silva es el caso de un consultorio: explicaba su servicio por mensaje una y otra vez, y hoy los pacientes llegan informados y agendan solos.",
     projectPoints: [
-      "Servicios explicados con lo que incluyen y cuánto duran, que es lo que ahorra muchos de los mensajes de siempre.",
-      "Agenda en línea para que el paciente elija horario sin tener que preguntarte.",
-      "Formación y enfoque visibles, porque en salud la confianza se decide antes del primer contacto.",
+      "Una página por servicio —bajar de peso, nutrición clínica, deportiva y en línea— con sus preguntas frecuentes, que es lo que ahorra muchos de los mensajes de siempre.",
+      "Calculadora de IMC en vivo que da al visitante su resultado al instante y lo invita a agendar su valoración.",
+      "Agendador de 4 preguntas que abre WhatsApp con el mensaje listo, y SEO local para aparecer cuando buscan nutrióloga en Durango.",
     ],
     painTitle:
       "Por dónde se te van los pacientes",
@@ -898,9 +898,9 @@ const en: SegmentDict = {
     projectWhy:
       "Fernanda Silva is the private-practice case: she explained her service over chat again and again, and now patients arrive informed and book on their own.",
     projectPoints: [
-      "Services explained with what's included and how long they take — that alone cuts many of the usual messages.",
-      "Online booking so the patient picks a slot without having to ask you.",
-      "Training and approach in plain sight, because in health trust is decided before first contact.",
+      "A page per service — weight loss, clinical, sports and online nutrition — each with its FAQ: that alone cuts many of the usual messages.",
+      "A live BMI calculator that gives visitors their result instantly and invites them to book an assessment.",
+      "A 4-question booking flow that opens WhatsApp with the message ready, plus local SEO to show up when people search for a nutritionist in Durango.",
     ],
     painTitle:
       "Where your patients slip away",
