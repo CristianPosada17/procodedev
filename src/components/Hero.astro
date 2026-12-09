@@ -25,9 +25,13 @@ const h = t.hero;
 >
   {/* Nov 2026: la rejilla cuadrada pasó a hexágonos que bajan despacio
       (mismo motivo que lealtad.procodedev.com) y se sumó un tercer halo. */}
-  <div class="hero-clean-grid pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+  <div class="hero-clean-grid pointer-events-none absolute inset-0 -z-10 overflow-hidden" data-hexfx="section" aria-hidden="true">
     <div class="bg-hex hex-drift absolute opacity-90"></div>
   </div>
+  {/* Dic 2026: panal 3D (src/scripts/hex-scene.ts). three.js se descarga
+      después del primer pintado y solo desde md; hasta entonces y en
+      móvil el canvas no pinta nada y queda el fondo de hexágonos. */}
+  <canvas class="hero-3d pointer-events-none absolute inset-0 -z-10 h-full w-full" data-hero-3d aria-hidden="true"></canvas>
   <div class="hero-orb pointer-events-none absolute left-[8%] top-[18%] -z-10 h-64 w-64 rounded-full bg-[var(--brand)]/20 blur-3xl" aria-hidden="true"></div>
   <div class="hero-orb-2 pointer-events-none absolute right-[6%] top-[30%] -z-10 h-72 w-72 rounded-full bg-[var(--grad-to)]/15 blur-3xl" aria-hidden="true"></div>
   <div class="hero-orb pointer-events-none absolute bottom-[8%] left-[38%] -z-10 h-56 w-[28rem] rounded-full bg-indigo-500/10 blur-3xl [animation-delay:-4s]" aria-hidden="true"></div>

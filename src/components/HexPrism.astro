@@ -1,0 +1,30 @@
+---
+/*
+  Prisma hexagonal en 3D hecho solo con CSS (diciembre de 2026): seis caras
+  y dos tapas con transform-style: preserve-3d. Gira y flota despacio; el
+  parallax al cursor lo pone src/scripts/motion.ts. Es decorativo y se
+  apaga con prefers-reduced-motion.
+*/
+interface Props {
+  size?: number; // lado del hexágono en px
+  height?: number; // alto del prisma en px
+  duration?: number; // segundos por vuelta
+  delay?: number;
+  depth?: number; // cuánto se mueve con el cursor
+  class?: string;
+}
+const { size = 44, height = 96, duration = 28, delay = 0, depth = 1, class: cls = "" } = Astro.props as Props;
+---
+
+<div
+  class:list={["prism3d", cls]}
+  data-depth={depth}
+  style={`--s:${size}px;--h:${height}px;--dur:${duration}s;--delay:${-delay}s`}
+  aria-hidden="true"
+>
+  <div class="prism3d-body">
+    {[0, 1, 2, 3, 4, 5].map((i) => <span class="prism3d-face" style={`--i:${i}`}></span>)}
+    <span class="prism3d-cap prism3d-cap-top"></span>
+    <span class="prism3d-cap prism3d-cap-bottom"></span>
+  </div>
+</div>

@@ -593,8 +593,11 @@ const jsonLd = {
 
   <!-- Sin barra fija en móvil (sep 2026): el asistente flotante es el único
        elemento anclado abajo, para no quitar pantalla. -->
+  {/* Sin fondo en <body> (dic 2026): como <html> ya pinta var(--bg), un
+      fondo aquí se dibujaba ENCIMA de la capa fija -z-10 y tapaba los
+      hexágonos, la aurora y los halos en todo lo que no era hero. */}
   <body
-    class="min-h-screen bg-[var(--bg)] text-[var(--text)] antialiased"
+    class="min-h-screen text-[var(--text)] antialiased"
   >
     {/* Accesibilidad (auditoría nov 2026): primer elemento enfocable de la
         página. Invisible hasta que llega el foco con Tab; lleva al <main>
@@ -614,7 +617,12 @@ const jsonLd = {
       {/* Capa inmersiva (nov 2026): hexágonos que bajan muy despacio y tres
           halos que flotan, el mismo lenguaje de lealtad.procodedev.com.
           Solo transform: no repinta, lo mueve la GPU. */}
-      <div class="bg-hex hex-drift absolute" aria-hidden="true"></div>
+      {/* Dic 2026: la rejilla pasa a canvas (src/scripts/hex-field.ts) con
+          pulsos de luz, celdas que se encienden y respuesta al cursor y al
+          scroll. La capa CSS se queda como respaldo sin JS. */}
+      <div class="hexfx-host absolute inset-0" data-hexfx="page" aria-hidden="true">
+        <div class="bg-hex hex-drift absolute"></div>
+      </div>
       <div class="ambient-orb ambient-orb-a" aria-hidden="true"></div>
       <div class="ambient-orb ambient-orb-b" aria-hidden="true"></div>
       <div class="ambient-orb ambient-orb-c" aria-hidden="true"></div>
@@ -623,6 +631,11 @@ const jsonLd = {
         class="absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-[var(--aurora-blob)] blur-[130px]"
       >
       </div>
+    </div>
+    {/* Barra de avance de lectura y anillo del cursor (src/scripts/motion.ts). */}
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <div class="cursor-ring" data-cursor-ring aria-hidden="true">
+      <svg viewBox="0 0 40 40"><path d="M20 1.5 36 10.75v18.5L20 38.5 4 29.25v-18.5Z" vector-effect="non-scaling-stroke" /></svg>
     </div>
     {/* Foco de luz que sigue al cursor (solo con ratón). */}
     <div class="pointer-spot -z-10" data-pointer-spot aria-hidden="true"></div>
@@ -638,6 +651,20 @@ const jsonLd = {
 
     <!-- ============ ANIMACIONES (reveal al hacer scroll) ============ -->
     <script>
+      import { initHexFields } from "../scripts/hex-field";
+      import { initMotion } from "../scripts/motion";
+
+      // Capa de motion graphics: arranca cuando el navegador queda libre
+      // para no competir con el primer pintado (LCP) ni con el TBT.
+      const idle = (fn: () => void) =>
+        "requestIdleCallback" in window
+          ? requestIdleCallback(fn, { timeout: 1500 })
+          : setTimeout(fn, 400);
+      idle(() => {
+        initHexFields();
+        initMotion();
+      });
+
       const reduceMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)",
       ).matches;

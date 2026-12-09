@@ -375,7 +375,12 @@ section {
    ============================================================ */
 .reveal {
     opacity: 0;
-    transform: translateY(26px);
+    /* Dic 2026: la entrada lleva un giro leve en X: el bloque llega
+       recostado hacia atrás y se endereza. Hacia atrás y no hacia el
+       lector, porque así se encoge en vez de crecer y nunca desborda
+       el ancho de la página. */
+    transform: perspective(1200px) translate3d(0, 30px, 0) rotateX(-10deg);
+    transform-origin: 50% 0%;
     transition:
         opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
         transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
@@ -1895,4 +1900,213 @@ section {
     .group:hover .scroll-host .scroll-shot {
         transform: translateY(calc(-100% + 100cqh));
     }
+}
+
+
+/* ============================================================
+   MOTION GRAPHICS (diciembre de 2026)
+   ------------------------------------------------------------
+   Capa de animación al estilo de cristianposada.com con el motivo
+   de ProCode (hexágonos):
+   · [data-hexfx]   → canvas con la rejilla, pulsos y ondas
+                      (src/scripts/hex-field.ts).
+   · .hero-3d       → panal 3D del home (src/scripts/hex-scene.ts).
+   · .prism3d       → prismas hexagonales 3D en CSS (HexPrism.astro).
+   · .scroll-progress, .cursor-ring, .card-glare, .split-w
+                    → micro-interacciones (src/scripts/motion.ts).
+   ============================================================ */
+.hexfx-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    opacity: 0;
+    transition: opacity 0.9s ease;
+    pointer-events: none;
+}
+[data-hexfx].is-live > .hexfx-canvas { opacity: 1; }
+[data-hexfx] > .bg-hex { transition: opacity 0.9s ease; }
+[data-hexfx].is-live > .bg-hex { opacity: 0; }
+[data-hexfx].is-done > .bg-hex { display: none; }
+
+/* Bandas navy/azul: su ::before cede el sitio al canvas inyectado. */
+.hexfx-band-host {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+.band-ink::before,
+.band-brand::before,
+.band-mist::before {
+    transition: opacity 0.9s ease;
+}
+.hexfx-band::before,
+.hexfx-on .band-mist::before {
+    opacity: 0;
+    animation-play-state: paused;
+}
+
+/* ── Panal 3D del hero ── */
+.hero-3d {
+    opacity: 0;
+    transition: opacity 1.4s ease;
+    /* Arriba queda limpio para el titular; el panal sube desde abajo. */
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, transparent 34%, #000 72%, #000 90%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, transparent 34%, #000 72%, #000 90%, transparent 100%);
+}
+.hero-3d.is-ready { opacity: var(--hero3d-opacity, 1); }
+
+/* ── Prisma hexagonal 3D en CSS ── */
+.prism3d {
+    position: absolute;
+    width: calc(var(--s) * 2);
+    height: var(--h);
+    perspective: 900px;
+    animation: prism-float 9s ease-in-out infinite alternate;
+    animation-delay: var(--delay, 0s);
+    transition: translate 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity: 0.85;
+}
+.prism3d-body {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    animation: prism-spin var(--dur, 28s) linear infinite;
+    animation-delay: var(--delay, 0s);
+}
+.prism3d-face {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: var(--s);
+    height: 100%;
+    margin-left: calc(var(--s) / -2);
+    transform: rotateY(calc(var(--i) * 60deg)) translateZ(calc(var(--s) * 0.866));
+    background: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--accent) 26%, transparent),
+        color-mix(in srgb, var(--brand) 8%, transparent) 70%,
+        color-mix(in srgb, var(--accent) 16%, transparent)
+    );
+    border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+    backface-visibility: visible;
+}
+.prism3d-cap {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: calc(var(--s) * 2);
+    height: calc(var(--s) * 1.732);
+    margin-top: calc(var(--s) * -0.866);
+    clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+    background: radial-gradient(circle, color-mix(in srgb, var(--accent) 40%, transparent), color-mix(in srgb, var(--brand) 18%, transparent));
+}
+.prism3d-cap-top { transform: rotateX(90deg) translateZ(calc(var(--h) / 2)); }
+.prism3d-cap-bottom { transform: rotateX(-90deg) translateZ(calc(var(--h) / 2)); opacity: 0.5; }
+@keyframes prism-spin {
+    from { transform: rotateX(-22deg) rotateZ(10deg) rotateY(0deg); }
+    to { transform: rotateX(-22deg) rotateZ(10deg) rotateY(360deg); }
+}
+@keyframes prism-float {
+    from { transform: translate3d(0, -10px, 0); }
+    to { transform: translate3d(0, 14px, 0); }
+}
+
+/* ── Barra de avance de lectura ── */
+.scroll-progress {
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 2px;
+    z-index: 70;
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    background: linear-gradient(90deg, var(--grad-from), var(--grad-via), var(--grad-to));
+    box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 70%, transparent);
+    pointer-events: none;
+}
+
+/* ── Anillo hexagonal del cursor (solo ratón) ── */
+.cursor-ring {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 90;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    will-change: transform;
+}
+.cursor-ring.is-on { opacity: 1; }
+.cursor-ring > svg {
+    position: absolute;
+    width: 34px;
+    height: 34px;
+    margin: -17px 0 0 -17px;
+    overflow: visible;
+    fill: transparent;
+    stroke: color-mix(in srgb, var(--accent) 80%, transparent);
+    stroke-width: 1.3;
+    transition:
+        transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+        fill 0.3s ease;
+}
+.cursor-ring.is-hover > svg {
+    transform: scale(1.6) rotate(30deg);
+    fill: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.cursor-ring.is-field { opacity: 0; }
+.cursor-ring.is-down > svg { transform: scale(0.75) rotate(30deg); }
+
+/* ── Tarjetas con giro 3D hacia el cursor ── */
+.card-glare {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    background: radial-gradient(circle at var(--gx, 50%) var(--gy, 50%), var(--glare, rgba(255, 255, 255, 0.11)), transparent 48%);
+}
+:root[data-theme="light"] .card-glare { --glare: rgba(37, 99, 235, 0.08); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .card-pro.is-tilt,
+    .card-pro.reveal.is-visible.is-tilt {
+        transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px);
+        transition:
+            transform 0.18s ease-out,
+            border-color 0.35s ease,
+            box-shadow 0.45s ease;
+    }
+    .card-pro.is-tilt .card-glare { opacity: 1; }
+}
+
+/* ── Títulos que entran palabra por palabra en 3D ── */
+.split-w {
+    display: inline-block;
+    perspective: 700px;
+}
+.split-w > span {
+    display: inline-block;
+    transform-origin: 50% 100%;
+    /* Giro hacia atrás (no hacia el lector): así la palabra se encoge
+       mientras espera y no desborda el ancho en móvil. */
+    transform: translate3d(0, 0.45em, 0) rotateX(80deg);
+    opacity: 0;
+    transition:
+        transform 0.95s cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 0.6s ease;
+    transition-delay: calc(var(--wi, 0) * 45ms + 140ms);
+}
+.is-visible .split-w > span {
+    transform: none;
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .prism3d, .prism3d-body { animation: none; }
+    .split-w > span { transform: none; opacity: 1; transition: none; }
+    .hero-3d, .cursor-ring { display: none; }
 }
