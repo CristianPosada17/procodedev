@@ -265,12 +265,12 @@ export const durango = {
           "Antes explicaba mi servicio una y otra vez por mensaje. Ahora mi página lo hace por mí: los pacientes llegan ya sabiendo cómo trabajo y agendan solos.",
         quoteBy: "Fernanda Silva, nutrióloga",
         reel: {
-          shows: "Su sitio en el celular: enfoque, servicios y contacto.",
+          shows: "Su sitio en el celular: enfoque, servicios y agenda.",
           frames: [
-            "Nutrición para sentirte mejor: el sitio de Fernanda Silva",
+            "Come rico, siéntete bien: el sitio de Fernanda Silva",
             "Su enfoque y su historia, antes del primer mensaje",
-            "Cada servicio explicado: valoración, plan y seguimiento",
-            "Pacientes que llegan sabiendo cómo trabaja",
+            "Un plan para cada objetivo: peso, salud y deporte",
+            "Agendan solos: 4 preguntas y directo a WhatsApp",
           ],
         },
         carousel: {
