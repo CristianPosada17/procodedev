@@ -1,0 +1,11 @@
+---
+// Solo se genera cuando el caso está autorizado (o en preview local).
+import CasePage from "../../components/case/CasePage.astro";
+import { showTrejoCase } from "../../i18n/trejo-case";
+
+export function getStaticPaths() {
+  return showTrejoCase ? [{ params: { caso: "trejos-landscaping" } }] : [];
+}
+---
+
+<CasePage lang="es" />

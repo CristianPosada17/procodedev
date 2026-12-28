@@ -1,0 +1,30 @@
+---
+// Cifras de Google: búsqueda y Perfil de Negocio, siempre por separado.
+import { caseCopy, latest } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+interface Props { lang?: Lang }
+const { lang = "es" } = Astro.props;
+const c = caseCopy[lang];
+const n = (v: number) => v.toLocaleString("en-US");
+const s = latest.search, p = latest.profile;
+const groups = [
+  { title: c.searchTitle, rows: [[n(s.impressions), c.impressions], [n(s.clicks), c.clicks], [`${s.ctr}%`, c.ctr]] },
+  { title: c.profileTitle, rows: [[n(p.views), c.views], [n(p.interactions), c.interactions], [n(p.calls), c.calls], [n(p.directions), c.directions], [n(p.website), c.website]] },
+];
+---
+<div class="grid gap-6 lg:grid-cols-2">
+  {groups.map((g) => (
+    <div class="reveal rounded-2xl border border-[color:var(--border)] bg-[var(--surface)] p-5 sm:p-7">
+      <h3 class="text-base font-bold text-[var(--text)]">{g.title}</h3>
+      <dl class="mt-3 divide-y divide-[color:var(--border)]">
+        {g.rows.map(([v, label]) => (
+          <div class="flex items-baseline justify-between gap-4 py-2.5">
+            <dt class="text-sm text-[var(--muted)]">{label}</dt>
+            <dd class="font-head text-2xl font-bold text-[var(--accent)]">{v}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  ))}
+</div>
+<p class="mt-4 text-xs leading-5 text-[var(--muted)]">{c.resultsNote} {c.callsNote}</p>

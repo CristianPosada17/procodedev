@@ -1,0 +1,29 @@
+---
+// Header mínimo: logo, dos anclas y el CTA. La salida a la web corporativa
+// va en el pie, para no competir con la conversión.
+import { growth } from "../../i18n/growth";
+import Icon from "../Icon.astro";
+---
+<header data-zone="header" class="sticky top-0 z-50 border-b border-[color:var(--border)] bg-[var(--bg)]/90 backdrop-blur-md">
+  <div class="lp-wrap flex items-center justify-between gap-3 py-2.5">
+    <a href="#inicio" class="flex min-h-[44px] items-center gap-2" aria-label="ProCode Systems">
+      <img src="/Logo-96.webp" alt="" width="36" height="36" class="h-9 w-9 object-contain" />
+      <span class="font-head whitespace-nowrap text-[15px] font-bold text-[var(--text)]">ProCode <span class="text-[var(--accent)]">Systems</span></span>
+    </a>
+    <nav class="flex items-center gap-3 md:gap-6" aria-label="Secciones">
+      <a href="#proyectos" class="hidden text-sm font-medium text-[var(--muted)] hover:text-[var(--text)] md:block">Proyectos</a>
+      <a href="#precios" class="hidden text-sm font-medium text-[var(--muted)] hover:text-[var(--text)] md:block">Precios</a>
+      {/* El tema sigue al dispositivo hasta que la persona elige (Layout.astro).
+          El icono lo decide el CSS por [data-theme]. */}
+      <button type="button" data-lp-theme class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[color:var(--border-strong)] bg-[var(--tint)] text-[var(--text)] transition hover:text-[var(--accent)]">
+        <span class="theme-icon-sun inline-flex"><Icon name="sun" class="h-4 w-4" /><span class="sr-only">Cambiar a modo claro</span></span>
+        <span class="theme-icon-moon inline-flex"><Icon name="moon" class="h-4 w-4" /><span class="sr-only">Cambiar a modo oscuro</span></span>
+      </button>
+      <a href="#diagnostico" data-cta="lp-header" data-cta-intent="diagnostic" class="btn-cta hidden min-[400px]:inline-flex !min-h-[44px] !px-4 !py-2 !text-xs sm:!text-sm">{growth.ctaShort}</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  document.querySelector("[data-lp-theme]")?.addEventListener("click", () => (window as any).pcdToggleTheme?.());
+</script>

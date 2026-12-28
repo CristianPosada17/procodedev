@@ -1,0 +1,41 @@
+---
+import { growth } from "../../i18n/growth";
+import Icon from "../Icon.astro";
+const s = growth.solution;
+const icons = ["search", "shield", "message-circle"] as const;
+---
+<section id="solucion" class="band-ink relative isolate overflow-hidden py-14 text-[var(--text)] lg:py-28" aria-labelledby="solucion-t">
+  <div class="lp-wrap">
+    <div class="lp-head" data-anim>
+      <h2 id="solucion-t" class="lp-h2">{s.title}</h2>
+      <p class="lp-lead">{s.lead}</p>
+    </div>
+    <ol class="gs-track mt-10 grid gap-10 md:grid-cols-3 md:gap-8 lg:mt-16" data-draw>
+      {s.steps.map((step, i) => (
+        <li class="relative pl-16 md:pl-0 md:text-center" data-anim style={`--d:${i * 140}ms`}>
+          <span class="absolute left-0 top-0 flex h-12 w-12 items-center justify-center rounded-full border border-[color:var(--border-strong)] bg-[var(--surface)] text-[var(--accent)] md:static md:mx-auto">
+            <Icon name={icons[i]} class="h-5 w-5" />
+          </span>
+          <h3 class="font-head text-2xl font-bold md:mt-5">{step.name}</h3>
+          <p class="mt-2 text-[15px] leading-7 text-[var(--muted)]">{step.text}</p>
+          <ul class="mt-4 space-y-2 text-sm md:inline-block md:text-left">
+            {step.points.map((pt) => (
+              <li class="flex gap-2"><Icon name="check" class="mt-0.5 h-4 w-4 flex-none text-[var(--accent)]" strokeWidth={2.6} />{pt}</li>
+            ))}
+          </ul>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<style>
+  .gs-track { position: relative; }
+  @media (min-width: 768px) {
+    .gs-track::before {
+      content: ""; position: absolute; top: 24px; left: calc((100% - 4rem) / 6); right: calc((100% - 4rem) / 6); height: 2px; transform-origin: left; transform: scaleX(var(--p, 1));
+      background: linear-gradient(90deg, var(--brand), var(--accent)); opacity: 0.6;
+    }
+    .gs-track li > span { position: relative; z-index: 1; }
+  }
+</style>

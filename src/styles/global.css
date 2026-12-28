@@ -839,16 +839,32 @@ section {
    70 ms para no demorar la lectura (ni el LCP) más de lo necesario.
    ============================================================ */
 .hero-in > * {
-    animation: lt-rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation: hero-rise 1s cubic-bezier(0.16, 0.8, 0.24, 1) both;
 }
-.hero-in > :nth-child(1) { animation-delay: 0ms; }
-.hero-in > :nth-child(2) { animation-delay: 70ms; }
-.hero-in > :nth-child(3) { animation-delay: 140ms; }
-.hero-in > :nth-child(4) { animation-delay: 210ms; }
-.hero-in > :nth-child(5) { animation-delay: 280ms; }
-.hero-in > :nth-child(6) { animation-delay: 350ms; }
-.hero-in > :nth-child(7) { animation-delay: 420ms; }
-.hero-in > :nth-child(n + 8) { animation-delay: 490ms; }
+/* 28 dic 2026: escalonado más visible (se leía como si todo saliera de golpe). */
+.hero-in > :nth-child(1) { animation-delay: 80ms; }
+.hero-in > :nth-child(2) { animation-delay: 220ms; }
+.hero-in > :nth-child(3) { animation-delay: 380ms; }
+.hero-in > :nth-child(4) { animation-delay: 520ms; }
+.hero-in > :nth-child(5) { animation-delay: 660ms; }
+.hero-in > :nth-child(6) { animation-delay: 800ms; }
+.hero-in > :nth-child(7) { animation-delay: 940ms; }
+.hero-in > :nth-child(n + 8) { animation-delay: 1080ms; }
+/* El H1 es el LCP: no parte de opacidad 0 para que cuente desde el primer pintado. */
+.hero-in > h1 { animation-name: hero-rise-title; }
+@keyframes hero-rise {
+    from { opacity: 0; translate: 0 36px; }
+}
+@keyframes hero-rise-title {
+    from { opacity: 0.08; translate: 0 44px; }
+}
+/* El encabezado baja y el contenido bajo el hero entra después. */
+@media (prefers-reduced-motion: no-preference) {
+    main#main-content > :first-child ~ :nth-child(2) { animation: hero-fade 0.9s ease 1s both; }
+    body > header { animation: hero-drop 0.7s cubic-bezier(0.16, 0.8, 0.24, 1) backwards; }
+}
+@keyframes hero-drop { from { opacity: 0; translate: 0 -100%; } }
+@keyframes hero-fade { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
     .hero-in > * {
         animation: none !important;

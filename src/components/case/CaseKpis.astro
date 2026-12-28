@@ -1,0 +1,21 @@
+---
+// Indicadores con cifra, etiqueta y fuente a la vista.
+import { caseCopy } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+type Key = keyof typeof caseCopy.es.kpi;
+interface Props { lang?: Lang; keys: Key[] }
+const { lang = "es", keys } = Astro.props;
+const c = caseCopy[lang];
+---
+<dl class="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+  {keys.map((k) => {
+    const [value, label, source] = c.kpi[k];
+    return (
+      <div class="flex flex-col border-t-2 border-[color:var(--brand)] pt-4">
+        <dt class="order-2 mt-1 text-base font-semibold leading-snug text-[var(--text)]">{label}</dt>
+        <dd class="font-head order-1 text-5xl font-bold tracking-tight text-[var(--accent)]" data-count>{value}</dd>
+        <dd class="order-3 mt-2 text-xs leading-5 text-[var(--muted)]">{source}</dd>
+      </div>
+    );
+  })}
+</dl>

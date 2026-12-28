@@ -1,0 +1,32 @@
+---
+// Diferenciadores + fundador (datos confirmados en translations.es.founder).
+import { growth, founder } from "../../i18n/growth";
+const w = growth.why;
+---
+<section id="por-que" class="band-ink relative isolate overflow-hidden py-14 text-[var(--text)] lg:py-28" aria-labelledby="porque-t">
+  <div class="lp-wrap">
+    <div class="lp-head" data-anim>
+      <h2 id="porque-t" class="lp-h2">{w.title}</h2>
+    </div>
+    <dl class="mt-8 grid gap-4 md:grid-cols-2 lg:mt-14 lg:gap-6 xl:grid-cols-4">
+      {w.items.map(([t, d], i) => (
+        <div class="lp-lift rounded-2xl border border-[color:var(--border)] bg-[var(--surface)] p-6" data-anim style={`--d:${i * 90}ms`}>
+          <dt class="text-lg font-bold">{t}</dt>
+          <dd class="mt-1.5 text-[15px] leading-7 text-[var(--muted)]">{d}</dd>
+        </div>
+      ))}
+    </dl>
+
+    <div class="mx-auto mt-14 grid max-w-4xl gap-6 border-t border-[color:var(--border)] pt-10 sm:grid-cols-[220px_1fr] sm:items-center sm:gap-10" data-anim>
+      <picture>
+        <source type="image/avif" srcset="/images/cristian-posada-retrato-400.avif" />
+        <img src="/images/cristian-posada-retrato-400.webp" alt="Cristian Posada, fundador de ProCode Systems" width="400" height="537" loading="lazy" decoding="async" class="w-40 rounded-2xl sm:w-full" />
+      </picture>
+      <div>
+        <h3 class="font-head text-2xl font-bold">{founder.name}</h3>
+        <p class="eyebrow eyebrow-bare mt-1">{founder.role}</p>
+        <p class="mt-4 max-w-2xl text-[15px] leading-7 text-[var(--muted)]">{founder.body}</p>
+      </div>
+    </div>
+  </div>
+</section>

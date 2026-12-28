@@ -64,6 +64,14 @@ const mergedNicheRedirects = {
   "/en/realtors": "/en/real-estate/#realtors",
 };
 
+// Solo en local (dev y preview): Astro no ejecuta PHP, así que el formulario
+// del diagnóstico se reenvía a un servidor PHP en el puerto 8000. Producción
+// no usa esto. Arranque: ver CRECIMIENTO-WEB.md.
+const localPhp = {
+  "/api/diagnostico.php": "http://127.0.0.1:8000",
+  "/api/aviso.php": "http://127.0.0.1:8000",
+};
+
 // https://astro.build/config
 export default defineConfig({
   // `site` es necesario para URLs canónicas absolutas, Open Graph y sitemap.
@@ -80,5 +88,7 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    server: { proxy: localPhp },
+    preview: { proxy: localPhp },
   },
 });

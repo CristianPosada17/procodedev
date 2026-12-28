@@ -1,0 +1,28 @@
+---
+// SEO: metodología aplicada y evolución semanal.
+import { caseCopy, casePath } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+import Icon from "../Icon.astro";
+import CaseKpis from "./CaseKpis.astro";
+import CaseWeekly from "./CaseWeekly.astro";
+interface Props { lang?: Lang }
+const { lang = "es" } = Astro.props;
+const c = caseCopy[lang];
+---
+<section id="caso-seo" class="band-ink relative isolate overflow-hidden py-14 text-[var(--text)] lg:py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-10">
+    <div class="reveal mx-auto max-w-3xl text-center">
+      <p class="eyebrow eyebrow-bare">{c.eyebrow}</p>
+      <h2 class="font-head mt-3 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{c.seoTitle}</h2>
+      <p class="mt-4 text-base leading-7 text-[var(--muted)]">{c.seoLead}</p>
+    </div>
+    <ul class="reveal mt-10 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
+      {c.method.map((x) => (
+        <li class="flex gap-2.5 text-[15px] leading-6"><Icon name="check" class="mt-1 h-4 w-4 flex-none text-[var(--accent)]" strokeWidth={2.6} />{x}</li>
+      ))}
+    </ul>
+    <div class="reveal mt-12"><CaseKpis lang={lang} keys={["clicks", "contacts"]} /></div>
+    <div class="mt-10"><CaseWeekly lang={lang} /></div>
+    <p class="mt-10 text-center"><a href={casePath[lang]} class="btn-secondary">{c.viewCase}</a></p>
+  </div>
+</section>

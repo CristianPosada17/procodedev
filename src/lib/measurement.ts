@@ -12,6 +12,9 @@ export const MEASUREMENT = {
   ga4: "G-LPJ6DT1WZZ",
   /** Meta (Facebook) Pixel */
   metaPixel: "1741784446953946",
+  /** TikTok Pixel. Vacío = no se carga nada. Poner el ID del Administrador
+   *  de eventos de TikTok y actualizar el aviso de privacidad. */
+  tiktokPixel: "",
   /**
    * Search Console ya está verificado por otro método (DNS / propiedad de
    * GA4). Se deja el hueco por si algún día hay que reverificar con meta.
@@ -67,12 +70,14 @@ export type ContentGroup =
   | "blog"
   | "legal"
   | "revision-express"
+  | "campana"
   | "otro";
 
 const GROUP_BY_PAGE: Record<PageKey, ContentGroup> = {
   home: "home",
   expressReview: "revision-express",
   durango: "servicios",
+  growth: "campana",
   services: "servicios",
   sectors: "giros",
   contractors: "giros",

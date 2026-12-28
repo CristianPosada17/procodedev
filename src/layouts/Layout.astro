@@ -76,6 +76,11 @@ interface Props {
   /** Moneda de los precios del Offer y del catálogo. Por defecto MXN en
    *  español y USD en inglés (conversión a $19.50 MXN por dólar). */
   currency?: "USD" | "MXN";
+  /** Landing de campaña: sin capas decorativas, sin motion global y sin
+   *  asistente flotante. Menos distracción y menos trabajo en móvil. */
+  minimal?: boolean;
+  /** Sustituye la meta robots (p. ej. «noindex, follow»). */
+  robots?: string;
 }
 
 const {
@@ -102,6 +107,8 @@ const {
   currency = lang === "es" ? "MXN" : "USD",
   alternates,
   pageType = "WebPage",
+  minimal = false,
+  robots,
 } = Astro.props as Props;
 
 const t = translations[lang];
@@ -480,9 +487,9 @@ const jsonLd = {
     <meta name="author" content="ProCode Systems" />
     <meta
       name="robots"
-      content={noindex
+      content={robots ?? (noindex
         ? "noindex, nofollow"
-        : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}
+        : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1")}
     />
     <meta name="geo.region" content="US" />
     <meta name="geo.placename" content="United States" />
@@ -597,6 +604,7 @@ const jsonLd = {
       fondo aquí se dibujaba ENCIMA de la capa fija -z-10 y tapaba los
       hexágonos, la aurora y los halos en todo lo que no era hero. */}
   <body
+    data-minimal={minimal ? "true" : undefined}
     class="min-h-screen text-[var(--text)] antialiased"
   >
     {/* Accesibilidad (auditoría nov 2026): primer elemento enfocable de la
@@ -614,6 +622,7 @@ const jsonLd = {
           los hex del tema oscuro escritos a mano y no podia cambiar. */}
       <div class="page-aurora absolute inset-0"></div>
 
+      {!minimal && (<Fragment>
       {/* Capa inmersiva (nov 2026): hexágonos que bajan muy despacio y tres
           halos que flotan, el mismo lenguaje de lealtad.procodedev.com.
           Solo transform: no repinta, lo mueve la GPU. */}
@@ -627,11 +636,13 @@ const jsonLd = {
       <div class="ambient-orb ambient-orb-b" aria-hidden="true"></div>
       <div class="ambient-orb ambient-orb-c" aria-hidden="true"></div>
 
+      </Fragment>)}
       <div
         class="absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-[var(--aurora-blob)] blur-[130px]"
       >
       </div>
     </div>
+    {!minimal && (<Fragment>
     {/* Barra de avance de lectura y anillo del cursor (src/scripts/motion.ts). */}
     <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
     <div class="cursor-ring" data-cursor-ring aria-hidden="true">
@@ -639,11 +650,12 @@ const jsonLd = {
     </div>
     {/* Foco de luz que sigue al cursor (solo con ratón). */}
     <div class="pointer-spot -z-10" data-pointer-spot aria-hidden="true"></div>
+    </Fragment>)}
 
     <slot />
 
     {/* Asistente flotante: abre WhatsApp con el mensaje ya redactado. */}
-    <ChatBot lang={lang} page={waPage === "blog" ? "blog" : page} />
+    {!minimal && <ChatBot lang={lang} page={waPage === "blog" ? "blog" : page} />}
 
     <!-- ============ MEDICIÓN: eventos y consentimiento ============ -->
     <AnalyticsEvents lang={lang} page={waPage ?? page} />
@@ -661,6 +673,7 @@ const jsonLd = {
           ? requestIdleCallback(fn, { timeout: 1500 })
           : setTimeout(fn, 400);
       idle(() => {
+        if (document.body.dataset.minimal) return;
         initHexFields();
         initMotion();
       });

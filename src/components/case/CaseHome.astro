@@ -1,0 +1,26 @@
+---
+// Inicio: cuatro resultados y enlace al caso completo.
+import { caseCopy, casePath } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+import Icon from "../Icon.astro";
+import CaseKpis from "./CaseKpis.astro";
+interface Props { lang?: Lang }
+const { lang = "es" } = Astro.props;
+const c = caseCopy[lang];
+---
+<section id="destacado" class="band-ink relative isolate overflow-hidden py-14 text-[var(--text)] lg:py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-10">
+    <div class="reveal mx-auto max-w-3xl text-center">
+      <p class="eyebrow eyebrow-bare">{c.eyebrow}</p>
+      <h2 class="font-head mt-3 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{c.homeTitle}</h2>
+      <p class="mt-4 text-base leading-7 text-[var(--muted)]">{c.homeLead}</p>
+    </div>
+    <div class="reveal mt-10">
+      <CaseKpis lang={lang} keys={["speed", "weight", "clicks", "interactions"]} />
+    </div>
+    <p class="mt-8 text-center text-xs leading-5 text-[var(--muted)]">{c.oneProject}</p>
+    <p class="mt-6 text-center">
+      <a href={casePath[lang]} data-cta="home-caso-trejo" class="btn-cta">{c.viewCase} <Icon name="arrow-right" class="h-4 w-4" /></a>
+    </p>
+  </div>
+</section>

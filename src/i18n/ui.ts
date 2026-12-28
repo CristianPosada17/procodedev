@@ -71,7 +71,10 @@ export type PageKey =
   // Landing local de marketing en Durango (nov 2026): campaña de captación
   // de negocios locales, con precios en MXN. Solo español, sin menú propio
   // (ver src/i18n/durango.ts).
-  | "durango";
+  | "durango"
+  // Landing de campaña para tráfico frío (dic 2026): /crecimiento-web/.
+  // Solo español. Copy en src/i18n/growth.ts.
+  | "growth";
 
 // Las rutas llevan barra final a propósito: Astro genera `/contacto/index.html`,
 // así que la canónica del sitio es la versión CON barra. Enlazar sin barra hacía
@@ -142,6 +145,7 @@ export const PAGES: Record<PageKey, Record<Lang, string>> = {
   expressReview: { es: "/revision-express/", en: "/revision-express/" },
   // Solo en español, como la Revisión Express: `en` repite la ruta a propósito.
   durango: { es: "/marketing-digital-durango/", en: "/marketing-digital-durango/" },
+  growth: { es: "/crecimiento-web/", en: "/crecimiento-web/" },
 };
 
 /** Giros que cuelgan del hub (orden del menú desplegable). */
@@ -222,7 +226,7 @@ export const CONTACT = {
 // marketing tienen el suyo; el resto (inicio, contacto, hub de servicios,
 // auditoría, industrias, mercados, Revisión Express) usa el general.
 export function reachFormFor(page: PageKey): string {
-  if (page === "webDev" || page === "landingPages" || page === "maintenance") {
+  if (page === "webDev" || page === "landingPages" || page === "maintenance" || page === "growth") {
     return CONTACT.reachForms.webDev;
   }
   if (page === "digitalMarketing" || page === "seo" || page === "durango") {
@@ -803,6 +807,49 @@ export const translations = {
             "Servicios fiscales para personas y pequeños negocios explicados en inglés y español.",
             "Botón de consulta gratuita presente en cada sección.",
             "Credenciales y reseñas al frente para generar confianza desde el primer vistazo.",
+          ],
+        },
+        {
+          id: "jaelectric",
+          name: "JA Electric LLC",
+          kind: "client",
+          result: "",
+          url: "https://ja-electric-llc.vercel.app/",
+          image: "/images/proyecto-jaelectric.jpg",
+          badge: "Contratista eléctrico",
+          description: "Página web corporativa para una empresa eléctrica de Colorado: su primera presencia digital, con el trabajo realizado a la vista y solicitud de cotización.",
+          challenge: "Querían empezar a tener presencia digital.",
+          work: "Desarrollo de su página web corporativa, donde se puede ver el trabajo realizado y cotizar un trabajo.",
+          tags: ["Sitio web", "Electricidad", "Bilingüe"],
+          industry: "contractors",
+          location: "Colorado · EE. UU.",
+          business: "Empresa de servicios eléctricos residenciales y comerciales en Colorado.",
+          improvements: [
+            "Una página corporativa propia como punto de partida de su presencia digital.",
+            "Galería del trabajo realizado, para evaluarlo antes de llamar.",
+            "Solicitud de cotización y botón de llamada desde la primera pantalla.",
+            "Contenido en inglés y en español.",
+          ],
+        },
+        {
+          id: "mediworkspace",
+          name: "MediWorkspace — Software para consultorios",
+          kind: "client",
+          result: "",
+          url: "https://mediworkspace.com/",
+          image: "/images/proyecto-mediworkspace.jpg",
+          badge: "Software médico",
+          description: "Software que creamos para médicos y clínicas en México: citas, agenda, recetas, archivo en línea y portales para paciente, médico, asistente y recepción. Producto en desarrollo.",
+          challenge: "Se usaban distintos servicios para distintas tareas y había que unificar todo en un solo software.",
+          work: "Creamos MediWorkspace, que reúne las tareas de un médico o una clínica en un mismo software, además de su sitio.",
+          tags: ["Software a la medida", "Salud", "Sitio web"],
+          industry: "apps",
+          location: "México",
+          business: "Software para consultorios: agenda, expediente clínico electrónico, recetas, estudios y portal del paciente.",
+          improvements: [
+            "Citas, agenda, recetas y archivo en línea en un mismo lugar.",
+            "Portal para el paciente y portal para el médico.",
+            "Portales para asistente y recepción.",
           ],
         },
       ],
@@ -2130,6 +2177,49 @@ export const translations = {
             "Tax services for individuals and small businesses explained in English and Spanish.",
             "A free-consult button in every section.",
             "Credentials and reviews up front to build trust at first glance.",
+          ],
+        },
+        {
+          id: "jaelectric",
+          name: "JA Electric LLC",
+          kind: "client",
+          result: "",
+          url: "https://ja-electric-llc.vercel.app/",
+          image: "/images/proyecto-jaelectric.jpg",
+          badge: "Electrical contractor",
+          description: "Corporate website for a Colorado electrical company: its first digital presence, with completed work on display and quote requests.",
+          challenge: "They wanted to start building a digital presence.",
+          work: "We built their corporate website, where visitors can see completed work and request a quote.",
+          tags: ["Website", "Electrical", "Bilingual"],
+          industry: "contractors",
+          location: "Colorado · USA",
+          business: "Residential and commercial electrical services company in Colorado.",
+          improvements: [
+            "A corporate website of their own as the starting point of their digital presence.",
+            "A gallery of completed work, to judge it before calling.",
+            "Quote request and call button on the first screen.",
+            "Content in English and Spanish.",
+          ],
+        },
+        {
+          id: "mediworkspace",
+          name: "MediWorkspace — Practice software",
+          kind: "client",
+          result: "",
+          url: "https://mediworkspace.com/",
+          image: "/images/proyecto-mediworkspace.jpg",
+          badge: "Medical software",
+          description: "Software we built for doctors and clinics in Mexico: appointments, scheduling, prescriptions, online records and portals for patient, doctor, assistant and front desk. Product in development.",
+          challenge: "Different services were used for different tasks, and everything had to be unified in one piece of software.",
+          work: "We built MediWorkspace, which brings the tasks of a doctor or a clinic into one system, plus its website.",
+          tags: ["Software", "Healthcare", "Website"],
+          industry: "apps",
+          location: "Mexico",
+          business: "Practice software: scheduling, electronic clinical records, prescriptions, lab results and a patient portal.",
+          improvements: [
+            "Appointments, scheduling, prescriptions and online records in one place.",
+            "A patient portal and a doctor portal.",
+            "Portals for the assistant and the front desk.",
           ],
         },
       ],

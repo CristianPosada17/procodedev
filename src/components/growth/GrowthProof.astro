@@ -1,0 +1,35 @@
+---
+// Credibilidad: logos y testimonios que ya están publicados en el sitio.
+import { growth, testimonials } from "../../i18n/growth";
+import Icon from "../Icon.astro";
+import { showTrejoCase } from "../../i18n/trejo-case";
+const p = growth.proof;
+// Con el caso destacado visible no se repite el testimonio anterior de Trejos.
+const quotes = testimonials.filter((t) => !(showTrejoCase && t.name.startsWith("Trejos")));
+---
+<section id="clientes" class="border-y border-[color:var(--border)] py-10 lg:py-14" aria-labelledby="clientes-t">
+  <div class="lp-wrap">
+    <h2 id="clientes-t" class="eyebrow eyebrow-bare text-center">{p.title}</h2>
+    <ul class="mt-6 flex flex-wrap items-center justify-center gap-x-9 gap-y-5 lg:gap-x-14" data-anim>
+      {p.logos.map((l) => (
+        <li><img src={l.src} alt={l.name} width={l.w} height={l.h} loading="lazy" decoding="async" class="logo-mark w-auto object-contain" style={`height:${l.height}px`} /></li>
+      ))}
+    </ul>
+    <div class:list={["mt-10 grid gap-6", quotes.length === 2 ? "md:grid-cols-2 lg:mx-auto lg:max-w-4xl" : "md:grid-cols-3"]}>
+      {quotes.map((t, i) => (
+        <figure class="lp-lift flex flex-col rounded-2xl border border-[color:var(--border)] bg-[var(--surface)] p-6 lg:p-7" data-anim style={`--d:${i * 90}ms`}>
+          <blockquote class="flex-1 text-[15px] leading-7 text-[var(--text)]">“{t.quote}”</blockquote>
+          <figcaption class="mt-3 text-sm">
+            <span class="font-bold text-[var(--text)]">{t.name}</span>
+            <span class="block text-[var(--muted)]">{t.role} · {t.service}</span>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <div class="mt-10 text-center">
+      <a href="#diagnostico" data-cta="lp-prueba" data-cta-intent="diagnostic" class="btn-cta w-full sm:w-auto">
+        {growth.cta} <Icon name="arrow-right" class="h-4 w-4" />
+      </a>
+    </div>
+  </div>
+</section>

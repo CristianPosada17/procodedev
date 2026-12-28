@@ -1,0 +1,47 @@
+---
+/*
+  Dos gráficas de barras separadas (nunca dos ejes en una): clics e
+  impresiones por semana. Base en cero y cifra escrita sobre cada barra.
+*/
+import { caseCopy, latest } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+interface Props { lang?: Lang }
+const { lang = "es" } = Astro.props;
+const c = caseCopy[lang];
+const w = latest.search.weekly;
+const charts = [
+  { title: c.weeklyClicks, key: "clicks" as const, color: "var(--brand)" },
+  { title: c.weeklyImpressions, key: "impressions" as const, color: "var(--muted)" },
+];
+---
+<div class="grid gap-8 lg:grid-cols-2">
+  {charts.map((chart) => {
+    const max = Math.max(...w.map((x) => x[chart.key]));
+    return (
+      <figure class="reveal min-w-0 rounded-2xl border border-[color:var(--border)] bg-[var(--surface)] p-5 sm:p-6">
+        <figcaption class="text-base font-bold text-[var(--text)]">{chart.title}</figcaption>
+        <ol class="cw-bars mt-5">
+          {w.map((x) => (
+            <li title={`${x[lang]}: ${x[chart.key]}`}>
+              <span class="cw-value">{x[chart.key]}</span>
+              <span class="cw-track"><span class="cw-bar" style={`height:${(x[chart.key] / max) * 100}%;background:${chart.color}`}></span></span>
+              <span class="cw-label">{x[lang]}</span>
+            </li>
+          ))}
+        </ol>
+      </figure>
+    );
+  })}
+</div>
+<p class="mt-4 text-xs leading-5 text-[var(--muted)]">{c.weeklyNote}</p>
+
+<style>
+  .cw-bars { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.5rem; }
+  .cw-bars li { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+  .cw-value { font: 600 0.8rem var(--font-mono); color: var(--text); }
+  .cw-track { display: flex; align-items: flex-end; width: 100%; height: 130px; border-bottom: 1px solid var(--border-strong); }
+  .cw-bar { display: block; width: 100%; border-radius: 4px 4px 0 0; transform-origin: bottom; transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .cw-label { font-size: 0.65rem; line-height: 1.2; color: var(--muted); text-align: center; }
+  figure:global(.reveal:not(.is-visible)) .cw-bar { transform: scaleY(0); }
+  @media (prefers-reduced-motion: reduce) { .cw-bar { transition: none; transform: none !important; } }
+</style>

@@ -13,6 +13,8 @@ import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
 import { PAGES, type PageKey } from "../i18n/ui";
 import { reviewedOn } from "../lib/content-dates";
+import { GROWTH_NOINDEX } from "../i18n/growth";
+import { TREJO_APPROVED, casePath } from "../i18n/trejo-case";
 
 const xmlEscape = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -38,6 +40,8 @@ export const GET: APIRoute = async ({ site }) => {
 
   // Páginas del sitio: una entrada por idioma, cada una con su par.
   for (const key of Object.keys(PAGES) as PageKey[]) {
+    // Una página con noindex no va en el sitemap.
+    if (key === "growth" && GROWTH_NOINDEX) continue;
     const { es, en } = PAGES[key];
     const lastmod = reviewedOn(key);
     if (es === en) {
@@ -48,6 +52,13 @@ export const GET: APIRoute = async ({ site }) => {
     const alternates = { es: abs(es), en: abs(en) };
     url(alternates.es, lastmod, alternates);
     url(alternates.en, lastmod, alternates);
+  }
+
+  // Caso de éxito: solo cuando el cliente lo autoriza.
+  if (TREJO_APPROVED) {
+    const alt = { es: abs(casePath.es), en: abs(casePath.en) };
+    url(alt.es, "2026-12-28", alt);
+    url(alt.en, "2026-12-28", alt);
   }
 
   // Blog: español en /blog/, inglés en /en/blog/ (oct 2026). Los artículos

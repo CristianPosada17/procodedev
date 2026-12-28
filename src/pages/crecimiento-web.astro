@@ -1,0 +1,122 @@
+---
+/*
+  Landing de adquisición para tráfico frío (anuncios, redes, prospección).
+  Independiente del sitio corporativo: header y footer propios, sin capas
+  decorativas ni asistente flotante. Copy en src/i18n/growth.ts.
+  Para probar otro orden, mueve las líneas de <main>.
+  Documentación: CRECIMIENTO-WEB.md.
+*/
+import Layout from "../layouts/Layout.astro";
+import GrowthHeader from "../components/growth/GrowthHeader.astro";
+import GrowthHero from "../components/growth/GrowthHero.astro";
+import GrowthProof from "../components/growth/GrowthProof.astro";
+import GrowthProblem from "../components/growth/GrowthProblem.astro";
+import GrowthSolution from "../components/growth/GrowthSolution.astro";
+import GrowthCases from "../components/growth/GrowthCases.astro";
+import GrowthOffer from "../components/growth/GrowthOffer.astro";
+import GrowthDiagnostic from "../components/growth/GrowthDiagnostic.astro";
+import GrowthProcess from "../components/growth/GrowthProcess.astro";
+import GrowthWhy from "../components/growth/GrowthWhy.astro";
+import GrowthFaq from "../components/growth/GrowthFaq.astro";
+import GrowthFinal from "../components/growth/GrowthFinal.astro";
+import GrowthFooter from "../components/growth/GrowthFooter.astro";
+import GrowthTrejo from "../components/growth/GrowthTrejo.astro";
+import GrowthMotion from "../components/growth/GrowthMotion.astro";
+import { showTrejoCase } from "../i18n/trejo-case";
+import { growth, GROWTH_NOINDEX } from "../i18n/growth";
+---
+
+<Layout
+  lang="es"
+  page="growth"
+  title={growth.meta.title}
+  description={growth.meta.description}
+  minimal
+  robots={GROWTH_NOINDEX ? "noindex, follow" : undefined}
+  includeFaq
+  faqItems={growth.faq}
+>
+  <GrowthHeader />
+  <main id="main-content">
+    <GrowthHero />
+    <GrowthProof />
+    <GrowthProblem />
+    <GrowthSolution />
+    {showTrejoCase && <GrowthTrejo />}
+    <GrowthCases />
+    <GrowthOffer />
+    <GrowthDiagnostic />
+    <GrowthProcess />
+    <GrowthWhy />
+    <GrowthFaq />
+    <GrowthFinal />
+  </main>
+  <GrowthFooter />
+  <GrowthMotion />
+
+  {/* CTA fijo en móvil: solo cuando el del hero ya salió de la pantalla y no
+      se está en el diagnóstico, el cierre ni el pie. */}
+  <div id="lp-sticky" data-zone="sticky" hidden class="fixed inset-x-0 bottom-0 z-40 border-t border-[color:var(--border)] bg-[var(--bg)]/95 px-4 pt-2.5 backdrop-blur-md md:hidden" style="padding-bottom:calc(env(safe-area-inset-bottom) + 0.625rem)">
+    <a href="#diagnostico" data-cta="lp-sticky" data-cta-intent="diagnostic" class="btn-cta w-full">{growth.cta}</a>
+  </div>
+</Layout>
+
+<style is:global>
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  #lp-sticky[hidden] { display: none; }
+  /* Ancho y encabezados comunes a todas las secciones. */
+  .lp-wrap { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1rem; }
+  @media (min-width: 640px) { .lp-wrap { padding-inline: 1.5rem; } }
+  @media (min-width: 1536px) { .lp-wrap { max-width: 90rem; } }
+  .lp-head { max-width: 52rem; margin-inline: auto; text-align: center; }
+  .lp-h2 { font-family: var(--font-head); font-size: 1.875rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; color: var(--text); text-wrap: balance; margin-top: 0.5rem; }
+  @media (min-width: 640px) { .lp-h2 { font-size: 2.25rem; } }
+  @media (min-width: 1024px) { .lp-h2 { font-size: 2.75rem; } }
+  .lp-lead { margin: 1rem auto 0; max-width: 42rem; font-size: 1rem; line-height: 1.75; color: var(--muted); text-wrap: pretty; }
+  /* Aviso de cookies compacto en móvil: no debe tapar el CTA del hero. Sube
+     solo cuando la barra fija está a la vista. */
+  @media (max-width: 767px) {
+    body[data-minimal] #pcd-consent { margin-bottom: env(safe-area-inset-bottom) !important; }
+    body[data-minimal]:has(#lp-sticky:not([hidden])) #pcd-consent { margin-bottom: calc(env(safe-area-inset-bottom) + 68px) !important; }
+    body[data-minimal] #pcd-consent > div { padding: 0.7rem 0.85rem; }
+    body[data-minimal] #pcd-consent p:first-child { display: none; }
+    body[data-minimal] #pcd-consent p + p { margin-top: 0; font-size: 11.5px; line-height: 1.4; }
+    body[data-minimal] #pcd-consent .mt-4 { margin-top: 0.5rem; flex-wrap: nowrap; gap: 0.5rem; }
+    body[data-minimal] #pcd-consent button { padding-inline: 0.5rem; }
+    body[data-minimal] #pcd-consent a { font-size: 11px; line-height: 1.2; text-align: center; }
+  }
+</style>
+
+<script>
+  const track = (name: string) => (window as any).pcdTrack?.(name, {});
+  // El motor de eventos corre antes que este módulo (script inline).
+  track("landing_view");
+
+  const sticky = document.getElementById("lp-sticky")!;
+  const watch = ["hero-cta", "diagnostico", "cierre"].map((id) => document.getElementById(id)!);
+  watch.push(document.querySelector("footer")!);
+  const visible = new Set<Element>();
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+      sticky.hidden = visible.size > 0;
+    });
+    watch.forEach((el) => io.observe(el));
+
+    // Vista relevante de proyectos y de precios: una sola vez cada una.
+    for (const [id, name] of [["proyectos", "portfolio_view"], ["precios", "pricing_view"]]) {
+      const el = document.getElementById(id)!;
+      let timer = 0;
+      const once = new IntersectionObserver(
+        ([e]) => {
+          clearTimeout(timer);
+          // La mitad de la pantalla ocupada por la sección durante 1 s.
+          if (e.isIntersecting) timer = window.setTimeout(() => { track(name); once.disconnect(); }, 1000);
+        },
+        { rootMargin: "-25% 0px -25% 0px" },
+      );
+      once.observe(el);
+    }
+  }
+</script>

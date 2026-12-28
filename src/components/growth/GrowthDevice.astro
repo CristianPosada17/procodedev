@@ -1,0 +1,37 @@
+---
+// Mockups con capturas reales: navegador (escritorio) o teléfono (móvil).
+interface Props {
+  project: "trejo" | "miconta" | "izcalli" | "fersilva" | "jaelectric" | "mediworkspace";
+  kind: "web" | "movil";
+  alt: string;
+  sizes: string;
+  domain?: string;
+  priority?: boolean;
+  class?: string;
+}
+const { project, kind, alt, sizes, domain, priority = false, class: cls } = Astro.props;
+const widths = kind === "web" ? [480, 800] : [260, 520];
+const set = (ext: string) => widths.map((w) => `/images/lp/${kind}-${project}-${w}.${ext} ${w}w`).join(", ");
+const [w, h] = kind === "web" ? [800, 500] : [520, 1013];
+---
+<div class:list={[kind === "web" ? "gd-browser" : "gd-phone", cls]}>
+  {kind === "web" && (
+    <div class="gd-bar" aria-hidden="true"><i></i><i></i><i></i><span>{domain}</span></div>
+  )}
+  <picture>
+    <source type="image/avif" srcset={set("avif")} sizes={sizes} />
+    <source type="image/webp" srcset={set("webp")} sizes={sizes} />
+    <img src={`/images/lp/${kind}-${project}-${widths[0]}.webp`} alt={alt} width={w} height={h}
+      loading={priority ? "eager" : "lazy"} fetchpriority={priority ? "high" : undefined} decoding="async" />
+  </picture>
+</div>
+
+<style is:global>
+  .gd-browser { overflow: hidden; border-radius: 0.75rem; border: 1px solid var(--border-strong); background: var(--surface); box-shadow: var(--shadow-media); }
+  .gd-browser img, .gd-phone img { display: block; width: 100%; height: auto; }
+  .gd-bar { display: flex; align-items: center; gap: 5px; padding: 7px 10px; border-bottom: 1px solid var(--border); }
+  .gd-bar i { width: 7px; height: 7px; border-radius: 99px; background: var(--border-strong); }
+  .gd-bar span { margin-left: 8px; font: 500 10px var(--font-mono); color: var(--muted); white-space: nowrap; overflow: hidden; }
+  .gd-phone { overflow: hidden; border-radius: 1.4rem; border: 5px solid #111a2e; background: #111a2e; box-shadow: var(--shadow-media); }
+  .gd-phone picture { display: block; overflow: hidden; border-radius: 1rem; }
+</style>

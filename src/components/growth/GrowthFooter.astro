@@ -1,0 +1,42 @@
+---
+import { CONTACT, PAGES } from "../../i18n/ui";
+const link = "inline-flex min-h-[44px] items-center hover:text-[var(--accent)] lg:min-h-[32px]";
+const head = "font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--text)]";
+---
+<footer data-zone="footer" class="border-t border-[color:var(--border)] pb-24 pt-12 text-sm text-[var(--muted)] md:pb-10 lg:pt-16">
+  <div class="lp-wrap">
+    <div class="grid gap-10 text-center md:grid-cols-[1.4fr_1fr_1fr_1fr] md:gap-8 md:text-left">
+      <div>
+        <a href="#inicio" class="inline-flex min-h-[44px] items-center gap-2">
+          <img src="/Logo-96.webp" alt="" width="36" height="36" loading="lazy" class="h-9 w-9 object-contain" />
+          <span class="font-head text-base font-bold text-[var(--text)]">ProCode <span class="text-[var(--accent)]">Systems</span></span>
+        </a>
+        <p class="mx-auto mt-3 max-w-xs leading-6 md:mx-0">Durango, México · Atención remota en México y Estados Unidos.</p>
+      </div>
+      <div>
+        <h2 class={head}>Contacto</h2>
+        <ul class="mt-3">
+          <li><a class={link} href={`https://wa.me/${CONTACT.whatsapp}`} target="_blank" rel="noopener">{CONTACT.whatsappDisplay}</a></li>
+          <li><a class={link} href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class={head}>Síguenos</h2>
+        <ul class="mt-3">
+          <li><a class={link} href={CONTACT.instagram} target="_blank" rel="noopener">Instagram</a></li>
+          <li><a class={link} href={CONTACT.facebook} target="_blank" rel="noopener">Facebook</a></li>
+          <li><a class={link} href={CONTACT.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class={head}>ProCode</h2>
+        <ul class="mt-3">
+          <li><a class={link} href={PAGES.home.es}>Sitio corporativo</a></li>
+          <li><a class={link} href={PAGES.privacy.es}>Aviso de privacidad</a></li>
+          <li><a class={link} href={PAGES.terms.es}>Términos y condiciones</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="mt-10 border-t border-[color:var(--border)] pt-6 text-center text-xs">© {new Date().getFullYear()} ProCode Systems.</p>
+  </div>
+</footer>

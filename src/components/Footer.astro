@@ -18,6 +18,7 @@ const navLinks = [
   { label: t.nav.markets, href: PAGES.markets[lang] },
   { label: t.nav.portfolio, href: PAGES.portfolio[lang] },
   { label: t.nav.pricing, href: PAGES.pricing[lang] },
+  ...(lang === "es" ? [{ label: "Diagnóstico web gratuito", href: PAGES.growth.es }] : []),
   { label: t.nav.blog, href: lang === "es" ? "/blog/" : "/en/blog/" },
   { label: t.nav.about, href: PAGES.about[lang] },
   { label: t.nav.contact, href: PAGES.contact[lang] },

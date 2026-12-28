@@ -1,0 +1,47 @@
+---
+// Composición propia inspirada en el diseño del reporte: sin datos privados.
+import { caseCopy, latest } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+interface Props { lang?: Lang }
+const { lang = "es" } = Astro.props;
+const c = caseCopy[lang];
+const max = Math.max(...latest.search.weekly.map((w) => w.clicks));
+---
+<div class="grid items-center gap-10 lg:grid-cols-2">
+  <div class="reveal">
+    <h3 class="font-head text-2xl font-bold text-[var(--text)]">{c.reportTitle}</h3>
+    <p class="mt-3 text-base leading-7 text-[var(--muted)]">{c.reportLead}</p>
+    <ol class="mt-5 space-y-2">
+      {c.report.sections.map((x, i) => (
+        <li class="flex gap-3 text-[15px] leading-7 text-[var(--text)]"><span class="font-mono text-xs leading-7 text-[var(--accent)]">0{i + 1}</span>{x}</li>
+      ))}
+    </ol>
+  </div>
+  <figure class="reveal mx-auto w-full max-w-md">
+    <div class="rounded-2xl bg-white p-6 text-[#0b1220] shadow-[var(--shadow-media)]" aria-hidden="true">
+      <div class="flex items-center justify-between border-b border-[#e2e8f0] pb-3 font-mono text-[10px] text-[#475569]">
+        <span class="font-sans text-sm font-bold text-[#1e3a6e]">ProCode</span><span>{c.report.period}</span>
+      </div>
+      <p class="mt-4 font-mono text-[10px] uppercase tracking-[0.2em] text-[#2563eb]">{c.report.kicker}</p>
+      <p class="font-head mt-1 text-2xl font-bold">{c.client}</p>
+      <div class="mt-4 grid grid-cols-3 gap-2">
+        {[[latest.search.clicks, c.clicks], [latest.profile.interactions, c.interactions], [latest.profile.views.toLocaleString("en-US"), c.views]].map(([v, l]) => (
+          <div class="border-t-[3px] border-[#2563eb] bg-[#f1f5f9] p-2.5">
+            <p class="font-head text-xl font-bold">{v}</p>
+            <p class="text-[10px] leading-tight text-[#475569]">{l}</p>
+          </div>
+        ))}
+      </div>
+      <p class="mt-4 text-xs font-bold">{c.weeklyClicks}</p>
+      <div class="mt-2 flex h-20 items-end gap-2 border-b border-[#e2e8f0]">
+        {latest.search.weekly.map((w) => (
+          <span class="flex-1 rounded-t bg-[#2563eb]" style={`height:${(w.clicks / max) * 100}%`}></span>
+        ))}
+      </div>
+      <div class="mt-4 space-y-2">
+        {[92, 78, 85].map((w) => <span class="block h-2 rounded bg-[#e2e8f0]" style={`width:${w}%`}></span>)}
+      </div>
+    </div>
+    <figcaption class="mt-3 text-center text-xs text-[var(--muted)]">{c.report.caption}</figcaption>
+  </figure>
+</div>

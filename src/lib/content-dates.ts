@@ -24,6 +24,8 @@ const OCT_2026_IDENTITY = "2026-10-14";
 
 /** Páginas revisadas después de la fecha general. */
 const PAGE_REVIEWED: Partial<Record<PageKey, string>> = {
+  // 28 dic 2026: se suman JA Electric y MediWorkspace.
+  portfolio: "2026-12-28",
   // 12 nov 2026: propuesta de valor reescrita como respuesta directa.
   // 20 nov 2026: marketing digital desde $185 (paquetes de redes) en el
   // resumen de servicios del inicio y del hub.
@@ -53,6 +55,7 @@ const PAGE_REVIEWED: Partial<Record<PageKey, string>> = {
   about: "2026-11-12",
   // Landing local de marketing en Durango (precios en MXN).
   durango: NOV_2026_SOCIAL,
+  growth: "2026-12-28",
 };
 
 export const reviewedOn = (page: PageKey): string =>

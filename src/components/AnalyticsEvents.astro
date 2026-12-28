@@ -120,6 +120,15 @@ const engine = `
     return 'pcd-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2,10);
   }
 
+  var TIKTOK = {
+    primary_cta_click: 'ClickButton',
+    diagnostic_start: 'ViewContent',
+    diagnostic_complete: 'CompleteRegistration',
+    generate_lead: 'SubmitForm',
+    whatsapp_click: 'Contact',
+    schedule_call: 'Schedule'
+  };
+
   // Envío real a GA4, Google Ads y Meta. Separado de track() para que los
   // eventos guardados en la página anterior se reenvíen igual.
   function send(name, params, meta){
@@ -132,6 +141,9 @@ const engine = `
         window.gtag('event', 'conversion', conv);
       }
     }
+    // TikTok Pixel (solo si hay ID en measurement.ts). Sin datos personales.
+    var tt = TIKTOK[name];
+    if (tt && window.ttq) window.ttq.track(tt, params.value ? { value: params.value, currency: params.currency } : {}, { event_id: params.event_id });
     if (meta && meta.event && window.fbq) {
       window.fbq(meta.custom ? 'trackCustom' : 'track', meta.event, meta.params || {}, { eventID: params.event_id });
     }
@@ -278,6 +290,7 @@ const engine = `
     email:    { name: 'email_click',          meta: 'ClicEmail' },
     calendly: { name: 'calendly_click',       meta: 'ClicAgendar', attr: true },
     book:     { name: 'express_review_click', meta: 'ClicAgendar', attr: true },
+    diagnostic: { name: 'primary_cta_click',  meta: 'ClicDiagnostico', attr: true },
     info:     { name: 'more_info_click',      meta: 'ClicMasInfo', attr: true }
   };
 

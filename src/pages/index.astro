@@ -19,6 +19,8 @@ import FAQ from "../components/FAQ.astro";
 import RelatedLinks from "../components/RelatedLinks.astro";
 import LandingConversion from "../components/LandingConversion.astro";
 import Footer from "../components/Footer.astro";
+import CaseHome from "../components/case/CaseHome.astro";
+import { showTrejoCase } from "../i18n/trejo-case";
 import { translations, relatedLinks } from "../i18n/ui";
 import { serviceDetails } from "../i18n/services";
 
@@ -56,7 +58,7 @@ const meta = translations[lang].pageMeta.home;
 
     {/* 3 · Así es como se trabaja, con proyectos reales */}
     <Process lang={lang} />
-    <CaseStudy lang={lang} variant="home" />
+    {showTrejoCase ? <CaseHome lang={lang} /> : <CaseStudy lang={lang} variant="home" />}
     <ProofStrip lang={lang} />
 
     {/* 4 · Testimonios publicados */}

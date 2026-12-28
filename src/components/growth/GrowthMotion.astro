@@ -1,0 +1,121 @@
+---
+/*
+  Movimiento e interacción de la landing. CSS + un script corto, sin
+  librerías. El contenido es visible por defecto: solo se oculta para animar
+  cuando el script confirma IntersectionObserver y que la persona no pidió
+  reducir el movimiento.
+
+  Atributos: data-anim ["left"|"right"] (entrada), data-count (cifras que
+  suben), data-draw (línea que avanza con el scroll), data-tilt (inclinación
+  con el ratón).
+*/
+---
+<div id="lp-progress" aria-hidden="true"></div>
+
+<style is:global>
+  #lp-progress { position: fixed; inset: 0 0 auto 0; z-index: 60; height: 3px; transform-origin: left; transform: scaleX(0); background: linear-gradient(90deg, var(--brand), var(--accent)); pointer-events: none; }
+
+  .lp-anim [data-anim] { opacity: 0; transform: translateY(34px); transition: opacity 0.7s ease var(--d, 0ms), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms); }
+  .lp-anim [data-anim="left"] { transform: translateX(-28px); }
+  .lp-anim [data-anim="right"] { transform: translateX(28px); }
+  .lp-anim [data-anim].in { opacity: 1; transform: none; }
+
+  .lp-photo img { transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .lp-lift { transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease; }
+  @media (hover: hover) {
+    .lp-photo:hover img { transform: scale(1.07); }
+    .lp-lift:hover { transform: translateY(-6px); border-color: var(--brand); box-shadow: var(--shadow-media); }
+    .lp-shot .gd-browser { transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .lp-shot .gd-phone { transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1); }
+    .lp-shot:hover .gd-browser { transform: translateY(-6px); }
+    .lp-shot:hover .gd-phone { transform: translateY(-16px) rotate(2deg); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #lp-progress { display: none; }
+    .lp-photo img, .lp-lift, .lp-shot .gd-browser, .lp-shot .gd-phone { transition: none; }
+  }
+</style>
+
+<script>
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce && "IntersectionObserver" in window) {
+    document.documentElement.classList.add("lp-anim");
+
+    // Cifras: cada número del texto sube desde cero y termina igual al original.
+    const count = (el: HTMLElement) => {
+      const final = el.textContent ?? "";
+      const t0 = performance.now();
+      const frame = (now: number) => {
+        const k = Math.min(1, (now - t0) / 1100);
+        const e = 1 - Math.pow(1 - k, 3);
+        el.textContent = k === 1 ? final : final.replace(/\d+(?:[.,]\d+)?/g, (n) => {
+          const sep = n.includes(",") ? "," : ".";
+          const dec = n.split(sep)[1]?.length ?? 0;
+          return (parseFloat(n.replace(",", ".")) * e).toFixed(dec).replace(".", sep);
+        });
+        if (k < 1) requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    };
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const { isIntersecting, target } of entries) {
+          if (!isIntersecting) continue;
+          io.unobserve(target);
+          target.classList.add("in");
+          if (target.hasAttribute("data-count")) count(target as HTMLElement);
+          target.querySelectorAll<HTMLElement>("[data-count]").forEach(count);
+        }
+      },
+      { rootMargin: "0px 0px -8% 0px" },
+    );
+    document.querySelectorAll("[data-anim]").forEach((el) => io.observe(el));
+    document.querySelectorAll("[data-count]").forEach((el) => {
+      if (!el.closest("[data-anim]")) io.observe(el);
+    });
+
+    // Barra de lectura, líneas que avanzan y paralaje del hero.
+    const bar = document.getElementById("lp-progress")!;
+    const draws = [...document.querySelectorAll<HTMLElement>("[data-draw]")];
+    const stage = document.querySelector<HTMLElement>(".gh-stage");
+    let queued = false;
+    const paint = () => {
+      queued = false;
+      const h = window.innerHeight;
+      const max = document.documentElement.scrollHeight - h;
+      bar.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
+      for (const el of draws) {
+        const r = el.getBoundingClientRect();
+        const p = Math.max(0, Math.min(1, (h * 0.95 - r.top) / (h * 0.35)));
+        el.style.setProperty("--p", p.toFixed(3));
+        el.querySelectorAll<HTMLElement>("[data-step-mark]").forEach((s, i, all) =>
+          s.classList.toggle("on", p > i / all.length),
+        );
+      }
+      stage?.style.setProperty("--sy", String(Math.min(window.scrollY, 600)));
+    };
+    const queue = () => {
+      if (!queued) { queued = true; requestAnimationFrame(paint); }
+    };
+    addEventListener("scroll", queue, { passive: true });
+    addEventListener("resize", queue);
+    paint();
+
+    // Inclinación con el ratón (solo con puntero fino).
+    if (window.matchMedia("(hover: hover) and (min-width: 1024px)").matches) {
+      document.querySelectorAll<HTMLElement>("[data-tilt]").forEach((el) => {
+        el.addEventListener("pointermove", (e) => {
+          const r = el.getBoundingClientRect();
+          el.style.setProperty("--mx", ((e.clientX - r.left) / r.width - 0.5).toFixed(3));
+          el.style.setProperty("--my", ((e.clientY - r.top) / r.height - 0.5).toFixed(3));
+        });
+        el.addEventListener("pointerleave", () => {
+          el.style.setProperty("--mx", "0");
+          el.style.setProperty("--my", "0");
+        });
+      });
+    }
+  }
+</script>

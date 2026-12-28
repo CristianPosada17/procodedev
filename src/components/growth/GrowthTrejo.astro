@@ -1,0 +1,39 @@
+---
+// Resumen del caso en la landing. Oculto en producción hasta la autorización.
+import { caseCopy, casePath } from "../../i18n/trejo-case";
+import { growth } from "../../i18n/growth";
+import Icon from "../Icon.astro";
+import CaseKpis from "../case/CaseKpis.astro";
+import CaseQuote from "../case/CaseQuote.astro";
+import GrowthDevice from "./GrowthDevice.astro";
+const c = caseCopy.es;
+---
+<section id="caso-trejo" class="band-ink relative isolate overflow-hidden py-16 text-[var(--text)] lg:py-28" aria-labelledby="trejo-t">
+  <div class="lp-wrap">
+    <div class="lp-head" data-anim>
+      <img src="/images/logos/logo-trejo.webp" alt="Trejo’s Landscaping & Gardening" width="254" height="92" loading="lazy" decoding="async" class="mx-auto h-12 w-auto rounded-lg bg-white px-3 py-1.5" />
+      <p class="eyebrow eyebrow-bare mt-6">{c.eyebrow}</p>
+      <h2 id="trejo-t" class="lp-h2">{c.landingTitle}</h2>
+      <p class="lp-lead">{c.landingLead}</p>
+    </div>
+
+    <div class="mt-12 lg:mt-16" data-anim>
+      <CaseKpis keys={["speed", "weight", "interactions", "contacts"]} />
+    </div>
+
+    <div class="mt-14 grid items-center gap-10 lg:mt-20 lg:grid-cols-2 lg:gap-16">
+      <div class="relative min-w-0 pb-8 pr-8" data-anim="left">
+        <GrowthDevice project="trejo" kind="web" domain="tj-landscaping.com" alt="Sitio de Trejo’s Landscaping en computadora" sizes="(min-width:1024px) 600px, 88vw" />
+        <GrowthDevice project="trejo" kind="movil" alt="Sitio de Trejo’s Landscaping en celular" sizes="150px" class="absolute bottom-0 right-0 w-[24%] max-w-[150px]" />
+      </div>
+      <div class="min-w-0" data-anim="right">
+        <CaseQuote />
+        <div class="mt-8 flex flex-col items-center gap-3">
+          <a href="#diagnostico" data-cta="lp-caso-trejo" data-cta-intent="diagnostic" class="btn-cta w-full sm:w-auto">{growth.cta} <Icon name="arrow-right" class="h-4 w-4" /></a>
+          {/* Pestaña nueva: el diagnóstico no se pierde. */}
+          <a href={casePath.es} target="_blank" rel="noopener" data-cta="lp-caso-completo" class="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold underline underline-offset-4">{c.viewCase} <Icon name="arrow-up-right" class="h-4 w-4" /></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

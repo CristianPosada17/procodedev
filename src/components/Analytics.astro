@@ -39,6 +39,7 @@ const cfg = JSON.stringify({
   group,
   regions: CONSENT_REGIONS,
   ads: MEASUREMENT.googleAds,
+  tiktok: MEASUREMENT.tiktokPixel,
 });
 
 // Sin IDs no se inyecta nada: un sitio sin medir es preferible a un sitio
@@ -144,6 +145,21 @@ const bootstrap =
     window.__pcdPixelPending = blockPixel;
   }
 
+  // ---------- 4b. TikTok Pixel (solo con ID) ----------
+  // Cola mínima; la librería se descarga junto a las demás. Sin permiso de
+  // medición (EEE o rechazo) no se crea, así que no se carga.
+  if (CFG.tiktok && saved !== 'denied' && !(!saved && euZone)) {
+    window.TiktokAnalyticsObject = 'ttq';
+    var ttq = window.ttq = window.ttq || [];
+    ['page','track','identify','grantConsent','revokeConsent','holdConsent'].forEach(function(m){
+      ttq[m] = function(){ ttq.push([m].concat([].slice.call(arguments, 0))); };
+    });
+    ttq._i = {}; ttq._i[CFG.tiktok] = []; ttq._i[CFG.tiktok]._u = 'https://analytics.tiktok.com/i18n/pixel/events.js';
+    ttq._t = {}; ttq._t[CFG.tiktok] = Date.now();
+    ttq._o = {}; ttq._o[CFG.tiktok] = {};
+    ttq.page();
+  }
+
   // ---------- 5. Carga diferida de las librerias de terceros ----------
   // gtag.js y fbevents.js suman ~210 KB y ~450 ms de bloqueo del hilo
   // principal. Nada de eso hace falta durante el primer pintado: ambas
@@ -174,6 +190,12 @@ const bootstrap =
       g.src = 'https://www.googletagmanager.com/gtag/js?id=' + gid;
       g.onload = function(){ window.__pcdTagsReady = true; };
       head.appendChild(g);
+    }
+    if (CFG.tiktok && window.ttq) {
+      var k = document.createElement('script');
+      k.async = true;
+      k.src = 'https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=' + CFG.tiktok + '&lib=ttq';
+      head.appendChild(k);
     }
     if (CFG.pixel) {
       var p = document.createElement('script');

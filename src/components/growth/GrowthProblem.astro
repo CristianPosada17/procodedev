@@ -1,0 +1,21 @@
+---
+import { growth } from "../../i18n/growth";
+const p = growth.problem;
+---
+<section id="problema" class="py-14 lg:py-28" aria-labelledby="problema-t">
+  <div class="lp-wrap">
+    <div class="lp-head" data-anim>
+      <h2 id="problema-t" class="lp-h2">{p.title}</h2>
+      <p class="lp-lead">{p.lead}</p>
+    </div>
+    <ul class="mt-10 grid gap-4 md:grid-cols-2 lg:mt-14 lg:gap-6 xl:grid-cols-4">
+      {p.items.map(([title, text], i) => (
+        <li class="lp-lift rounded-2xl border border-[color:var(--border)] bg-[var(--surface)] p-6 lg:p-7" data-anim style={`--d:${i * 90}ms`}>
+          <span class="font-head text-3xl font-bold text-[var(--accent)]" aria-hidden="true">0{i + 1}</span>
+          <h3 class="mt-4 text-lg font-bold leading-snug text-[var(--text)]">{title}</h3>
+          <p class="mt-2 text-[15px] leading-7 text-[var(--muted)]">{text}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

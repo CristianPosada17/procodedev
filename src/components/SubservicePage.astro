@@ -30,6 +30,8 @@ import Founder from "./Founder.astro";
 import FAQ from "./FAQ.astro";
 import LandingConversion from "./LandingConversion.astro";
 import Footer from "./Footer.astro";
+import CaseSeo from "./case/CaseSeo.astro";
+import { showTrejoCase } from "../i18n/trejo-case";
 import RelatedLinks from "./RelatedLinks.astro";
 import { translations, PAGES, type Lang } from "../i18n/ui";
 import { subservices, type SubserviceKey } from "../i18n/subservices";
@@ -139,6 +141,7 @@ const heroQuery = d.meta.keywords.split(",")[0].trim();
         mantenimiento no tienen un proceso propio publicado (PENDIENTE de
         definir); ahí esta posición la ocupan los proyectos reales. */}
     {service === "landingPages" && <Process lang={lang} />}
+    {showTrejoCase && service === "seo" && <CaseSeo lang={lang} />}
     <ProofStrip lang={lang} />
 
     {/* 4 · Testimonios publicados */}

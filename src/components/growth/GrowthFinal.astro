@@ -1,0 +1,14 @@
+---
+import { growth, whatsappHref } from "../../i18n/growth";
+import Icon from "../Icon.astro";
+const f = growth.final;
+---
+<section id="cierre" class="band-brand relative isolate overflow-hidden py-16 text-[var(--text)] lg:py-32" aria-labelledby="cierre-t">
+  <div class="mx-auto max-w-4xl px-4 text-center sm:px-6" data-anim>
+    <h2 id="cierre-t" class="font-head text-3xl font-bold leading-tight tracking-tight sm:text-4xl lg:text-5xl">{f.title}</h2>
+    <div class="mt-8 flex flex-col items-center gap-4">
+      <a href="#diagnostico" data-cta="lp-final" data-cta-intent="diagnostic" class="btn-cta w-full sm:w-auto">{f.cta} <Icon name="arrow-right" class="h-4 w-4" /></a>
+      <a href={whatsappHref} target="_blank" rel="noopener" data-cta="lp-final-whatsapp" class="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold underline underline-offset-4"><Icon name="message-circle" class="h-4 w-4" />{f.whatsapp}</a>
+    </div>
+  </div>
+</section>

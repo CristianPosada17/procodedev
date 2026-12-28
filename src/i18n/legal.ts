@@ -42,7 +42,7 @@ export interface LegalDict {
 }
 
 /** Fecha de última actualización. Cambiar al editar el contenido. */
-const UPDATED_ES = "14 de agosto de 2026";
+const UPDATED_ES = "28 de diciembre de 2026";
 const UPDATED_EN = "August 14, 2026";
 /** Los términos se revisaron aparte (precios «Desde», 29 sep 2026). */
 const TERMS_UPDATED_ES = "29 de septiembre de 2026";
@@ -76,6 +76,7 @@ const es: LegalDict = {
         ],
         list: [
           "Datos que envías en el formulario de contacto: nombre, correo electrónico, número de WhatsApp o teléfono, tipo de proyecto y el mensaje que escribes.",
+          "Datos del diagnóstico gratuito (página /crecimiento-web/): nombre, nombre del negocio, WhatsApp o correo, giro, dirección de tu página, tus respuestas y de qué campaña llegaste. Se guardan en el servidor del sitio y me llegan por correo.",
           "Datos que compartes al escribirme por WhatsApp o por correo, incluido cualquier archivo o información que decidas adjuntar.",
           "Datos que proporcionas al agendar una llamada a través de Calendly: nombre, correo y el horario seleccionado.",
           "Datos técnicos de navegación recopilados por herramientas de analítica: páginas visitadas, tiempo en el sitio, dispositivo, navegador, país o región aproximada y desde qué sitio llegaste.",

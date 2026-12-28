@@ -1,0 +1,21 @@
+---
+// Cita textual de Arturo Trejo. No editar el texto aquí: vive en trejo-case.ts.
+import { caseCopy } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+interface Props { lang?: Lang; which?: "contacts" | "future" }
+const { lang = "es", which = "contacts" } = Astro.props;
+const c = caseCopy[lang];
+---
+<figure class="mx-auto max-w-4xl text-center">
+  <blockquote class="font-head text-xl font-semibold leading-snug text-[var(--text)] sm:text-2xl lg:text-3xl">
+    {which === "contacts" ? (
+      <><p>“{c.quoteProgress}”</p><p class="mt-4">“{c.quoteContacts}”</p></>
+    ) : (
+      <p>“{c.quoteFuture}”</p>
+    )}
+  </blockquote>
+  <figcaption class="mt-5 text-sm text-[var(--muted)]">
+    <strong class="text-[var(--text)]">{c.author}</strong> · {c.authorRole}
+    {c.translated && <span class="block text-xs">{c.translated}</span>}
+  </figcaption>
+</figure>

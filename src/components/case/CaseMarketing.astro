@@ -1,0 +1,35 @@
+---
+// Marketing digital: Plan Crecimiento, resultados, testimonio y reporte.
+import { caseCopy, casePath } from "../../i18n/trejo-case";
+import type { Lang } from "../../i18n/ui";
+import CaseResults from "./CaseResults.astro";
+import CaseQuote from "./CaseQuote.astro";
+import CaseReport from "./CaseReport.astro";
+interface Props { lang?: Lang }
+const { lang = "es" } = Astro.props;
+const c = caseCopy[lang];
+---
+<section id="plan-crecimiento" class="band-ink relative isolate overflow-hidden py-14 text-[var(--text)] lg:py-24">
+  <div class="mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-10">
+    <div class="reveal mx-auto max-w-3xl text-center">
+      <p class="eyebrow eyebrow-bare">{c.eyebrow}</p>
+      <h2 class="font-head mt-3 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{c.planTitle}</h2>
+      <p class="mt-4 text-base leading-7 text-[var(--muted)]">{c.planLead}</p>
+    </div>
+    <ol class="mt-10 grid gap-x-8 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
+      {c.steps.map(([t, d], i) => (
+        <li class="reveal border-t-2 border-[color:var(--border-strong)] pt-4" style={`--reveal-delay:${(i % 3) * 80}ms`}>
+          <span class="font-head text-2xl font-bold text-[var(--accent)]" aria-hidden="true">{i + 1}</span>
+          <h3 class="mt-1 text-lg font-bold">{t}</h3>
+          <p class="mt-1 text-sm leading-6 text-[var(--muted)]">{d}</p>
+        </li>
+      ))}
+    </ol>
+
+    <div class="reveal mt-16"><CaseQuote lang={lang} /></div>
+    <h3 class="font-head mb-6 mt-16 text-center text-2xl font-bold">{c.resultsTitle}</h3>
+    <CaseResults lang={lang} />
+    <div class="mt-16"><CaseReport lang={lang} /></div>
+    <p class="mt-10 text-center"><a href={casePath[lang]} class="btn-secondary">{c.viewCase}</a></p>
+  </div>
+</section>

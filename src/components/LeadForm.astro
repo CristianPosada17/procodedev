@@ -103,13 +103,22 @@ const script = `
         var data = Object.fromEntries(new FormData(form));
         // Honeypot: un bot lo marca; se descarta sin avisarle.
         if(data.botcheck){ form.reset(); return; }
-        // Hostinger Reach: solo acepta nombre y correo (sin campos ocultos).
-        var res = await fetch(REACH_URL, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name: data.name, email: data.email })
-        });
-        if(res.ok){
+        // Dos destinos: Reach (contacto y respuesta automática; solo acepta
+        // nombre y correo) y nuestro aviso por correo. Basta que uno llegue.
+        var attr = window.pcdAttribution ? window.pcdAttribution() : {};
+        var post = function(url, body){
+          return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+            .then(function(r){ return r.ok; }, function(){ return false; });
+        };
+        var results = await Promise.all([
+          post(REACH_URL, { name: data.name, email: data.email }),
+          post('/api/aviso.php', {
+            name: data.name, email: data.email, plan: data.plan || '', service: SERVICE,
+            page: location.pathname,
+            source: [attr.lead_source, attr.lead_medium, attr.lead_campaign].filter(Boolean).join(' / ')
+          })
+        ]);
+        if(results[0] || results[1]){
           show(OK, true);
           if(window.pcdFormSuccess) window.pcdFormSuccess();
           form.reset();

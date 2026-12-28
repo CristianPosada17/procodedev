@@ -1,0 +1,20 @@
+---
+import { growth } from "../../i18n/growth";
+import Icon from "../Icon.astro";
+---
+<section id="preguntas" class="py-14 lg:py-28" aria-labelledby="faq-t">
+  <div class="lp-wrap lg:grid lg:grid-cols-[0.6fr_1.4fr] lg:items-start lg:gap-16">
+    <h2 id="faq-t" class="font-head text-3xl font-bold tracking-tight text-[var(--text)] sm:text-4xl lg:sticky lg:top-28">Preguntas frecuentes</h2>
+    <div class="mt-8 lg:mt-0 divide-y divide-[color:var(--border)] border-y border-[color:var(--border)]">
+      {growth.faq.map((f) => (
+        <details class="group">
+          <summary class="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 py-3 text-base font-semibold text-[var(--text)]">
+            {f.question}
+            <Icon name="plus" class="h-4 w-4 flex-none text-[var(--accent)] transition-transform group-open:rotate-45" />
+          </summary>
+          <p class="pb-5 text-[15px] leading-7 text-[var(--muted)]">{f.answer}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

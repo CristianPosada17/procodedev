@@ -34,6 +34,9 @@ import FAQ from "./FAQ.astro";
 import LandingConversion from "./LandingConversion.astro";
 import RelatedLinks from "./RelatedLinks.astro";
 import Footer from "./Footer.astro";
+import CaseCompare from "./case/CaseCompare.astro";
+import CaseMarketing from "./case/CaseMarketing.astro";
+import { showTrejoCase } from "../i18n/trejo-case";
 import { translations, PAGES, relatedLinks, type Lang } from "../i18n/ui";
 import { contextBlocks } from "../i18n/context-links";
 import { serviceLines, serviceDetails, type ServiceKey } from "../i18n/services";
@@ -124,6 +127,9 @@ const offerUnit = pricedPackage && isMonthly(pricedPackage.priceNote) ? "month" 
         d.offer && <ServiceOffer lang={lang} offer={d.offer} />
       )
     }
+
+    {/* Caso real (pendiente de autorización): antes/después o Plan Crecimiento */}
+    {showTrejoCase && (service === "webDev" ? <CaseCompare lang={lang} /> : <CaseMarketing lang={lang} />)}
 
     {/* 4 · Testimonios publicados */}
     <Testimonials lang={lang} />
